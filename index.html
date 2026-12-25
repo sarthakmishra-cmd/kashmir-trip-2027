@@ -1,0 +1,2148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kashmir Winter Road Trip Checklist | Jan 1–8, 2027</title>
+  <style>
+    :root {
+      --bg: #f1f5f9;
+      --surface: #ffffff;
+      --surface-alt: #f8fafc;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --text-subtle: #64748b;
+      --pine-dark: #0f2933;
+      --pine-mid: #164e63;
+      --glacier: #0284c7;
+      --glacier-bg: #e0f2fe;
+      --amber: #d97706;
+      --amber-bg: #fef3c7;
+      --amber-border: #fcd34d;
+      --crimson: #dc2626;
+      --crimson-bg: #fee2e2;
+      --crimson-border: #fca5a5;
+      --emerald: #059669;
+      --emerald-bg: #d1fae5;
+      --emerald-border: #6ee7b7;
+      --radius: 14px;
+      --radius-sm: 9px;
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.12);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 14px;
+      line-height: 1.5;
+      -webkit-tap-highlight-color: transparent;
+      overflow-x: hidden;
+    }
+
+    a { color: var(--glacier); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    button, input, select, textarea { font-family: inherit; font-size: inherit; }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 14px;
+    }
+
+    /* Header */
+    .hero {
+      background: linear-gradient(135deg, var(--pine-dark) 0%, var(--pine-mid) 100%);
+      color: #fff;
+      padding: 18px 0 16px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 4px 16px rgba(15, 41, 51, 0.22);
+    }
+    .hero-mountains {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 78px;
+      opacity: 0.12;
+      pointer-events: none;
+    }
+    .hero-inner { position: relative; z-index: 1; }
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .hero-title-wrap { min-width: 240px; flex: 1; }
+    .countdown-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      color: #fef3c7;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+    .hero h1 {
+      margin: 0;
+      font-size: clamp(20px, 4vw, 27px);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+    .hero-sub {
+      margin: 5px 0 0;
+      font-size: 13px;
+      color: rgba(241, 245, 249, 0.88);
+    }
+    .header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 7px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 7px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s, border-color 0.15s, transform 0.08s;
+      white-space: nowrap;
+    }
+    .btn:hover { background: var(--surface-alt); }
+    .btn:active { transform: translateY(1px); }
+    .btn-primary {
+      background: var(--pine-mid);
+      color: #fff;
+      border-color: var(--pine-mid);
+    }
+    .btn-primary:hover { background: var(--pine-dark); border-color: var(--pine-dark); }
+    .btn-glacier {
+      background: var(--glacier);
+      color: #fff;
+      border-color: var(--glacier);
+    }
+    .btn-glacier:hover { background: #0369a1; }
+    .btn-danger {
+      background: var(--crimson-bg);
+      color: var(--crimson);
+      border-color: var(--crimson-border);
+    }
+    .btn-danger:hover { background: #fecaca; }
+    .btn-hero {
+      background: rgba(255, 255, 255, 0.13);
+      color: #fff;
+      border-color: rgba(255, 255, 255, 0.25);
+    }
+    .btn-hero:hover { background: rgba(255, 255, 255, 0.22); }
+    .btn-sm { padding: 5px 9px; font-size: 12px; }
+
+    .sync-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      display: inline-block;
+      background: #94a3b8;
+    }
+    .sync-dot.synced { background: #34d399; box-shadow: 0 0 0 3px rgba(52, 211, 153, 0.25); }
+    .sync-dot.syncing { background: #fbbf24; }
+    .sync-dot.error { background: #f87171; }
+
+    /* Sticky Tabs */
+    .tabs-bar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(241, 245, 249, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 0;
+    }
+    .tabs-inner {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .tabs-inner::-webkit-scrollbar { display: none; }
+    .tab-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 15px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text-muted);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.15s;
+    }
+    .tab-pill:hover { color: var(--text); border-color: #94a3b8; }
+    .tab-pill.active {
+      background: var(--pine-dark);
+      color: #fff;
+      border-color: var(--pine-dark);
+      box-shadow: var(--shadow-sm);
+    }
+
+    main { padding: 16px 0 40px; }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+
+    /* Cards */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-sm);
+      padding: 15px;
+      margin-bottom: 14px;
+    }
+    .card-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .card-title {
+      margin: 0;
+      font-size: 15.5px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Progress bar */
+    .progress-track {
+      width: 100%;
+      height: 10px;
+      background: #e2e8f0;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .progress-track.sm { height: 6px; width: 110px; }
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--glacier), var(--emerald));
+      border-radius: 999px;
+      transition: width 0.25s ease;
+    }
+
+    /* Badges */
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      white-space: nowrap;
+    }
+    .badge-critical { background: var(--crimson-bg); color: var(--crimson); border-color: var(--crimson-border); }
+    .badge-important { background: var(--amber-bg); color: #b45309; border-color: var(--amber-border); }
+    .badge-optional { background: #f1f5f9; color: var(--text-subtle); border-color: var(--border); }
+    .badge-emerald { background: var(--emerald-bg); color: var(--emerald); border-color: var(--emerald-border); }
+    .badge-glacier { background: var(--glacier-bg); color: #0369a1; border-color: #bae6fd; }
+    .badge-custom { background: #ede9fe; color: #6d28d9; border-color: #ddd6fe; }
+
+    .owner-pill {
+      display: inline-flex;
+      align-items: center;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-alt);
+      color: var(--text-muted);
+      cursor: pointer;
+      user-select: none;
+    }
+    .owner-pill[data-owner="Sarthak"] { background: #eff6ff; color: #1d4ed8; border-color: #bfdbfe; }
+    .owner-pill[data-owner="Manisha"] { background: #fdf2f8; color: #be185d; border-color: #fbcfe8; }
+    .owner-pill[data-owner="Both"] { background: #ecfdf5; color: #047857; border-color: #a7f3d0; }
+    .owner-pill[data-owner="Naina"] { background: #fffbeb; color: #b45309; border-color: #fde68a; }
+
+    /* Filters & Inputs */
+    .filter-grid {
+      display: grid;
+      grid-template-columns: 1.6fr repeat(3, minmax(110px, 1fr)) auto;
+      gap: 8px;
+      align-items: center;
+      margin-top: 12px;
+    }
+    .input, .select, .textarea {
+      width: 100%;
+      padding: 7px 10px;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 13px;
+    }
+    .input:focus, .select:focus, .textarea:focus {
+      outline: none;
+      border-color: var(--glacier);
+      box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.14);
+    }
+
+    /* Checklist Categories */
+    .cat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 12px;
+      overflow: hidden;
+    }
+    .cat-head {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 13px 15px;
+      background: var(--surface-alt);
+      border: none;
+      border-bottom: 1px solid var(--border);
+      cursor: pointer;
+      text-align: left;
+    }
+    .cat-card.collapsed .cat-head { border-bottom: none; }
+    .cat-card.collapsed .cat-body { display: none; }
+    .cat-title-group { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .cat-title { font-size: 14.5px; font-weight: 700; color: var(--text); }
+    .cat-meta { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+
+    .item-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+      padding: 11px 15px;
+      border-bottom: 1px solid #f1f5f9;
+      transition: background 0.12s;
+    }
+    .item-row:last-child { border-bottom: none; }
+    .item-row:hover { background: #f8fafc; }
+    .item-row.done { background: #f8fafc; }
+    .item-checkbox {
+      width: 19px;
+      height: 19px;
+      margin-top: 2px;
+      accent-color: var(--pine-mid);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .item-main { flex: 1; min-width: 0; }
+    .item-title {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--text);
+      cursor: pointer;
+    }
+    .item-row.done .item-title {
+      text-decoration: line-through;
+      color: #94a3b8;
+    }
+    .item-note {
+      font-size: 12px;
+      color: var(--text-subtle);
+      margin-top: 2px;
+    }
+    .item-row.done .item-note { color: #94a3b8; }
+    .item-tags {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-top: 6px;
+    }
+    .item-del {
+      background: transparent;
+      border: 1px solid transparent;
+      color: #94a3b8;
+      padding: 4px 6px;
+      border-radius: 6px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .item-del:hover { color: var(--crimson); background: var(--crimson-bg); }
+
+    /* Add custom item bar */
+    .add-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1.1fr 0.8fr 0.8fr;
+      gap: 8px;
+    }
+    .add-row-2 {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    /* Weather & Advisories */
+    .banner {
+      border-radius: var(--radius);
+      padding: 12px 15px;
+      border: 1px solid var(--border);
+      margin-bottom: 14px;
+      font-size: 13px;
+    }
+    .banner-amber { background: var(--amber-bg); border-color: var(--amber-border); color: #78350f; }
+    .banner-crimson { background: var(--crimson-bg); border-color: var(--crimson-border); color: #7f1d1d; }
+    .banner-glacier { background: var(--glacier-bg); border-color: #7dd3fc; color: #0c4a6e; }
+
+    .weather-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .weather-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px;
+      box-shadow: var(--shadow-sm);
+    }
+    .wc-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+    .wc-city { font-size: 16px; font-weight: 800; margin: 0; }
+    .wc-elev { font-size: 11.5px; color: var(--text-subtle); }
+    .wc-temp { font-size: 28px; font-weight: 800; letter-spacing: -0.02em; margin: 8px 0 2px; }
+    .wc-stats {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 6px;
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .sub-pills { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+    .sub-pill {
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-alt);
+      color: var(--text-muted);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .sub-pill.active { background: var(--glacier); color: #fff; border-color: var(--glacier); }
+
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 12.5px; min-width: 580px; }
+    th, td { padding: 9px 10px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: middle; }
+    th { background: var(--surface-alt); font-weight: 700; color: var(--text-muted); font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.03em; }
+    tr.trip-highlight td { background: #f0f9ff; }
+    tr.gondola-highlight td { background: #fffbeb; }
+
+    .two-col { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    .links-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+    .link-tile {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: var(--surface-alt);
+      color: var(--text);
+      font-weight: 600;
+      font-size: 12.5px;
+    }
+    .link-tile:hover { background: var(--glacier-bg); border-color: #7dd3fc; text-decoration: none; }
+    .link-tile small { display: block; font-weight: 400; color: var(--text-subtle); font-size: 11px; }
+
+    .tcu-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+    .tcu-box {
+      padding: 11px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+    }
+    .tcu-box h4 { margin: 0 0 6px; font-size: 12px; text-transform: uppercase; color: var(--text-subtle); letter-spacing: 0.03em; }
+    .tel-chip {
+      display: inline-block;
+      margin: 2px 4px 2px 0;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--pine-mid);
+    }
+
+    /* Timeline */
+    .timeline { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .day-card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 12px;
+      background: var(--surface-alt);
+    }
+    .day-card.gondola { background: #fffbeb; border-color: var(--amber-border); }
+    .day-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
+    .day-date { font-size: 12px; font-weight: 800; color: var(--pine-mid); }
+    .day-route { font-size: 14px; font-weight: 700; margin: 2px 0; }
+    .day-note { font-size: 12px; color: var(--text-muted); margin-top: 4px; }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.58);
+      backdrop-filter: blur(2px);
+      z-index: 60;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: var(--shadow-md);
+      width: 100%;
+      max-width: 600px;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 18px;
+    }
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+    .modal-head h3 { margin: 0; font-size: 16px; font-weight: 800; }
+    .form-grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+    .field label { display: block; font-size: 11.5px; font-weight: 700; color: var(--text-muted); margin-bottom: 3px; }
+    .code-box {
+      background: #0f172a;
+      color: #e2e8f0;
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11.5px;
+      overflow-x: auto;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+
+    details summary {
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 13px;
+      color: var(--pine-mid);
+      padding: 6px 0;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 18px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 80;
+      background: var(--pine-dark);
+      color: #fff;
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+      box-shadow: var(--shadow-md);
+      display: none;
+    }
+    .toast.show { display: block; }
+
+    .svg-i { width: 15px; height: 15px; flex-shrink: 0; }
+    .svg-w { width: 28px; height: 28px; flex-shrink: 0; }
+    .muted { color: var(--text-subtle); }
+    .small { font-size: 12px; }
+    .mt-2 { margin-top: 8px; }
+    .mt-3 { margin-top: 12px; }
+    .flex-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+
+    footer {
+      text-align: center;
+      color: var(--text-subtle);
+      font-size: 12px;
+      padding: 14px;
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+    }
+
+    /* Responsive */
+    @media (max-width: 860px) {
+      .filter-grid { grid-template-columns: 1fr 1fr; }
+      .add-grid { grid-template-columns: 1fr 1fr; }
+      .weather-grid, .tcu-grid { grid-template-columns: 1fr; }
+      .two-col, .links-grid, .timeline, .form-grid-2 { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 520px) {
+      .add-row-2 { grid-template-columns: 1fr; }
+      .filter-grid { grid-template-columns: 1fr; }
+      .progress-track.sm { display: none; }
+    }
+
+    /* Print */
+    @media print {
+      body { background: #fff !important; font-size: 11px; }
+      .tabs-bar, .no-print, .header-actions, .add-custom-card, .filter-controls, .item-del { display: none !important; }
+      .hero { background: #fff !important; color: #000 !important; border-bottom: 2px solid #000; box-shadow: none; padding: 10px 0; }
+      .hero-sub, .countdown-pill { color: #333 !important; border-color: #999 !important; background: #fff !important; }
+      .tab-panel { display: block !important; page-break-after: always; }
+      .tab-panel:last-of-type { page-break-after: auto; }
+      .cat-card.collapsed .cat-body { display: block !important; }
+      .card, .cat-card, .day-card, .weather-card { box-shadow: none !important; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="hero">
+    <svg class="hero-mountains" viewBox="0 0 1440 120" preserveAspectRatio="none" fill="currentColor" aria-hidden="true">
+      <path d="M0,120 L0,85 L150,45 L290,82 L470,22 L640,78 L820,30 L980,75 L1170,18 L1340,68 L1440,52 L1440,120 Z"></path>
+    </svg>
+    <div class="container hero-inner">
+      <div class="hero-top">
+        <div class="hero-title-wrap">
+          <div id="countdown-pill" class="countdown-pill">
+            <svg class="svg-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M2 12h20m-4.9-7.1L7 19m10 0L7 5"/></svg>
+            <span id="countdown-text">Loading countdown…</span>
+          </div>
+          <h1>Kashmir Winter Road Trip</h1>
+          <p class="hero-sub">Jan 1–8, 2027 • Thar Roxx AX7L 4x4 Diesel MT • Sarthak, Manisha &amp; Naina (8) • Jan 9 Buffer</p>
+        </div>
+
+        <div class="header-actions no-print">
+          <button id="sync-status-btn" class="btn btn-hero" onclick="openSyncModal()" title="Cloud Sync &amp; Backup">
+            <span id="sync-dot" class="sync-dot"></span>
+            <span id="sync-status-label">Local Only</span>
+          </button>
+          <button class="btn btn-hero" onclick="exportJson()" title="Export JSON Backup">
+            <svg class="svg-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span>Export JSON</span>
+          </button>
+          <button class="btn btn-hero" onclick="document.getElementById('import-file-input').click()" title="Import JSON Backup">
+            <svg class="svg-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+            <span>Import JSON</span>
+          </button>
+          <input id="import-file-input" type="file" accept="application/json,.json" style="display:none" onchange="handleImportFile(event)" />
+          <button class="btn btn-hero" onclick="window.print()" title="Print Checklist &amp; Guide">
+            <svg class="svg-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+            <span>Print</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- STICKY NAVIGATION TABS -->
+  <nav class="tabs-bar no-print" aria-label="Primary sections">
+    <div class="container tabs-inner">
+      <button class="tab-pill active" data-tab="checklist" onclick="switchTab('checklist')">
+        <svg class="svg-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        <span>Checklist</span>
+      </button>
+      <button class="tab-pill" data-tab="weather" onclick="switchTab('weather')">
+        <svg class="svg-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+        <span>Live Weather &amp; Advisories</span>
+      </button>
+      <button class="tab-pill" data-tab="guide" onclick="switchTab('guide')">
+        <svg class="svg-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/></svg>
+        <span>Trip &amp; Prep Guide</span>
+      </button>
+    </div>
+  </nav>
+
+  <main class="container">
+
+    <!-- ===================== TAB 1: CHECKLIST ===================== -->
+    <section id="tab-checklist" class="tab-panel active">
+      <div class="card">
+        <div class="card-header" style="margin-bottom:8px;">
+          <div>
+            <strong id="overall-stats" style="font-size:15px;">0 / 0 done (0%)</strong>
+            <span id="critical-stats" class="badge badge-critical" style="margin-left:8px;">0 critical left</span>
+          </div>
+          <div class="flex-row no-print">
+            <span class="small muted">Active user: <strong id="active-user-badge">Sarthak</strong></span>
+            <button class="btn btn-sm" onclick="toggleAllCategories(false)">Expand All</button>
+            <button class="btn btn-sm" onclick="toggleAllCategories(true)">Collapse All</button>
+            <button class="btn btn-sm btn-danger" onclick="openResetModal()">Reset Defaults</button>
+          </div>
+        </div>
+        <div class="progress-track">
+          <div id="overall-progress-fill" class="progress-fill" style="width:0%"></div>
+        </div>
+
+        <div class="filter-grid filter-controls no-print">
+          <input id="filter-search" class="input" type="search" placeholder="Search items, notes (e.g., chains, Gondola, SIM)…" oninput="renderChecklist()" />
+          <select id="filter-priority" class="select" onchange="renderChecklist()">
+            <option value="all">All Priorities</option>
+            <option value="critical">Critical</option>
+            <option value="important">Important</option>
+            <option value="optional">Optional</option>
+          </select>
+          <select id="filter-owner" class="select" onchange="renderChecklist()">
+            <option value="all">All Owners</option>
+            <option value="Sarthak">Sarthak</option>
+            <option value="Manisha">Manisha</option>
+            <option value="Both">Both</option>
+            <option value="Naina">Naina</option>
+          </select>
+          <select id="filter-status" class="select" onchange="renderChecklist()">
+            <option value="all">All Status</option>
+            <option value="pending">Pending</option>
+            <option value="done">Done</option>
+          </select>
+          <button class="btn btn-sm" onclick="clearFilters()">Clear</button>
+        </div>
+      </div>
+
+      <!-- Add Custom Item -->
+      <div class="card add-custom-card no-print">
+        <div class="card-header" style="margin-bottom:8px;">
+          <h2 class="card-title">
+            <svg class="svg-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            Add Custom Item
+          </h2>
+          <span class="small muted">Click any owner pill on an item to cycle Sarthak → Manisha → Both → Naina</span>
+        </div>
+        <form onsubmit="addCustomItem(event)">
+          <div class="add-grid">
+            <input id="new-title" class="input" type="text" required placeholder="Item title (e.g., Extra warm socks)" />
+            <select id="new-category" class="select"></select>
+            <select id="new-priority" class="select">
+              <option value="important">Important</option>
+              <option value="critical">Critical</option>
+              <option value="optional">Optional</option>
+            </select>
+            <select id="new-owner" class="select">
+              <option value="Both">Both</option>
+              <option value="Sarthak">Sarthak</option>
+              <option value="Manisha">Manisha</option>
+              <option value="Naina">Naina</option>
+            </select>
+          </div>
+          <div class="add-row-2">
+            <input id="new-note" class="input" type="text" placeholder="Optional note (e.g., Pack inside cabin bag)" />
+            <button type="submit" class="btn btn-primary">+ Add Item</button>
+          </div>
+        </form>
+      </div>
+
+      <div id="checklist-container"></div>
+    </section>
+
+    <!-- ===================== TAB 2: LIVE WEATHER & ADVISORIES ===================== -->
+    <section id="tab-weather" class="tab-panel">
+      <div class="card">
+        <div class="card-header" style="margin-bottom:6px;">
+          <div>
+            <h2 class="card-title">
+              <svg class="svg-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+              Live Weather Forecasts (Open-Meteo)
+            </h2>
+            <div class="small muted" id="weather-updated-at">Last updated: Not yet fetched</div>
+          </div>
+          <div class="flex-row no-print">
+            <div class="sub-pills" style="margin:0;">
+              <button id="unit-c" class="sub-pill active" onclick="setTempUnit('C')">°C</button>
+              <button id="unit-f" class="sub-pill" onclick="setTempUnit('F')">°F</button>
+            </div>
+            <button id="refresh-weather-btn" class="btn btn-glacier btn-sm" onclick="fetchAllWeather()">
+              <svg class="svg-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></svg>
+              <span>Refresh Live Weather</span>
+            </button>
+          </div>
+        </div>
+        <div id="weather-notice" style="display:none;" class="banner banner-amber mt-2"></div>
+      </div>
+
+      <!-- Current Conditions Cards -->
+      <div id="current-weather-grid" class="weather-grid"></div>
+
+      <!-- Gondola Watch Banner -->
+      <div id="gondola-watch-banner" class="banner banner-glacier">
+        <strong>Gondola Wind &amp; Snow Watch — Tue, Jan 5 (Gulmarg):</strong> Refresh live weather to populate forecast metrics.
+      </div>
+
+      <!-- Forecast Matrix / 16-Day Tabs -->
+      <div class="card">
+        <div class="card-header">
+          <h3 class="card-title">Forecast Explorer</h3>
+          <div class="sub-pills no-print" style="margin:0;">
+            <button class="sub-pill active" data-wview="matrix" onclick="setWeatherView('matrix')">Trip-Day Matrix (Jan 1–8)</button>
+            <button class="sub-pill" data-wview="jammu" onclick="setWeatherView('jammu')">Jammu 16-Day</button>
+            <button class="sub-pill" data-wview="srinagar" onclick="setWeatherView('srinagar')">Srinagar 16-Day</button>
+            <button class="sub-pill" data-wview="gulmarg" onclick="setWeatherView('gulmarg')">Gulmarg 16-Day</button>
+          </div>
+        </div>
+        <div id="forecast-table-wrap" class="table-wrap"></div>
+      </div>
+
+      <!-- Shared Morning TCU / Road Status Log -->
+      <div class="card">
+        <div class="card-header">
+          <h3 class="card-title">
+            <svg class="svg-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            Morning TCU / Road Status Shared Log
+          </h3>
+          <span class="badge badge-glacier">Synced via Firestore &amp; JSON</span>
+        </div>
+        <div class="flex-row" style="align-items:stretch;">
+          <textarea id="road-note-input" class="textarea" rows="2" style="flex:1; min-width:220px;" placeholder="e.g., TCU Ramban 7:00 AM: NH-44 open both ways for LMVs; slight frost near Navyug Tunnel."></textarea>
+          <button class="btn btn-primary no-print" onclick="saveRoadNote()">Save Log</button>
+        </div>
+        <div id="road-note-display" class="small muted mt-2">No road status update logged yet.</div>
+      </div>
+
+      <!-- Baseline Advisory Snapshot -->
+      <div class="banner banner-crimson">
+        <div style="font-weight:800; margin-bottom:4px;">Baseline Advisory Snapshot (Dec 25–26, 2026 official advisory — verify live status before every leg)</div>
+        <ul style="margin:4px 0 0 18px; padding:0;">
+          <li><strong>NH-44 (Jammu–Srinagar):</strong> Temporarily closed Dec 25–26 due to heavy snowfall &amp; slippery conditions near <strong>Navyug Tunnel (Qazigund)</strong>.</li>
+          <li><strong>Closed alternate mountain passes:</strong> Kishtwar–Sinthan–Anantnag (NH-244), SSG Road (Zoji La), Mughal Road (NH-701A).</li>
+          <li><strong>Infrastructure update:</strong> 2,576 m <strong>Digdool–Khooni Nallah</strong> tunnel tube opened Dec 21, 2026 on the Ramban–Banihal stretch.</li>
+        </ul>
+      </div>
+
+      <!-- Official Links & News -->
+      <div class="two-col">
+        <div class="card">
+          <h3 class="card-title" style="margin-bottom:10px;">Official Live Sources</h3>
+          <div class="links-grid">
+            <a class="link-tile" href="https://trafficpolice.jk.gov.in/documents/Advisory/ADVISORY.pdf" target="_blank" rel="noopener noreferrer">
+              <span>J&amp;K Traffic Advisory PDF<small>Daily official road status</small></span><span>↗</span>
+            </a>
+            <a class="link-tile" href="https://trafficpolice.jk.gov.in/advisory.html" target="_blank" rel="noopener noreferrer">
+              <span>Traffic Advisory Archive<small>trafficpolice.jk.gov.in</small></span><span>↗</span>
+            </a>
+            <a class="link-tile" href="https://x.com/Traffic_hqrs" target="_blank" rel="noopener noreferrer">
+              <span>@Traffic_hqrs on X<small>Real-time NH-44 alerts</small></span><span>↗</span>
+            </a>
+            <a class="link-tile" href="https://mausam.imd.gov.in/srinagar/" target="_blank" rel="noopener noreferrer">
+              <span>IMD Met Centre Srinagar<small>5-day regional forecasts</small></span><span>↗</span>
+            </a>
+            <a class="link-tile" href="https://mausam.imd.gov.in/imd_latest/contents/index_radar.php?id=Srinagar" target="_blank" rel="noopener noreferrer">
+              <span>IMD Srinagar Doppler Radar<small>Live snow/rain cells</small></span><span>↗</span>
+            </a>
+            <a class="link-tile" href="https://www.jammukashmircablecar.com/" target="_blank" rel="noopener noreferrer">
+              <span>JKCCC Gulmarg Gondola<small>Official cable car portal</small></span><span>↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title" style="margin-bottom:4px;">Reliable Local News Outlets</h3>
+          <p class="small muted" style="margin:0 0 10px;">Browsers block standalone HTML files from scraping RSS/news via CORS—tap below to check the latest closure and restoration headlines.</p>
+          <div class="links-grid">
+            <a class="link-tile" href="https://www.greaterkashmir.com/" target="_blank" rel="noopener noreferrer">
+              <span>Greater Kashmir<small>greaterkashmir.com</small></span><span>↗</span>
+            </a>
+            <a class="link-tile" href="https://kashmirlife.net/" target="_blank" rel="noopener noreferrer">
+              <span>Kashmir Life<small>kashmirlife.net</small></span><span>↗</span>
+            </a>
+            <a class="link-tile" href="https://www.dailyexcelsior.com/" target="_blank" rel="noopener noreferrer">
+              <span>Daily Excelsior<small>dailyexcelsior.com</small></span><span>↗</span>
+            </a>
+            <a class="link-tile" href="https://risingkashmir.com/" target="_blank" rel="noopener noreferrer">
+              <span>Rising Kashmir<small>risingkashmir.com</small></span><span>↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- One-Tap TCU Numbers -->
+      <div class="card">
+        <h3 class="card-title" style="margin-bottom:10px;">One-Tap J&amp;K Traffic Control Unit (TCU) &amp; Emergency Numbers</h3>
+        <div class="tcu-grid">
+          <div class="tcu-box">
+            <h4>TCU Jammu</h4>
+            <a class="tel-chip" href="tel:01912459048">0191-2459048</a>
+            <a class="tel-chip" href="tel:01912740550">0191-2740550</a>
+            <a class="tel-chip" href="tel:9419147732">9419147732</a>
+            <a class="tel-chip" href="tel:103">103</a>
+          </div>
+          <div class="tcu-box">
+            <h4>TCU Srinagar</h4>
+            <a class="tel-chip" href="tel:01942450022">0194-2450022</a>
+            <a class="tel-chip" href="tel:01942485396">0194-2485396</a>
+            <a class="tel-chip" href="tel:18001807091">1800-180-7091</a>
+            <a class="tel-chip" href="tel:103">103</a>
+          </div>
+          <div class="tcu-box">
+            <h4>TCU Ramban / Udhampur / Helplines</h4>
+            <a class="tel-chip" href="tel:9419993745">Ramban: 9419993745</a>
+            <a class="tel-chip" href="tel:18001807043">1800-180-7043</a>
+            <a class="tel-chip" href="tel:8491928625">Udhampur: 8491928625</a>
+            <a class="tel-chip" href="tel:1073">Traffic: 1073</a>
+            <a class="tel-chip" href="tel:112">Emergency: 112</a>
+            <a class="tel-chip" href="tel:+916006822393">Gondola: +91 6006822393</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TAB 3: TRIP & PREP GUIDE ===================== -->
+    <section id="tab-guide" class="tab-panel">
+      <div class="card">
+        <div class="card-header">
+          <h2 class="card-title">Jan 1–8, 2027 Itinerary Timeline (+ Jan 9 Buffer)</h2>
+          <span class="badge badge-glacier">Total Drive: ~1,810–1,880 km</span>
+        </div>
+        <div class="timeline">
+          <div class="day-card">
+            <div class="day-head"><span class="day-date">Jan 1 · Friday</span><span class="badge badge-optional">~600–620 km • 9.5–11 hrs</span></div>
+            <div class="day-route">Gurugram → Jammu</div>
+            <div class="small"><strong>Stay:</strong> Radisson Blu Jammu (Narwal Bala Bypass Road)</div>
+            <div class="day-note">Leave 5:30–6:00 AM ahead of Haryana/Punjab fog. <strong>Parking Alert:</strong> Indoor ceiling limit is 182 cm vs Thar Roxx 1,923 mm height—confirm outdoor/surface valet.</div>
+          </div>
+          <div class="day-card">
+            <div class="day-head"><span class="day-date">Jan 2 · Saturday</span><span class="badge badge-optional">~250–265 km • 6–7.5 hrs</span></div>
+            <div class="day-route">Jammu → Srinagar</div>
+            <div class="small"><strong>Stay:</strong> The Orchard Retreat &amp; Spa (Zakura, N1/2)</div>
+            <div class="day-note">Call TCU Jammu/Ramban before leaving. Clear Navyug Tunnel in daylight. Northern Srinagar base avoids downtown traffic toward Gulmarg.</div>
+          </div>
+          <div class="day-card">
+            <div class="day-head"><span class="day-date">Jan 3 · Sunday</span><span class="badge badge-glacier">Local only</span></div>
+            <div class="day-route">Srinagar Rest &amp; Lakes</div>
+            <div class="small"><strong>Stay:</strong> The Orchard Retreat &amp; Spa (N2/2)</div>
+            <div class="day-note">Relaxed Shikara ride on Dal/Nigeen Lake &amp; Mughal Gardens. Property has kids' play area, indoor games &amp; mini theatre for Naina.</div>
+          </div>
+          <div class="day-card">
+            <div class="day-head"><span class="day-date">Jan 4 · Monday</span><span class="badge badge-optional">~56 km • 1.5–2 hrs</span></div>
+            <div class="day-route">Srinagar → Gulmarg</div>
+            <div class="small"><strong>Stay:</strong> Hotel Hilltop Gulmarg (N1/2)</div>
+            <div class="day-note">Daylight climb via Narbal, Magam &amp; Tangmarg. Switch to 4H on snow/slush; keep snow chains accessible. ~290 m walk to Gondola base.</div>
+          </div>
+          <div class="day-card gondola">
+            <div class="day-head"><span class="day-date">Jan 5 · Tuesday</span><span class="badge badge-important">Gondola Phase 1</span></div>
+            <div class="day-route">Gulmarg • Kongdoori Snow Day</div>
+            <div class="small"><strong>Stay:</strong> Hotel Hilltop Gulmarg (N2/2)</div>
+            <div class="day-note">Thar stays parked! Walk ~290 m to Gondola base (8:30–10:30 AM ideal). Central heating on-site—ask desk about room thermostat control.</div>
+          </div>
+          <div class="day-card">
+            <div class="day-head"><span class="day-date">Jan 6 · Wednesday</span><span class="badge badge-optional">~56 km • 1.5–2 hrs</span></div>
+            <div class="day-route">Gulmarg → Srinagar</div>
+            <div class="small"><strong>Stay:</strong> The Orchard Retreat &amp; Spa</div>
+            <div class="day-note">Descend midday (11:00 AM–2:00 PM) after morning frost eases. Use engine braking in 4H/4L rather than riding foot brakes.</div>
+          </div>
+          <div class="day-card">
+            <div class="day-head"><span class="day-date">Jan 7 · Thursday</span><span class="badge badge-optional">~250–265 km • 6–7.5 hrs</span></div>
+            <div class="day-route">Srinagar → Jammu</div>
+            <div class="small"><strong>Stay:</strong> Radisson Blu Jammu (Narwal Bala Bypass)</div>
+            <div class="day-note">Leave 7:30–8:00 AM after checking TCU Srinagar. Allow extra 30–40 min from Zakura to join NH-44 south. Outdoor parking again.</div>
+          </div>
+          <div class="day-card">
+            <div class="day-head"><span class="day-date">Jan 8 · Friday (+ Jan 9 Buffer)</span><span class="badge badge-emerald">~600–620 km • 9.5–11 hrs</span></div>
+            <div class="day-route">Jammu → Gurugram</div>
+            <div class="small"><strong>Home!</strong> Jan 9 (Sat) reserved as weather buffer day.</div>
+            <div class="day-note">Early start ahead of highway fog. Take relaxed meal breaks across Punjab &amp; Haryana.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="card">
+          <h3 class="card-title" style="margin-bottom:8px;">Phase 1 Gondola Summary (Tue, Jan 5)</h3>
+          <div class="tcu-grid" style="margin-bottom:10px;">
+            <div class="tcu-box" style="text-align:center;"><h4>Opens</h4><strong>8:30 AM</strong></div>
+            <div class="tcu-box" style="text-align:center;"><h4>Last Upward</h4><strong style="color:var(--amber);">3:30 PM</strong></div>
+            <div class="tcu-box" style="text-align:center;"><h4>Last Return</h4><strong>5:00 PM</strong></div>
+          </div>
+          <ul style="margin:0; padding-left:18px; font-size:13px; color:var(--text-muted);">
+            <li><strong>Forenoon sweet spot:</strong> Walk over from Hotel Hilltop (~290 m) between <strong>8:30 and 10:30 AM</strong> for shorter queues.</li>
+            <li><strong>No refunds for late reporting</strong> past your ticket slot / 3:30 PM cutoff.</li>
+            <li><strong>Maintenance note:</strong> 2nd/4th Monday maintenance does <strong>not</strong> affect Tuesday, Jan 5.</li>
+            <li><strong>Mandatory at gate:</strong> Printed e-tickets/QR codes + <strong>physical govt photo IDs</strong> for Sarthak, Manisha &amp; Naina.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title" style="margin-bottom:8px;">Thar Roxx AX7L 4x4 Diesel MT Winter Tips</h3>
+          <ul style="margin:0; padding-left:18px; font-size:13px; color:var(--text-muted);">
+            <li><strong>Glow-plug preheat:</strong> Turn ignition ON and wait for the yellow coil light to turn off completely before cranking; repeat once below -5°C.</li>
+            <li><strong>Anti-gel additive:</strong> Add to diesel tank before the Gulmarg climb; keep bottle inside the warm cabin, never the freezing boot.</li>
+            <li><strong>Tangmarg checkpoint:</strong> Under snowfall advisories, police restrict the final climb to 4x4s or chained cars. Keep snow chains handy even in 4H.</li>
+            <li><strong>Engine braking downhill (Jan 6):</strong> Use 2nd/3rd gear in 4H/4L on icy hairpins instead of riding the foot brake.</li>
+            <li><strong>Overnight frost:</strong> Lift wiper blades up off the windshield in Gulmarg &amp; avoid pulling the parking brake hard if wet/freezing.</li>
+            <li><strong>Tyre pressures:</strong> Cold snaps drop PSI noticeably—check pressures on freezing mornings with your 12V digital inflator.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== CLOUD SYNC & BACKUP MODAL ===================== -->
+  <div id="sync-modal" class="modal-backdrop no-print" role="dialog" aria-modal="true" aria-labelledby="sync-modal-title">
+    <div class="modal">
+      <div class="modal-head">
+        <h3 id="sync-modal-title">Cloud Sync &amp; JSON Backup</h3>
+        <button class="btn btn-sm" onclick="closeSyncModal()">✕ Close</button>
+      </div>
+
+      <div class="field" style="margin-bottom:12px;">
+        <label>I am:</label>
+        <div class="flex-row">
+          <button id="id-btn-sarthak" class="sub-pill active" onclick="setActiveUser('Sarthak')">Sarthak</button>
+          <button id="id-btn-manisha" class="sub-pill" onclick="setActiveUser('Manisha')">Manisha</button>
+          <span class="small muted">Tags all your check-offs, edits &amp; road status logs.</span>
+        </div>
+      </div>
+
+      <hr style="border:none; border-top:1px solid var(--border); margin:12px 0;" />
+
+      <h4 style="margin:0 0 6px; font-size:14px;">Firebase Firestore Real-Time Sync (Optional)</h4>
+      <div class="field" style="margin-bottom:8px;">
+        <label for="fb-room-id">Shared Trip Room ID (Firestore path: tripChecklists/{roomId})</label>
+        <input id="fb-room-id" class="input" type="text" value="kashmir-jan2027-mishra" />
+      </div>
+      <div class="field" style="margin-bottom:8px;">
+        <label for="fb-raw-paste">Paste raw firebaseConfig JS/JSON (auto-parses safely without eval)</label>
+        <textarea id="fb-raw-paste" class="textarea" rows="3" placeholder='const firebaseConfig = { apiKey: "...", projectId: "...", ... };' oninput="parsePastedFirebaseConfig()"></textarea>
+      </div>
+      <div class="form-grid-2" style="margin-bottom:10px;">
+        <div class="field"><label for="fb-apiKey">apiKey</label><input id="fb-apiKey" class="input" type="text" /></div>
+        <div class="field"><label for="fb-authDomain">authDomain</label><input id="fb-authDomain" class="input" type="text" /></div>
+        <div class="field"><label for="fb-projectId">projectId</label><input id="fb-projectId" class="input" type="text" /></div>
+        <div class="field"><label for="fb-storageBucket">storageBucket</label><input id="fb-storageBucket" class="input" type="text" /></div>
+        <div class="field"><label for="fb-messagingSenderId">messagingSenderId</label><input id="fb-messagingSenderId" class="input" type="text" /></div>
+        <div class="field"><label for="fb-appId">appId</label><input id="fb-appId" class="input" type="text" /></div>
+      </div>
+
+      <div class="flex-row" style="margin-bottom:10px;">
+        <button class="btn btn-primary btn-sm" onclick="connectFirebase()">Connect &amp; Sync</button>
+        <button class="btn btn-sm" onclick="disconnectFirebase()">Disconnect</button>
+        <button class="btn btn-sm" onclick="pushToCloud(true)">Push Local → Cloud</button>
+        <button class="btn btn-sm" onclick="pullFromCloud()">Pull Cloud → Local</button>
+        <button class="btn btn-sm" onclick="copyConfigBlock()">Copy Config Block for HTML</button>
+      </div>
+      <div id="sync-modal-msg" class="small muted" style="margin-bottom:8px;">Status: Local Only (browser localStorage).</div>
+
+      <details>
+        <summary>Setup Guide: Share with Manisha via Firebase + GitHub Pages (5 Steps)</summary>
+        <ol class="small" style="color:var(--text-muted); padding-left:18px; margin-top:6px;">
+          <li>Go to <strong>console.firebase.google.com</strong> → Create a free Spark plan project.</li>
+          <li>Build → <strong>Firestore Database</strong> → Create database (start in test mode, then tighten rules below).</li>
+          <li>Project Settings → Register a <strong>Web app</strong> → copy the <code>firebaseConfig</code> object and paste it above.</li>
+          <li>In Firestore → Rules, scope access to your room path:
+            <div class="code-box mt-2">rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /tripChecklists/{tripId} {
+      allow read, write: if true; // Restrict or delete after Jan 9, 2027!
+    }
+  }
+}</div>
+          </li>
+          <li>Upload this HTML file (with <code>DEFAULT_FIREBASE_CONFIG</code> filled in) to <strong>GitHub Pages</strong> or <strong>Netlify</strong> and share the URL with Manisha. (Or skip Firebase entirely and share JSON backups via WhatsApp below!)</li>
+        </ol>
+      </details>
+
+      <hr style="border:none; border-top:1px solid var(--border); margin:14px 0;" />
+
+      <h4 style="margin:0 0 8px; font-size:14px;">Manual JSON Export / Import (WhatsApp Backup)</h4>
+      <div class="flex-row">
+        <button class="btn btn-sm" onclick="exportJson()">Download JSON Backup</button>
+        <button class="btn btn-sm btn-glacier" onclick="document.getElementById('import-file-input').click()">Upload / Import JSON</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- IMPORT MODE MODAL -->
+  <div id="import-modal" class="modal-backdrop no-print" role="dialog" aria-modal="true">
+    <div class="modal" style="max-width:440px;">
+      <div class="modal-head">
+        <h3>Import JSON Backup</h3>
+        <button class="btn btn-sm" onclick="closeImportModal()">✕</button>
+      </div>
+      <p id="import-summary" class="small muted"></p>
+      <div style="display:flex; flex-direction:column; gap:8px; margin:12px 0;">
+        <label style="display:flex; align-items:flex-start; gap:8px; cursor:pointer; font-size:13px;">
+          <input type="radio" name="import-mode" value="merge" checked />
+          <span><strong>Merge (recommended):</strong> Keep newer updates by timestamp and add custom items.</span>
+        </label>
+        <label style="display:flex; align-items:flex-start; gap:8px; cursor:pointer; font-size:13px;">
+          <input type="radio" name="import-mode" value="replace" />
+          <span><strong>Replace All:</strong> Overwrite local checklist &amp; road log with imported file.</span>
+        </label>
+      </div>
+      <div class="flex-row" style="justify-content:flex-end;">
+        <button class="btn btn-sm" onclick="closeImportModal()">Cancel</button>
+        <button class="btn btn-sm btn-primary" onclick="confirmImport()">Apply Import</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- RESET CONFIRM MODAL -->
+  <div id="reset-modal" class="modal-backdrop no-print" role="dialog" aria-modal="true">
+    <div class="modal" style="max-width:420px;">
+      <div class="modal-head">
+        <h3>Reset Checklist Defaults?</h3>
+        <button class="btn btn-sm" onclick="closeResetModal()">✕</button>
+      </div>
+      <p class="small muted">This restores all default items as unchecked. Choose whether to keep custom items.</p>
+      <div class="flex-row" style="justify-content:flex-end; margin-top:12px;">
+        <button class="btn btn-sm" onclick="executeReset(false)">Reset &amp; Keep Custom</button>
+        <button class="btn btn-sm btn-danger" onclick="executeReset(true)">Full Reset</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast no-print"></div>
+
+  <footer>
+    Offline-first single-file app • Zero external CSS/font dependencies • Safe winter driving in the Thar Roxx!
+  </footer>
+
+  <script>
+    // =========================================================================
+    // OPTIONAL: Paste your Firebase Web App config here before deploying to
+    // GitHub Pages / Netlify so Manisha & Sarthak auto-connect on load.
+    // =========================================================================
+    const DEFAULT_FIREBASE_CONFIG = {
+      apiKey: "",
+      authDomain: "",
+      projectId: "",
+      storageBucket: "",
+      messagingSenderId: "",
+      appId: ""
+    };
+
+    const STORAGE_KEY = 'kashmir_winter_checklist_v2';
+    const WEATHER_CACHE_KEY = 'kashmir_winter_weather_cache_v1';
+    const FB_CONFIG_KEY = 'kashmir_winter_fb_config_v1';
+    const FB_ROOM_KEY = 'kashmir_winter_fb_room_v1';
+    const USER_KEY = 'kashmir_winter_active_user_v1';
+    const OWNERS = ['Sarthak', 'Manisha', 'Both', 'Naina'];
+
+    const CATEGORIES = [
+      { id: 'vehicle', name: '1. Thar Roxx AX7L 4x4 Diesel MT Prep' },
+      { id: 'docs', name: '2. Documents, Permits & Tech / SIMs' },
+      { id: 'adults', name: '3. Winter Clothing — Sarthak & Manisha' },
+      { id: 'naina', name: '4. Winter Gear & Comfort — Naina (8 yrs)' },
+      { id: 'health', name: '5. Health, First Aid & Winter Care' },
+      { id: 'departure', name: '6. Key Departure & Drive-Leg Checks' }
+    ];
+
+    const DEFAULT_ITEMS = [
+      // 1. Vehicle
+      { id: 'v1', cat: 'vehicle', title: 'Snow chains matched to tyre size + dry test-fit before leaving', note: 'Confirm 19" AX7L rim fit at home in Gurugram; pack gloves.', priority: 'critical', owner: 'Sarthak', done: false },
+      { id: 'v2', cat: 'vehicle', title: 'Winter diesel anti-gel additive', note: 'Keep inside warm cabin, never in the freezing boot.', priority: 'critical', owner: 'Sarthak', done: false },
+      { id: 'v3', cat: 'vehicle', title: 'Battery & alternator cold-crank check', note: '', priority: 'important', owner: 'Sarthak', done: false },
+      { id: 'v4', cat: 'vehicle', title: 'Glow-plug cycling check', note: 'Verify clean cold-start preheat indicator.', priority: 'important', owner: 'Sarthak', done: false },
+      { id: 'v5', cat: 'vehicle', title: 'Coolant/antifreeze & -10°C windshield washer fluid', note: '', priority: 'important', owner: 'Sarthak', done: false },
+      { id: 'v6', cat: 'vehicle', title: '12V digital air inflator & pressure gauge', note: 'Cold snaps drop tyre PSI.', priority: 'important', owner: 'Sarthak', done: false },
+      { id: 'v7', cat: 'vehicle', title: 'Tow strap + rated D-shackles', note: '4x4 recovery essentials.', priority: 'important', owner: 'Sarthak', done: false },
+      { id: 'v8', cat: 'vehicle', title: 'Portable lithium jump-starter (kept warm)', note: '', priority: 'important', owner: 'Sarthak', done: false },
+      { id: 'v9', cat: 'vehicle', title: 'Ice scraper & snow brush', note: '', priority: 'important', owner: 'Sarthak', done: false },
+      { id: 'v10', cat: 'vehicle', title: 'Microfiber & anti-fog glass cloth', note: '', priority: 'optional', owner: 'Sarthak', done: false },
+      { id: 'v11', cat: 'vehicle', title: 'Tyre puncture repair kit', note: '', priority: 'important', owner: 'Sarthak', done: false },
+      { id: 'v12', cat: 'vehicle', title: 'Dashcam SD card formatted + spare card', note: '', priority: 'optional', owner: 'Sarthak', done: false },
+      { id: 'v13', cat: 'vehicle', title: 'Spare key kept separate from main key', note: 'Keep with Manisha; never lock both inside.', priority: 'important', owner: 'Both', done: false },
+      { id: 'v14', cat: 'vehicle', title: 'Headlamps/torches + extra batteries', note: '', priority: 'important', owner: 'Sarthak', done: false },
+      { id: 'v15', cat: 'vehicle', title: 'Reflective warning triangle + basic tool kit', note: '', priority: 'optional', owner: 'Sarthak', done: false },
+      { id: 'v16', cat: 'vehicle', title: 'First-service / fluid check (incl. DEF/AdBlue level)', note: '', priority: 'critical', owner: 'Sarthak', done: false },
+      { id: 'v17', cat: 'vehicle', title: 'Call Radisson Blu Jammu to confirm outdoor/surface SUV parking', note: 'Indoor ceiling limit is 182 cm vs Thar Roxx 1,923 mm height!', priority: 'critical', owner: 'Sarthak', done: false },
+
+      // 2. Docs & SIMs
+      { id: 'd1', cat: 'docs', title: 'Printed Phase 1 Gulmarg Gondola e-tickets & QR codes (Tue Jan 5)', note: 'Cell coverage is patchy at the meadow.', priority: 'critical', owner: 'Both', done: false },
+      { id: 'd2', cat: 'docs', title: 'Physical govt photo IDs matching ticket names (Sarthak, Manisha & Naina)', note: 'Phone photos not consistently accepted at boarding gate.', priority: 'critical', owner: 'Both', done: false },
+      { id: 'd3', cat: 'docs', title: 'Vehicle RC + Insurance + PUC + Driving License (physical copies)', note: '', priority: 'critical', owner: 'Sarthak', done: false },
+      { id: 'd4', cat: 'docs', title: 'FASTag topped up with NH-44 buffer balance', note: '', priority: 'important', owner: 'Sarthak', done: false },
+      { id: 'd5', cat: 'docs', title: 'Printed hotel confirmations', note: 'Radisson Blu Jammu (Jan 1 & 7), Orchard Retreat Srinagar (Jan 2–3 & 6), Hotel Hilltop Gulmarg (Jan 4–5).', priority: 'important', owner: 'Manisha', done: false },
+      { id: 'd6', cat: 'docs', title: 'Offline Google Maps downloaded (Haryana/Punjab/J&K/Gulmarg)', note: '', priority: 'important', owner: 'Both', done: false },
+      { id: 'd7', cat: 'docs', title: 'Confirm active postpaid SIM', note: 'Out-of-state prepaid SIMs do NOT work in J&K (blocks calls & bank OTPs).', priority: 'critical', owner: 'Both', done: false },
+      { id: 'd8', cat: 'docs', title: '12V fast car charger & spare cables', note: '', priority: 'important', owner: 'Both', done: false },
+      { id: 'd9', cat: 'docs', title: 'Power banks (kept warm inside jacket pockets)', note: '', priority: 'important', owner: 'Both', done: false },
+      { id: 'd10', cat: 'docs', title: 'Cash ₹10,000–15,000 in ₹100/200/500 notes', note: 'Boot rentals, sledging, ponies, tips & dhabas.', priority: 'important', owner: 'Sarthak', done: false },
+      { id: 'd11', cat: 'docs', title: 'Saved J&K TCU helpline numbers in phone contacts', note: 'Jammu, Srinagar & Ramban numbers in Weather tab.', priority: 'critical', owner: 'Both', done: false },
+
+      // 3. Adults Clothing
+      { id: 'a1', cat: 'adults', title: 'Thermal base layers (merino/synthetic) × 2–3 sets each', note: 'Avoid cotton base layers.', priority: 'critical', owner: 'Both', done: false },
+      { id: 'a2', cat: 'adults', title: 'Fleece mid-layers / sweaters', note: '', priority: 'important', owner: 'Both', done: false },
+      { id: 'a3', cat: 'adults', title: 'Insulated down or waterproof windproof shell jackets', note: 'Essential for Kongdoori wind chill.', priority: 'critical', owner: 'Both', done: false },
+      { id: 'a4', cat: 'adults', title: 'Snow-resistant / windproof trousers', note: '', priority: 'important', owner: 'Both', done: false },
+      { id: 'a5', cat: 'adults', title: 'Waterproof high-traction boots + thick wool socks', note: '', priority: 'critical', owner: 'Both', done: false },
+      { id: 'a6', cat: 'adults', title: 'Wool beanies + fleece neck gaiters / buffs', note: '', priority: 'important', owner: 'Both', done: false },
+      { id: 'a7', cat: 'adults', title: 'Waterproof insulated gloves for Kongdoori', note: '', priority: 'critical', owner: 'Both', done: false },
+      { id: 'a8', cat: 'adults', title: 'UV sunglasses for snow glare', note: '', priority: 'optional', owner: 'Both', done: false },
+      { id: 'a9', cat: 'adults', title: 'Nightwear & warm lounge socks', note: '', priority: 'optional', owner: 'Both', done: false },
+
+      // 4. Naina (8 yrs)
+      { id: 'n1', cat: 'naina', title: '3× thermal inner sets', note: '', priority: 'critical', owner: 'Manisha', done: false },
+      { id: 'n2', cat: 'naina', title: 'Fleece mid-layers', note: '', priority: 'important', owner: 'Manisha', done: false },
+      { id: 'n3', cat: 'naina', title: 'Waterproof snow jacket & snow pants / bib', note: 'Or rent snow-overalls at Tangmarg.', priority: 'critical', owner: 'Manisha', done: false },
+      { id: 'n4', cat: 'naina', title: 'Waterproof insulated snow boots + extra wool socks', note: '', priority: 'critical', owner: 'Manisha', done: false },
+      { id: 'n5', cat: 'naina', title: '2 pairs of waterproof gloves/mittens (one dries overnight)', note: '', priority: 'critical', owner: 'Manisha', done: false },
+      { id: 'n6', cat: 'naina', title: 'Ear-covering beanie & neck gaiter', note: '', priority: 'important', owner: 'Manisha', done: false },
+      { id: 'n7', cat: 'naina', title: 'Cabin daypack with spare socks + dry pants for sledging/Gondola', note: '', priority: 'important', owner: 'Manisha', done: false },
+      { id: 'n8', cat: 'naina', title: 'Lip balm & kid-safe moisturizer', note: '', priority: 'important', owner: 'Manisha', done: false },
+      { id: 'n9', cat: 'naina', title: 'Favorite car snacks & insulated hot chocolate/water flask', note: '', priority: 'important', owner: 'Naina', done: false },
+      { id: 'n10', cat: 'naina', title: 'iPad downloaded movies/shows + headphones + coloring book', note: '', priority: 'optional', owner: 'Naina', done: false },
+      { id: 'n11', cat: 'naina', title: 'Car blanket & travel neck pillow', note: '', priority: 'optional', owner: 'Naina', done: false },
+      { id: 'n12', cat: 'naina', title: 'Compact slip-on shoes for hotels', note: '', priority: 'optional', owner: 'Naina', done: false },
+
+      // 5. Health & First Aid
+      { id: 'h1', cat: 'health', title: "Kids' paracetamol/ibuprofen + thermometer", note: '', priority: 'critical', owner: 'Manisha', done: false },
+      { id: 'h2', cat: 'health', title: 'ORS sachets', note: '', priority: 'important', owner: 'Manisha', done: false },
+      { id: 'h3', cat: 'health', title: 'Adhesive bandages & blister plasters', note: '', priority: 'important', owner: 'Manisha', done: false },
+      { id: 'h4', cat: 'health', title: 'Regular family prescriptions', note: '', priority: 'critical', owner: 'Both', done: false },
+      { id: 'h5', cat: 'health', title: 'Motion sickness meds for Tangmarg climbs', note: '', priority: 'important', owner: 'Manisha', done: false },
+      { id: 'h6', cat: 'health', title: 'SPF 50+ sunscreen for snow UV', note: '', priority: 'important', owner: 'Manisha', done: false },
+      { id: 'h7', cat: 'health', title: 'Lip balm & heavy cold cream', note: '', priority: 'important', owner: 'Manisha', done: false },
+      { id: 'h8', cat: 'health', title: 'Wet wipes + hand sanitizer + pocket tissues', note: '', priority: 'important', owner: 'Both', done: false },
+      { id: 'h9', cat: 'health', title: 'Disposable hand/toe warmer packs for Jan 5 Kongdoori', note: '', priority: 'optional', owner: 'Both', done: false },
+      { id: 'h10', cat: 'health', title: '2 stainless steel thermos flasks', note: '', priority: 'important', owner: 'Both', done: false },
+
+      // 6. Departure & Drive-Leg Checks
+      { id: 'dp1', cat: 'departure', title: 'Dec 31: Pack small overnight cabin bag for Radisson Blu Jammu', note: 'Keeps roof/boot packed overnight.', priority: 'important', owner: 'Both', done: false },
+      { id: 'dp2', cat: 'departure', title: 'Jan 1: Roll out of Gurugram 5:30–6:00 AM ahead of Haryana/Punjab fog', note: '', priority: 'critical', owner: 'Both', done: false },
+      { id: 'dp3', cat: 'departure', title: 'Jan 2: Call TCU Jammu/Ramban before leaving; clear Navyug Tunnel in daylight', note: '', priority: 'critical', owner: 'Sarthak', done: false },
+      { id: 'dp4', cat: 'departure', title: 'Jan 4: Switch to 4H as needed on Tangmarg–Gulmarg snow/slush', note: '', priority: 'important', owner: 'Sarthak', done: false },
+      { id: 'dp5', cat: 'departure', title: 'Jan 5: Walk ~290 m from Hilltop to Gondola Phase 1 gate 8:30–10:30 AM', note: 'Bring printed QR + physical IDs.', priority: 'critical', owner: 'Both', done: false },
+      { id: 'dp6', cat: 'departure', title: 'Jan 6: Descend Gulmarg to Srinagar midday 11 AM–2 PM (engine braking 4H/4L)', note: '', priority: 'important', owner: 'Sarthak', done: false },
+      { id: 'dp7', cat: 'departure', title: 'Jan 7: Leave Orchard Retreat 7:30–8:00 AM after checking TCU Srinagar', note: '', priority: 'critical', owner: 'Sarthak', done: false },
+      { id: 'dp8', cat: 'departure', title: 'Jan 8: Early departure Jammu to Gurugram (keep Jan 9 as buffer)', note: '', priority: 'important', owner: 'Both', done: false }
+    ];
+
+    const LOCATIONS = [
+      { key: 'jammu', name: 'Jammu', lat: 32.7353, lon: 74.8617, elev: '357 m', note: 'Overnight stopovers: Jan 1 & Jan 7' },
+      { key: 'srinagar', name: 'Srinagar', lat: 34.0857, lon: 74.8056, elev: '1,589 m', note: 'Stay: Jan 2–4 & Jan 6' },
+      { key: 'gulmarg', name: 'Gulmarg', lat: 34.0415, lon: 74.3704, elev: '2,650 m', note: 'Stay: Jan 4–6 • Gondola Phase 1: Jan 5' }
+    ];
+
+    const TRIP_DATES = [
+      { date: '2027-01-01', label: 'Jan 1 (Fri)', cities: ['jammu'], tag: 'Gurugram → Jammu' },
+      { date: '2027-01-02', label: 'Jan 2 (Sat)', cities: ['jammu', 'srinagar'], tag: 'Jammu → Srinagar' },
+      { date: '2027-01-03', label: 'Jan 3 (Sun)', cities: ['srinagar'], tag: 'Srinagar Rest' },
+      { date: '2027-01-04', label: 'Jan 4 (Mon)', cities: ['srinagar', 'gulmarg'], tag: 'Srinagar → Gulmarg' },
+      { date: '2027-01-05', label: 'Jan 5 (Tue)', cities: ['gulmarg'], tag: 'Gulmarg (Gondola!)', gondola: true },
+      { date: '2027-01-06', label: 'Jan 6 (Wed)', cities: ['gulmarg', 'srinagar'], tag: 'Gulmarg → Srinagar' },
+      { date: '2027-01-07', label: 'Jan 7 (Thu)', cities: ['srinagar', 'jammu'], tag: 'Srinagar → Jammu' },
+      { date: '2027-01-08', label: 'Jan 8 (Fri)', cities: ['jammu'], tag: 'Jammu → Gurugram' }
+    ];
+
+    let appState = {
+      items: [],
+      roadNote: '',
+      roadNoteMeta: null,
+      updatedAt: 0,
+      updatedBy: 'Sarthak',
+      collapsed: {}
+    };
+
+    let weatherData = null;
+    let weatherUpdatedAt = null;
+    let tempUnit = 'C';
+    let weatherView = 'matrix';
+    let activeUser = 'Sarthak';
+    let pendingImportData = null;
+
+    // Firebase runtime refs
+    let fbApp = null, fbDb = null, fbUnsub = null, fbDocRef = null, fbApi = null;
+    let isApplyingRemote = false;
+    let syncDebounceTimer = null;
+
+    // ---------------- Utilities ----------------
+    function escapeHtml(str) {
+      return String(str == null ? '' : str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    let toastTimer;
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove('show'), 2600);
+    }
+
+    function formatIST(ts) {
+      try {
+        return new Intl.DateTimeFormat('en-IN', {
+          timeZone: 'Asia/Kolkata',
+          day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit'
+        }).format(new Date(ts)) + ' IST';
+      } catch (e) {
+        return new Date(ts).toLocaleString();
+      }
+    }
+
+    function fmtTemp(c) {
+      if (c == null || Number.isNaN(Number(c))) return '—';
+      const val = tempUnit === 'F' ? (c * 9 / 5 + 32) : c;
+      return `${Math.round(val)}°${tempUnit}`;
+    }
+
+    function updateCountdown() {
+      const now = new Date();
+      const istStr = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Kolkata', year: 'numeric', month: '2-digit', day: '2-digit' }).format(now);
+      const todayMs = new Date(istStr + 'T00:00:00+05:30').getTime();
+      const startMs = new Date('2027-01-01T00:00:00+05:30').getTime();
+      const endMs = new Date('2027-01-08T00:00:00+05:30').getTime();
+      const diffDays = Math.round((startMs - todayMs) / 86400000);
+      const el = document.getElementById('countdown-text');
+      if (diffDays > 0) {
+        el.textContent = `${diffDays} day${diffDays === 1 ? '' : 's'} to departure • Jan 1, 2027`;
+      } else if (todayMs <= endMs) {
+        const dayNum = Math.round((todayMs - startMs) / 86400000) + 1;
+        el.textContent = `Trip Day ${dayNum} of 8 • Safe Travels!`;
+      } else {
+        el.textContent = `Trip Completed • Jan 1–8, 2027`;
+      }
+    }
+
+    // ---------------- Storage ----------------
+    function loadLocalState() {
+      try {
+        const savedUser = localStorage.getItem(USER_KEY);
+        if (savedUser === 'Manisha' || savedUser === 'Sarthak') activeUser = savedUser;
+
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          appState.items = Array.isArray(parsed.items) ? parsed.items : cloneDefaults();
+          appState.roadNote = typeof parsed.roadNote === 'string' ? parsed.roadNote : '';
+          appState.roadNoteMeta = parsed.roadNoteMeta || null;
+          appState.updatedAt = parsed.updatedAt || 0;
+          appState.updatedBy = parsed.updatedBy || activeUser;
+          appState.collapsed = parsed.collapsed || {};
+        } else {
+          appState.items = cloneDefaults();
+        }
+      } catch (e) {
+        appState.items = cloneDefaults();
+      }
+
+      try {
+        const wRaw = localStorage.getItem(WEATHER_CACHE_KEY);
+        if (wRaw) {
+          const wp = JSON.parse(wRaw);
+          weatherData = wp.data || null;
+          weatherUpdatedAt = wp.updatedAt || null;
+        }
+      } catch (e) {}
+    }
+
+    function cloneDefaults() {
+      return DEFAULT_ITEMS.map(item => ({
+        id: item.id,
+        cat: item.cat,
+        title: item.title,
+        note: item.note || '',
+        priority: item.priority || 'important',
+        owner: item.owner || 'Both',
+        done: false,
+        custom: false,
+        updatedAt: 0,
+        updatedBy: 'default'
+      }));
+    }
+
+    function saveLocalState(triggerSync = true) {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+      } catch (e) {}
+      if (triggerSync && !isApplyingRemote && fbDocRef) {
+        scheduleCloudPush();
+      }
+    }
+
+    // ---------------- Tabs & Identity ----------------
+    function switchTab(tab) {
+      document.querySelectorAll('.tab-pill').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.tab === tab);
+      });
+      document.querySelectorAll('.tab-panel').forEach(panel => {
+        panel.classList.toggle('active', panel.id === 'tab-' + tab);
+      });
+      if (tab === 'weather' && !weatherData) {
+        fetchAllWeather();
+      }
+    }
+
+    function setActiveUser(user) {
+      activeUser = user;
+      try { localStorage.setItem(USER_KEY, user); } catch (e) {}
+      document.getElementById('active-user-badge').textContent = user;
+      document.getElementById('id-btn-sarthak').classList.toggle('active', user === 'Sarthak');
+      document.getElementById('id-btn-manisha').classList.toggle('active', user === 'Manisha');
+      showToast(`Active user set to ${user}`);
+    }
+
+    // ---------------- Checklist Rendering & Actions ----------------
+    function populateCategorySelect() {
+      const sel = document.getElementById('new-category');
+      sel.innerHTML = CATEGORIES.map(c => `<option value="${escapeHtml(c.id)}">${escapeHtml(c.name)}</option>`).join('');
+    }
+
+    function renderChecklist() {
+      const q = (document.getElementById('filter-search').value || '').trim().toLowerCase();
+      const prio = document.getElementById('filter-priority').value;
+      const owner = document.getElementById('filter-owner').value;
+      const status = document.getElementById('filter-status').value;
+
+      const total = appState.items.length;
+      const done = appState.items.filter(i => i.done).length;
+      const pct = total ? Math.round((done / total) * 100) : 0;
+      const critLeft = appState.items.filter(i => i.priority === 'critical' && !i.done).length;
+
+      document.getElementById('overall-stats').textContent = `${done} / ${total} done (${pct}%)`;
+      document.getElementById('critical-stats').textContent = critLeft === 0 ? 'All critical done!' : `${critLeft} critical left`;
+      document.getElementById('overall-progress-fill').style.width = pct + '%';
+
+      const container = document.getElementById('checklist-container');
+      let html = '';
+
+      CATEGORIES.forEach(cat => {
+        const allCat = appState.items.filter(i => i.cat === cat.id);
+        const catDone = allCat.filter(i => i.done).length;
+        const catPct = allCat.length ? Math.round((catDone / allCat.length) * 100) : 0;
+
+        const visible = allCat.filter(item => {
+          if (prio !== 'all' && item.priority !== prio) return false;
+          if (owner !== 'all' && item.owner !== owner) return false;
+          if (status === 'pending' && item.done) return false;
+          if (status === 'done' && !item.done) return false;
+          if (q && !(`${item.title} ${item.note || ''}`).toLowerCase().includes(q)) return false;
+          return true;
+        });
+
+        if (visible.length === 0 && (q || prio !== 'all' || owner !== 'all' || status !== 'all')) return;
+        const isCollapsed = !!appState.collapsed[cat.id];
+
+        html += `
+          <div class="cat-card ${isCollapsed ? 'collapsed' : ''}">
+            <button class="cat-head" onclick="toggleCategory('${escapeHtml(cat.id)}')">
+              <div class="cat-title-group">
+                <span class="cat-title">${escapeHtml(cat.name)}</span>
+              </div>
+              <div class="cat-meta">
+                <div class="progress-track sm"><div class="progress-fill" style="width:${catPct}%"></div></div>
+                <span class="small muted"><strong>${catDone}</strong>/${allCat.length}</span>
+                <span class="small muted no-print">${isCollapsed ? '▸' : '▾'}</span>
+              </div>
+            </button>
+            <div class="cat-body">
+              ${visible.length === 0 ? '<div class="item-row muted small">No items in this category.</div>' : visible.map(item => `
+                <div class="item-row ${item.done ? 'done' : ''}">
+                  <input class="item-checkbox" type="checkbox" id="chk-${escapeHtml(item.id)}" ${item.done ? 'checked' : ''} onchange="toggleItem('${escapeHtml(item.id)}')" />
+                  <div class="item-main">
+                    <label class="item-title" for="chk-${escapeHtml(item.id)}">${escapeHtml(item.title)}</label>
+                    ${item.note ? `<div class="item-note">${escapeHtml(item.note)}</div>` : ''}
+                    <div class="item-tags">
+                      <span class="badge badge-${escapeHtml(item.priority)}">${escapeHtml(item.priority)}</span>
+                      <button type="button" class="owner-pill" data-owner="${escapeHtml(item.owner)}" onclick="cycleOwner('${escapeHtml(item.id)}')" title="Click to cycle owner">${escapeHtml(item.owner)}</button>
+                      ${item.custom ? '<span class="badge badge-custom">Custom</span>' : ''}
+                    </div>
+                  </div>
+                  ${item.custom ? `<button class="item-del no-print" onclick="deleteItem('${escapeHtml(item.id)}')" title="Delete custom item">✕</button>` : ''}
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
+      });
+
+      container.innerHTML = html || '<div class="card small muted" style="text-align:center;">No items match your current filters.</div>';
+    }
+
+    function toggleItem(id) {
+      const item = appState.items.find(i => i.id === id);
+      if (!item) return;
+      item.done = !item.done;
+      item.updatedAt = Date.now();
+      item.updatedBy = activeUser;
+      appState.updatedAt = item.updatedAt;
+      appState.updatedBy = activeUser;
+      saveLocalState(true);
+      renderChecklist();
+    }
+
+    function cycleOwner(id) {
+      const item = appState.items.find(i => i.id === id);
+      if (!item) return;
+      const idx = OWNERS.indexOf(item.owner);
+      item.owner = OWNERS[(idx + 1) % OWNERS.length];
+      item.updatedAt = Date.now();
+      item.updatedBy = activeUser;
+      appState.updatedAt = item.updatedAt;
+      appState.updatedBy = activeUser;
+      saveLocalState(true);
+      renderChecklist();
+    }
+
+    function addCustomItem(e) {
+      e.preventDefault();
+      const title = document.getElementById('new-title').value.trim();
+      if (!title) return;
+      const cat = document.getElementById('new-category').value;
+      const priority = document.getElementById('new-priority').value;
+      const owner = document.getElementById('new-owner').value;
+      const note = document.getElementById('new-note').value.trim();
+      const now = Date.now();
+      appState.items.push({
+        id: 'c_' + now + '_' + Math.random().toString(36).slice(2, 6),
+        cat, title, note, priority, owner,
+        done: false, custom: true,
+        updatedAt: now, updatedBy: activeUser
+      });
+      appState.collapsed[cat] = false;
+      appState.updatedAt = now;
+      appState.updatedBy = activeUser;
+      document.getElementById('new-title').value = '';
+      document.getElementById('new-note').value = '';
+      saveLocalState(true);
+      renderChecklist();
+      showToast('Added custom item');
+    }
+
+    function deleteItem(id) {
+      appState.items = appState.items.filter(i => i.id !== id);
+      appState.updatedAt = Date.now();
+      appState.updatedBy = activeUser;
+      saveLocalState(true);
+      renderChecklist();
+      showToast('Removed custom item');
+    }
+
+    function toggleCategory(catId) {
+      appState.collapsed[catId] = !appState.collapsed[catId];
+      saveLocalState(false);
+      renderChecklist();
+    }
+
+    function toggleAllCategories(collapse) {
+      CATEGORIES.forEach(c => { appState.collapsed[c.id] = collapse; });
+      saveLocalState(false);
+      renderChecklist();
+    }
+
+    function clearFilters() {
+      document.getElementById('filter-search').value = '';
+      document.getElementById('filter-priority').value = 'all';
+      document.getElementById('filter-owner').value = 'all';
+      document.getElementById('filter-status').value = 'all';
+      renderChecklist();
+    }
+
+    function openResetModal() { document.getElementById('reset-modal').classList.add('open'); }
+    function closeResetModal() { document.getElementById('reset-modal').classList.remove('open'); }
+    function executeReset(removeCustom) {
+      const customs = removeCustom ? [] : appState.items.filter(i => i.custom).map(i => ({ ...i, done: false, updatedAt: Date.now(), updatedBy: activeUser }));
+      appState.items = [...cloneDefaults(), ...customs];
+      appState.updatedAt = Date.now();
+      appState.updatedBy = activeUser;
+      saveLocalState(true);
+      closeResetModal();
+      renderChecklist();
+      showToast(removeCustom ? 'Full checklist reset' : 'Defaults reset (custom items kept)');
+    }
+
+    // ---------------- Road Status Log ----------------
+    function renderRoadNote() {
+      const input = document.getElementById('road-note-input');
+      const disp = document.getElementById('road-note-display');
+      if (document.activeElement !== input) input.value = appState.roadNote || '';
+      if (appState.roadNote && appState.roadNoteMeta) {
+        disp.innerHTML = `<strong>Latest log:</strong> ${escapeHtml(appState.roadNote)} <span class="muted">(${escapeHtml(appState.roadNoteMeta.by || 'Unknown')} • ${escapeHtml(formatIST(appState.roadNoteMeta.at))})</span>`;
+      } else {
+        disp.textContent = 'No road status update logged yet.';
+      }
+    }
+
+    function saveRoadNote() {
+      const val = document.getElementById('road-note-input').value.trim();
+      const now = Date.now();
+      appState.roadNote = val;
+      appState.roadNoteMeta = { by: activeUser, at: now };
+      appState.updatedAt = now;
+      appState.updatedBy = activeUser;
+      saveLocalState(true);
+      renderRoadNote();
+      showToast('Road status log saved');
+    }
+
+    // ---------------- Open-Meteo Weather ----------------
+    function wmoInfo(code) {
+      const map = {
+        0: ['Clear Sky', 'sun'],
+        1: ['Mostly Clear', 'sun'],
+        2: ['Partly Cloudy', 'cloud-sun'],
+        3: ['Overcast', 'cloud'],
+        45: ['Fog / Rime', 'fog'],
+        48: ['Freezing Fog', 'fog'],
+        51: ['Light Drizzle', 'rain'],
+        53: ['Drizzle', 'rain'],
+        55: ['Heavy Drizzle', 'rain'],
+        61: ['Light Rain', 'rain'],
+        63: ['Moderate Rain', 'rain'],
+        65: ['Heavy Rain', 'rain'],
+        66: ['Freezing Rain', 'sleet'],
+        67: ['Heavy Freezing Rain', 'sleet'],
+        71: ['Light Snow', 'snow'],
+        73: ['Moderate Snow', 'snow'],
+        75: ['Heavy Snow', 'snow'],
+        77: ['Snow Grains', 'snow'],
+        80: ['Rain Showers', 'rain'],
+        81: ['Mod. Rain Showers', 'rain'],
+        82: ['Heavy Showers', 'rain'],
+        85: ['Snow Showers', 'snow'],
+        86: ['Heavy Snow Showers', 'snow'],
+        95: ['Thunderstorm', 'storm'],
+        96: ['Thunderstorm / Hail', 'storm'],
+        99: ['Severe Storm', 'storm']
+      };
+      const [label, kind] = map[code] || ['Variable', 'cloud'];
+      return { label, svg: weatherSvg(kind) };
+    }
+
+    function weatherSvg(kind) {
+      if (kind === 'sun') return `<svg class="svg-w" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/></svg>`;
+      if (kind === 'cloud-sun') return `<svg class="svg-w" viewBox="0 0 24 24" fill="none" stroke="#0284c7" stroke-width="2"><path d="M12 2v2m-7.07.93 1.41 1.41M20 12h2M19.07 4.93l-1.41 1.41"/><path d="M16 17H7a4 4 0 0 1-.4-7.98A5 5 0 0 1 16 8a3 3 0 0 1 0 6" stroke="#475569"/></svg>`;
+      if (kind === 'fog') return `<svg class="svg-w" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2"><path d="M4 14h16M6 18h12M3 10h18"/></svg>`;
+      if (kind === 'rain' || kind === 'sleet') return `<svg class="svg-w" viewBox="0 0 24 24" fill="none" stroke="#0284c7" stroke-width="2"><path d="M17.5 14H9a4 4 0 1 1 3.9-4.9A3 3 0 0 1 17.5 14Z" stroke="#475569"/><path d="M8 18l-1 3m5-3l-1 3m5-3l-1 3"/></svg>`;
+      if (kind === 'snow') return `<svg class="svg-w" viewBox="0 0 24 24" fill="none" stroke="#0284c7" stroke-width="2"><path d="M17.5 13H9a4 4 0 1 1 3.9-4.9A3 3 0 0 1 17.5 13Z" stroke="#475569"/><circle cx="9" cy="17" r="1" fill="#0284c7"/><circle cx="13" cy="19" r="1" fill="#0284c7"/><circle cx="16" cy="16.5" r="1" fill="#0284c7"/></svg>`;
+      if (kind === 'storm') return `<svg class="svg-w" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="2"><path d="M17.5 14H9a4 4 0 1 1 3.9-4.9A3 3 0 0 1 17.5 14Z" stroke="#475569"/><polyline points="13 14 10 19 13 19 11 23"/></svg>`;
+      return `<svg class="svg-w" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>`;
+    }
+
+    function riskBadge(cur, minTemp) {
+      if ((cur.snowfall || 0) > 0) return '<span class="badge badge-critical">Snowfall Alert</span>';
+      if (cur.temperature_2m <= 0 || (minTemp != null && minTemp <= 0)) return '<span class="badge badge-important">Sub-Zero / Black Ice Risk</span>';
+      if (cur.weather_code === 45 || cur.weather_code === 48 || cur.temperature_2m < 6) return '<span class="badge badge-important">Fog / Cold Morning</span>';
+      return '<span class="badge badge-emerald">Conditions Clear</span>';
+    }
+
+    async function fetchAllWeather() {
+      const btn = document.getElementById('refresh-weather-btn');
+      const notice = document.getElementById('weather-notice');
+      btn.disabled = true;
+      btn.querySelector('span').textContent = 'Fetching…';
+      notice.style.display = 'none';
+
+      const controller = new AbortController();
+      const timeout = setTimeout(() => controller.abort(), 10000);
+
+      try {
+        const results = {};
+        for (const loc of LOCATIONS) {
+          const url = `https://api.open-meteo.com/v1/forecast?latitude=${loc.lat}&longitude=${loc.lon}&current=temperature_2m,apparent_temperature,weather_code,wind_speed_10m,snowfall,precipitation,cloud_cover&daily=weather_code,temperature_2m_max,temperature_2m_min,snowfall_sum,precipitation_sum,precipitation_probability_max,wind_speed_10m_max&timezone=Asia%2FKolkata&forecast_days=16`;
+          const res = await fetch(url, { signal: controller.signal });
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          results[loc.key] = await res.json();
+        }
+        weatherData = results;
+        weatherUpdatedAt = Date.now();
+        try {
+          localStorage.setItem(WEATHER_CACHE_KEY, JSON.stringify({ data: weatherData, updatedAt: weatherUpdatedAt }));
+        } catch (e) {}
+        showToast('Live weather updated');
+      } catch (err) {
+        notice.style.display = 'block';
+        notice.innerHTML = `<strong>Live fetch unavailable right now</strong> (${escapeHtml(err.name === 'AbortError' ? 'timeout' : 'offline or blocked by preview iframe sandbox')}). Live forecasts activate automatically when this downloaded HTML file is opened directly in a browser or hosted on GitHub Pages / Netlify.${weatherData ? ' Showing last cached forecast.' : ''}`;
+      } finally {
+        clearTimeout(timeout);
+        btn.disabled = false;
+        btn.querySelector('span').textContent = 'Refresh Live Weather';
+        renderWeather();
+      }
+    }
+
+    function setTempUnit(u) {
+      tempUnit = u;
+      document.getElementById('unit-c').classList.toggle('active', u === 'C');
+      document.getElementById('unit-f').classList.toggle('active', u === 'F');
+      renderWeather();
+    }
+
+    function setWeatherView(v) {
+      weatherView = v;
+      document.querySelectorAll('[data-wview]').forEach(b => b.classList.toggle('active', b.dataset.wview === v));
+      renderForecastTable();
+    }
+
+    function renderWeather() {
+      document.getElementById('weather-updated-at').textContent = weatherUpdatedAt
+        ? `Last updated: ${formatIST(weatherUpdatedAt)}`
+        : 'Last updated: Not yet fetched';
+
+      const grid = document.getElementById('current-weather-grid');
+      if (!weatherData) {
+        grid.innerHTML = LOCATIONS.map(l => `
+          <div class="weather-card">
+            <div class="wc-top"><div><h3 class="wc-city">${escapeHtml(l.name)}</h3><div class="wc-elev">${escapeHtml(l.elev)} • ${escapeHtml(l.note)}</div></div></div>
+            <div class="wc-temp muted">—</div>
+            <div class="small muted">Tap "Refresh Live Weather" when online.</div>
+          </div>
+        `).join('');
+        document.getElementById('gondola-watch-banner').innerHTML = `<strong>Gondola Wind &amp; Snow Watch — Tue, Jan 5 (Gulmarg):</strong> Open this file in a browser and click Refresh Live Weather to check expected wind &amp; snowfall.`;
+        renderForecastTable();
+        return;
+      }
+
+      grid.innerHTML = LOCATIONS.map(loc => {
+        const d = weatherData[loc.key];
+        const cur = d.current || {};
+        const minToday = d.daily?.temperature_2m_min?.[0];
+        const info = wmoInfo(cur.weather_code);
+        return `
+          <div class="weather-card">
+            <div class="wc-top">
+              <div>
+                <h3 class="wc-city">${escapeHtml(loc.name)}</h3>
+                <div class="wc-elev">${escapeHtml(loc.elev)} • ${escapeHtml(loc.note)}</div>
+              </div>
+              ${info.svg}
+            </div>
+            <div class="wc-temp">${fmtTemp(cur.temperature_2m)}</div>
+            <div class="flex-row" style="justify-content:space-between;">
+              <span class="small muted">${escapeHtml(info.label)} • Feels ${fmtTemp(cur.apparent_temperature)}</span>
+              ${riskBadge(cur, minToday)}
+            </div>
+            <div class="wc-stats">
+              <div>Wind: <strong>${Math.round(cur.wind_speed_10m || 0)} km/h</strong></div>
+              <div>Snowfall: <strong>${(cur.snowfall || 0).toFixed(1)} cm</strong></div>
+              <div>Precip: <strong>${(cur.precipitation || 0).toFixed(1)} mm</strong></div>
+              <div>Cloud: <strong>${Math.round(cur.cloud_cover || 0)}%</strong></div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      // Gondola Watch Banner (2027-01-05 Gulmarg)
+      const gDaily = weatherData.gulmarg?.daily;
+      const idx = gDaily?.time?.indexOf('2027-01-05');
+      const banner = document.getElementById('gondola-watch-banner');
+      if (idx !== undefined && idx >= 0) {
+        const minT = gDaily.temperature_2m_min[idx];
+        const maxT = gDaily.temperature_2m_max[idx];
+        const snow = gDaily.snowfall_sum[idx] || 0;
+        const wind = gDaily.wind_speed_10m_max[idx] || 0;
+        const warn = wind >= 35 || snow >= 5;
+        banner.className = `banner ${warn ? 'banner-amber' : 'banner-glacier'}`;
+        banner.innerHTML = `<strong>Gondola Wind &amp; Snow Watch — Tue, Jan 5 (Gulmarg):</strong> Min/Max <strong>${fmtTemp(minT)} / ${fmtTemp(maxT)}</strong> • Snowfall <strong>${snow.toFixed(1)} cm</strong> • Max Wind <strong>${Math.round(wind)} km/h</strong>. ${warn ? '⚠️ <strong>High wind/snow alert:</strong> confirm JKCCC Phase 1 operations before walking out.' : 'Conditions look favorable within normal thresholds — still check morning desk status.'}`;
+      } else {
+        banner.className = 'banner banner-glacier';
+        banner.innerHTML = `<strong>Gondola Wind &amp; Snow Watch — Tue, Jan 5 (Gulmarg):</strong> Date is currently outside Open-Meteo's 16-day forecast window. Refresh closer to departure.`;
+      }
+
+      renderForecastTable();
+    }
+
+    function renderForecastTable() {
+      const wrap = document.getElementById('forecast-table-wrap');
+      if (!weatherData) {
+        wrap.innerHTML = '<div class="small muted" style="padding:8px;">No forecast data cached yet.</div>';
+        return;
+      }
+
+      if (weatherView === 'matrix') {
+        const rows = TRIP_DATES.map(td => {
+          const cells = td.cities.map(ck => {
+            const locName = LOCATIONS.find(l => l.key === ck).name;
+            const d = weatherData[ck]?.daily;
+            const idx = d?.time?.indexOf(td.date);
+            if (idx === undefined || idx < 0) return `<div><strong>${escapeHtml(locName)}:</strong> <span class="muted">Outside 16-day window</span></div>`;
+            const info = wmoInfo(d.weather_code[idx]);
+            return `<div style="display:flex;align-items:center;gap:6px;margin:2px 0;">
+              ${info.svg.replace('svg-w', 'svg-i')}
+              <span><strong>${escapeHtml(locName)}:</strong> ${fmtTemp(d.temperature_2m_min[idx])} / ${fmtTemp(d.temperature_2m_max[idx])} • Snow ${(d.snowfall_sum[idx] || 0).toFixed(1)} cm • Precip ${d.precipitation_probability_max[idx] || 0}% • Wind ${Math.round(d.wind_speed_10m_max[idx] || 0)} km/h</span>
+            </div>`;
+          }).join('');
+          return `<tr class="${td.gondola ? 'gondola-highlight' : 'trip-highlight'}">
+            <td><strong>${escapeHtml(td.label)}</strong></td>
+            <td>${escapeHtml(td.tag)}</td>
+            <td>${cells}</td>
+          </tr>`;
+        }).join('');
+        wrap.innerHTML = `<table><thead><tr><th>Trip Date</th><th>Route / Focus</th><th>Forecast for Stopover City(ies)</th></tr></thead><tbody>${rows}</tbody></table>`;
+        return;
+      }
+
+      const d = weatherData[weatherView]?.daily;
+      if (!d) { wrap.innerHTML = ''; return; }
+      const tripSet = new Set(TRIP_DATES.map(t => t.date));
+      const rows = d.time.map((dt, i) => {
+        const info = wmoInfo(d.weather_code[i]);
+        const isTrip = tripSet.has(dt);
+        const isGondola = dt === '2027-01-05' && weatherView === 'gulmarg';
+        return `<tr class="${isGondola ? 'gondola-highlight' : (isTrip ? 'trip-highlight' : '')}">
+          <td><strong>${escapeHtml(dt)}</strong>${isGondola ? ' <span class="badge badge-important">Gondola</span>' : (isTrip ? ' <span class="badge badge-glacier">Trip</span>' : '')}</td>
+          <td><span style="display:inline-flex;align-items:center;gap:6px;">${info.svg.replace('svg-w', 'svg-i')} ${escapeHtml(info.label)}</span></td>
+          <td>${fmtTemp(d.temperature_2m_min[i])} / <strong>${fmtTemp(d.temperature_2m_max[i])}</strong></td>
+          <td>${(d.snowfall_sum[i] || 0).toFixed(1)} cm</td>
+          <td>${d.precipitation_probability_max[i] || 0}%</td>
+          <td>${Math.round(d.wind_speed_10m_max[i] || 0)} km/h</td>
+        </tr>`;
+      }).join('');
+      wrap.innerHTML = `<table><thead><tr><th>Date</th><th>Condition</th><th>Min / Max</th><th>Snow</th><th>Precip %</th><th>Max Wind</th></tr></thead><tbody>${rows}</tbody></table>`;
+    }
+
+    // ---------------- Export / Import JSON ----------------
+    function exportJson() {
+      const dateStr = new Date().toISOString().slice(0, 10);
+      const payload = {
+        app: 'kashmir-winter-checklist',
+        version: 2,
+        exportedAt: new Date().toISOString(),
+        exportedBy: activeUser,
+        data: {
+          items: appState.items,
+          roadNote: appState.roadNote,
+          roadNoteMeta: appState.roadNoteMeta,
+          updatedAt: appState.updatedAt,
+          updatedBy: appState.updatedBy
+        }
+      };
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `kashmir-checklist-${dateStr}.json`;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+      showToast(`Exported kashmir-checklist-${dateStr}.json`);
+    }
+
+    function handleImportFile(event) {
+      const file = event.target.files?.[0];
+      event.target.value = '';
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const parsed = JSON.parse(reader.result);
+          const data = parsed.data && Array.isArray(parsed.data.items) ? parsed.data : (Array.isArray(parsed.items) ? parsed : null);
+          if (!data) throw new Error('Missing items array');
+          pendingImportData = data;
+          const customCount = data.items.filter(i => i.custom).length;
+          document.getElementById('import-summary').textContent = `Valid backup found with ${data.items.length} items (${customCount} custom). Choose how to apply it:`;
+          document.getElementById('import-modal').classList.add('open');
+        } catch (e) {
+          showToast('Invalid JSON backup file');
+        }
+      };
+      reader.readAsText(file);
+    }
+
+    function closeImportModal() {
+      pendingImportData = null;
+      document.getElementById('import-modal').classList.remove('open');
+    }
+
+    function confirmImport() {
+      if (!pendingImportData) return;
+      const mode = document.querySelector('input[name="import-mode"]:checked').value;
+      if (mode === 'replace') {
+        appState.items = pendingImportData.items;
+        appState.roadNote = pendingImportData.roadNote || '';
+        appState.roadNoteMeta = pendingImportData.roadNoteMeta || null;
+        appState.updatedAt = Date.now();
+        appState.updatedBy = activeUser;
+        showToast(`Replaced all with ${appState.items.length} items`);
+      } else {
+        let added = 0, updated = 0;
+        const map = new Map(appState.items.map(i => [i.id, i]));
+        pendingImportData.items.forEach(inc => {
+          if (!inc || !inc.id) return;
+          const cur = map.get(inc.id);
+          if (!cur) {
+            appState.items.push(inc);
+            added++;
+          } else if ((inc.updatedAt || 0) > (cur.updatedAt || 0)) {
+            Object.assign(cur, inc);
+            updated++;
+          }
+        });
+        if ((pendingImportData.roadNoteMeta?.at || 0) > (appState.roadNoteMeta?.at || 0)) {
+          appState.roadNote = pendingImportData.roadNote || '';
+          appState.roadNoteMeta = pendingImportData.roadNoteMeta;
+        }
+        appState.updatedAt = Date.now();
+        appState.updatedBy = activeUser;
+        showToast(`Merged: ${added} added, ${updated} updated`);
+      }
+      saveLocalState(true);
+      closeImportModal();
+      renderChecklist();
+      renderRoadNote();
+    }
+
+    // ---------------- Firebase Firestore v11 Sync ----------------
+    function openSyncModal() { document.getElementById('sync-modal').classList.add('open'); }
+    function closeSyncModal() { document.getElementById('sync-modal').classList.remove('open'); }
+
+    function setSyncUI(status, label) {
+      const dot = document.getElementById('sync-dot');
+      const lbl = document.getElementById('sync-status-label');
+      const msg = document.getElementById('sync-modal-msg');
+      dot.className = 'sync-dot' + (status ? ' ' + status : '');
+      lbl.textContent = label;
+      if (msg) msg.textContent = 'Status: ' + label;
+    }
+
+    function readFbForm() {
+      return {
+        apiKey: document.getElementById('fb-apiKey').value.trim(),
+        authDomain: document.getElementById('fb-authDomain').value.trim(),
+        projectId: document.getElementById('fb-projectId').value.trim(),
+        storageBucket: document.getElementById('fb-storageBucket').value.trim(),
+        messagingSenderId: document.getElementById('fb-messagingSenderId').value.trim(),
+        appId: document.getElementById('fb-appId').value.trim()
+      };
+    }
+
+    function fillFbForm(cfg) {
+      ['apiKey', 'authDomain', 'projectId', 'storageBucket', 'messagingSenderId', 'appId'].forEach(k => {
+        document.getElementById('fb-' + k).value = cfg?.[k] || '';
+      });
+    }
+
+    function parsePastedFirebaseConfig() {
+      const raw = document.getElementById('fb-raw-paste').value.trim();
+      if (!raw) return;
+      try {
+        let s = raw
+          .replace(/^.*=\s*/, '')
+          .replace(/;\s*$/, '')
+          .replace(/\/\*[\s\S]*?\*\/|\/\/.*/g, '')
+          .replace(/([{,]\s*)([a-zA-Z0-9_]+)\s*:/g, '$1"$2":')
+          .replace(/'/g, '"')
+          .replace(/,\s*}/g, '}');
+        const obj = JSON.parse(s);
+        if (obj && obj.apiKey && obj.projectId) {
+          fillFbForm(obj);
+          showToast('Parsed firebaseConfig successfully');
+        }
+      } catch (e) {
+        // Ignore until user finishes pasting
+      }
+    }
+
+    function copyConfigBlock() {
+      const cfg = readFbForm();
+      const snippet = `const DEFAULT_FIREBASE_CONFIG = ${JSON.stringify(cfg, null, 2)};`;
+      if (navigator.clipboard?.writeText) {
+        navigator.clipboard.writeText(snippet).then(() => showToast('Copied DEFAULT_FIREBASE_CONFIG'));
+      } else {
+        showToast('Clipboard unavailable');
+      }
+    }
+
+    async function loadFirebaseConfigAndConnect() {
+      let cfg = null;
+      try {
+        const saved = localStorage.getItem(FB_CONFIG_KEY);
+        if (saved) cfg = JSON.parse(saved);
+        const savedRoom = localStorage.getItem(FB_ROOM_KEY);
+        if (savedRoom) document.getElementById('fb-room-id').value = savedRoom;
+      } catch (e) {}
+
+      if (!cfg && DEFAULT_FIREBASE_CONFIG.apiKey && DEFAULT_FIREBASE_CONFIG.projectId) {
+        cfg = DEFAULT_FIREBASE_CONFIG;
+      }
+      if (cfg) {
+        fillFbForm(cfg);
+        await connectFirebase(true);
+      }
+    }
+
+    async function connectFirebase(silent = false) {
+      const cfg = readFbForm();
+      const room = document.getElementById('fb-room-id').value.trim() || 'kashmir-jan2027-mishra';
+      if (!cfg.apiKey || !cfg.projectId) {
+        if (!silent) showToast('Enter apiKey and projectId first');
+        return;
+      }
+      setSyncUI('syncing', 'Syncing…');
+      try {
+        const [appMod, fsMod] = await Promise.all([
+          import('https://www.gstatic.com/firebasejs/11.1.0/firebase-app.js'),
+          import('https://www.gstatic.com/firebasejs/11.1.0/firebase-firestore.js')
+        ]);
+        fbApi = fsMod;
+        if (fbUnsub) { fbUnsub(); fbUnsub = null; }
+        fbApp = appMod.getApps().length ? appMod.getApp() : appMod.initializeApp(cfg);
+        fbDb = fsMod.getFirestore(fbApp);
+        fbDocRef = fsMod.doc(fbDb, 'tripChecklists', room);
+
+        localStorage.setItem(FB_CONFIG_KEY, JSON.stringify(cfg));
+        localStorage.setItem(FB_ROOM_KEY, room);
+
+        fbUnsub = fsMod.onSnapshot(fbDocRef, snap => {
+          if (!snap.exists()) {
+            setSyncUI('synced', 'Live Synced');
+            return;
+          }
+          const remote = snap.data();
+          if ((remote.updatedAt || 0) > (appState.updatedAt || 0)) {
+            isApplyingRemote = true;
+            if (Array.isArray(remote.items)) appState.items = remote.items;
+            if (typeof remote.roadNote === 'string') appState.roadNote = remote.roadNote;
+            if (remote.roadNoteMeta) appState.roadNoteMeta = remote.roadNoteMeta;
+            appState.updatedAt = remote.updatedAt;
+            appState.updatedBy = remote.updatedBy || 'Remote';
+            saveLocalState(false);
+            renderChecklist();
+            renderRoadNote();
+            isApplyingRemote = false;
+          }
+          setSyncUI('synced', 'Live Synced');
+        }, () => {
+          setSyncUI('error', 'Offline / Error');
+        });
+
+        if (!silent) showToast(`Connected to room: ${room}`);
+      } catch (e) {
+        setSyncUI('error', 'Offline / Error');
+        if (!silent) showToast('Firebase connection failed (offline or invalid config)');
+      }
+    }
+
+    function disconnectFirebase() {
+      if (fbUnsub) { fbUnsub(); fbUnsub = null; }
+      fbDocRef = null;
+      localStorage.removeItem(FB_CONFIG_KEY);
+      setSyncUI('', 'Local Only');
+      showToast('Disconnected from Firebase');
+    }
+
+    function scheduleCloudPush() {
+      clearTimeout(syncDebounceTimer);
+      syncDebounceTimer = setTimeout(() => pushToCloud(false), 300);
+    }
+
+    async function pushToCloud(notify) {
+      if (!fbDocRef || !fbApi) {
+        if (notify) showToast('Connect Firebase first');
+        return;
+      }
+      setSyncUI('syncing', 'Syncing…');
+      try {
+        const now = Date.now();
+        appState.updatedAt = Math.max(appState.updatedAt || 0, now);
+        appState.updatedBy = activeUser;
+        await fbApi.setDoc(fbDocRef, {
+          items: appState.items,
+          roadNote: appState.roadNote,
+          roadNoteMeta: appState.roadNoteMeta,
+          updatedAt: appState.updatedAt,
+          updatedBy: appState.updatedBy
+        });
+        setSyncUI('synced', 'Live Synced');
+        if (notify) showToast('Pushed local state to cloud');
+      } catch (e) {
+        setSyncUI('error', 'Offline / Error');
+        if (notify) showToast('Failed to push to cloud');
+      }
+    }
+
+    async function pullFromCloud() {
+      if (!fbDocRef || !fbApi) { showToast('Connect Firebase first'); return; }
+      setSyncUI('syncing', 'Syncing…');
+      try {
+        const snap = await fbApi.getDoc(fbDocRef);
+        if (snap.exists()) {
+          const remote = snap.data();
+          isApplyingRemote = true;
+          if (Array.isArray(remote.items)) appState.items = remote.items;
+          appState.roadNote = remote.roadNote || '';
+          appState.roadNoteMeta = remote.roadNoteMeta || null;
+          appState.updatedAt = remote.updatedAt || Date.now();
+          appState.updatedBy = remote.updatedBy || 'Remote';
+          saveLocalState(false);
+          renderChecklist();
+          renderRoadNote();
+          isApplyingRemote = false;
+          showToast('Pulled latest from cloud');
+        } else {
+          showToast('No remote document yet — push first');
+        }
+        setSyncUI('synced', 'Live Synced');
+      } catch (e) {
+        setSyncUI('error', 'Offline / Error');
+        showToast('Failed to pull from cloud');
+      }
+    }
+
+    // Close modals on Escape or backdrop click
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        closeSyncModal();
+        closeImportModal();
+        closeResetModal();
+      }
+    });
+    document.querySelectorAll('.modal-backdrop').forEach(el => {
+      el.addEventListener('click', e => {
+        if (e.target === el) el.classList.remove('open');
+      });
+    });
+
+    // ---------------- Boot ----------------
+    loadLocalState();
+    updateCountdown();
+    populateCategorySelect();
+    document.getElementById('active-user-badge').textContent = activeUser;
+    document.getElementById('id-btn-sarthak').classList.toggle('active', activeUser === 'Sarthak');
+    document.getElementById('id-btn-manisha').classList.toggle('active', activeUser === 'Manisha');
+    renderChecklist();
+    renderRoadNote();
+    renderWeather();
+    loadFirebaseConfigAndConnect();
+  </script>
+</body>
+</html>
