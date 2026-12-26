@@ -1,0 +1,174 @@
+name: Update Kashmir Road & Weather News
+
+on:
+  schedule:
+    # Runs around 7:17 AM and 7:17 PM IST (off-:00 avoids queue spikes)
+    - cron: '17 7 * * *'
+      timezone: 'Asia/Kolkata'
+    - cron: '17 19 * * *'
+      timezone: 'Asia/Kolkata'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Fetch RSS headlines into news.json
+        run: |
+          python3 - <<'PY'
+          import datetime
+          import email.utils
+          import html
+          import json
+          import os
+          import re
+          import urllib.request
+          import xml.etree.ElementTree as ET
+
+          FEEDS = [
+              ("Greater Kashmir", "https://www.greaterkashmir.com/rss"),
+              ("Daily Excelsior", "https://www.dailyexcelsior.com/feed/"),
+              (
+                  "Google News (J&K Roads)",
+                  "https://news.google.com/rss/search?q=Jammu+Srinagar+NH-44+OR+Gulmarg+snow+OR+Ramban+Banihal+when:7d&hl=en-IN&gl=IN&ceid=IN:en",
+              ),
+          ]
+
+          TAG_RULES = {
+              "NH-44": ["nh-44", "nh44", "jammu-srinagar", "srinagar-jammu", "national highway", "navyug", "banihal", "ramban", "qazigund", "udhampur", "chenani", "nashri"],
+              "Gulmarg": ["gulmarg", "tangmarg", "gondola", "kongdoori", "apharwat"],
+              "Weather": ["snow", "snowfall", "avalanche", "weather", "met dept", "imd", "chillai", "dense fog", "cold wave", "sub-zero", "frost"],
+              "Traffic": ["traffic advisory", "traffic plan", "traffic update", "highway closed", "road closed", "slippery", "landslide", "shooting stone", "traffic suspended", "traffic restored", "reopen", "stranded", "mughal road", "zojila", "sinthan"],
+              "Flights": ["srinagar airport", "flight cancel", "flights suspended"],
+          }
+
+          def local_name(tag):
+              return tag.split("}", 1)[-1] if "}" in tag else tag
+
+          def clean_text(raw):
+              text = html.unescape(raw or "")
+              text = re.sub(r"<[^>]+>", " ", text)
+              return re.sub(r"\s+", " ", text).strip()
+
+          def parse_date(raw):
+              if not raw:
+                  return None
+              try:
+                  dt = email.utils.parsedate_to_datetime(raw)
+                  return dt.astimezone(datetime.timezone.utc) if dt.tzinfo else dt.replace(tzinfo=datetime.timezone.utc)
+              except Exception:
+                  pass
+              try:
+                  dt = datetime.datetime.fromisoformat(raw.replace("Z", "+00:00"))
+                  return dt.astimezone(datetime.timezone.utc) if dt.tzinfo else dt.replace(tzinfo=datetime.timezone.utc)
+              except Exception:
+                  return None
+
+          def match_tags(text):
+              low = text.lower()
+              return [tag for tag, kws in TAG_RULES.items() if any(kw in low for kw in kws)]
+
+          collected = []
+          errors = []
+          seen = set()
+
+          for default_source, url in FEEDS:
+              try:
+                  req = urllib.request.Request(
+                      url,
+                      headers={"User-Agent": "Mozilla/5.0 (compatible; KashmirTripBot/1.0)"},
+                  )
+                  with urllib.request.urlopen(req, timeout=20) as resp:
+                      xml_data = resp.read()
+                  root = ET.fromstring(xml_data)
+                  for node in root.iter():
+                      if local_name(node.tag) not in ("item", "entry"):
+                          continue
+                      fields = {}
+                      source_name = default_source
+                      for child in node:
+                          key = local_name(child.tag)
+                          if key == "link":
+                              href = child.attrib.get("href")
+                              fields["link"] = (href or child.text or "").strip()
+                          elif key == "source" and child.text:
+                              source_name = clean_text(child.text)
+                          elif key in ("title", "description", "summary", "pubDate", "published", "updated"):
+                              fields[key] = child.text or ""
+
+                      title = clean_text(fields.get("title"))
+                      link = fields.get("link", "").strip()
+                      summary = clean_text(fields.get("description") or fields.get("summary"))[:220]
+                      if not title or not link:
+                          continue
+
+                      tags = match_tags(f"{title} {summary}")
+                      if not tags:
+                          continue
+
+                      norm = re.sub(r"[^a-z0-9]+", " ", title.lower()).strip()
+                      if norm in seen:
+                          continue
+                      seen.add(norm)
+
+                      dt = parse_date(fields.get("pubDate") or fields.get("published") or fields.get("updated"))
+                      collected.append({
+                          "title": title,
+                          "link": link,
+                          "source": source_name,
+                          "pubDate": dt.isoformat().replace("+00:00", "Z") if dt else "",
+                          "summary": summary,
+                          "tags": tags,
+                          "_sort": dt.timestamp() if dt else 0,
+                      })
+              except Exception as exc:
+                  errors.append(f"{default_source}: {exc}")
+
+          collected.sort(key=lambda x: x["_sort"], reverse=True)
+          items = [{k: v for k, v in row.items() if k != "_sort"} for row in collected[:25]]
+
+          now_utc = datetime.datetime.now(datetime.timezone.utc)
+          ist = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
+          now_ist = now_utc.astimezone(ist)
+
+          # Keep previous items if every feed temporarily failed
+          if not items and os.path.exists("news.json"):
+              try:
+                  with open("news.json", "r", encoding="utf-8") as prev:
+                      old = json.load(prev)
+                  if isinstance(old.get("items"), list) and old["items"]:
+                      items = old["items"]
+              except Exception:
+                  pass
+
+          payload = {
+              "updatedAt": now_utc.isoformat().replace("+00:00", "Z"),
+              "updatedAtIST": now_ist.strftime("%d %b %Y, %I:%M %p IST"),
+              "sources": [name for name, _ in FEEDS],
+              "fetchErrors": errors,
+              "items": items,
+          }
+
+          with open("news.json", "w", encoding="utf-8") as f:
+              json.dump(payload, f, indent=2, ensure_ascii=False)
+          print(f"Wrote {len(items)} headlines to news.json (errors: {len(errors)})")
+          PY
+
+      - name: Commit and push news.json if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add news.json
+          if git diff --staged --quiet; then
+            echo "No changes to news.json"
+          else
+            git commit -m "Update news.json headlines"
+            git push
+          fi
