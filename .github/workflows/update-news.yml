@@ -1,8 +1,11 @@
 name: Update Kashmir Road & Weather News
 
 on:
+  push:
+    branches:
+      - main
   schedule:
-    # Runs around 7:17 AM and 7:17 PM IST (off-:00 avoids queue spikes)
+    # Around 7:17 AM and 7:17 PM IST (off-:00 avoids queue delays)
     - cron: '17 7 * * *'
       timezone: 'Asia/Kolkata'
     - cron: '17 19 * * *'
@@ -13,15 +16,14 @@ permissions:
   contents: write
   pages: write
   id-token: write
-  
+
+jobs:
   update-news:
     runs-on: ubuntu-latest
     timeout-minutes: 5
-    
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
@@ -144,7 +146,6 @@ permissions:
           ist = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
           now_ist = now_utc.astimezone(ist)
 
-          # Keep previous items if every feed temporarily failed
           if not items and os.path.exists("news.json"):
               try:
                   with open("news.json", "r", encoding="utf-8") as prev:
@@ -176,6 +177,7 @@ permissions:
             echo "No changes to news.json"
           else
             git commit -m "Update news.json headlines"
+            git pull --rebase origin main
             git push
           fi
 
@@ -187,4 +189,3 @@ permissions:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
-        
