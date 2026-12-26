@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T15:51:20.510541Z",
-  "updatedAtIST": "26 Dec 2026, 09:21 PM IST",
+  "updatedAt": "2026-12-26T16:40:01.406985Z",
+  "updatedAtIST": "26 Dec 2026, 10:10 PM IST",
   "sources": [
     "Greater Kashmir",
     "Daily Excelsior",
@@ -37,6 +37,16 @@
       "source": "Greater Kashmir",
       "pubDate": "2026-12-26T14:02:26Z",
       "summary": "Srinagar/Jammu/Leh, Dec 26: At least nine people, including four tourists from Odisha, were killed and 25 others rescued, while several remained missing after multiple avalanches and a boulder strike triggered by heavy s",
+      "tags": [
+        "Weather"
+      ]
+    },
+    {
+      "title": "Nine Dead, Several Missing as Avalanches Hit J&K, Ladakh - Deccan Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMVJ0LWQtak0tR0ZiUnJVdzU0dzQzRV9vYzEtdFpqS2V4OFhIdHhFYllEdGs0cGcteVJlU2FTUFpjbjBiNVlDb3A5VnVsM1dYdG55UWZqcm5zdkhxNEI3a3dzZ1BzYVhFZC1TajVodVMybVJ1NzFFeDBXNktyano5cnlodFZraU01VUxmZkpCY2pHbTRaajRuX0wtNWQyNFFDZzNEUy15VHpqMHBQVFFlMXVWR3l5R3lhQ2lScWZRV1E5Ri1pbU5IVXVKNHfSAdIBQVVfeXFMUFppQmIxSkdISFJfMm51RjdGNnJDNlF3Sk8yLWZCMXJudWVVY3o0ZExySHczNF9XMkd0VC1TZDQzQ2VVX1UwNnh5VGM0eFpwWHN0OW9yN1NqckNwN3UwVHlFWWJXYnU3TXM5bjQ1QzhtRGFlLUpSNk9EeHZjenp1QjB1cG9GQVNiczJZYS1PY0xhZEE5NFpUb1lvd19JS3N2QW5XajZfa1Q5ZHBKTkEzRGllOXFVWURyT3VSUXZZRERiUUJ4SFdEV0hVSUlMWXctaTBB?oc=5",
+      "source": "Deccan Chronicle",
+      "pubDate": "2026-12-26T13:42:12Z",
+      "summary": "Nine Dead, Several Missing as Avalanches Hit J&K, Ladakh Deccan Chronicle",
       "tags": [
         "Weather"
       ]
@@ -252,17 +262,6 @@
       "summary": "Sonamarg, Dec 26: Heavy snowfall across the upper reaches of central Kashmir’s Ganderbal district has left scores of workers employed by Megha Engineering & Infrastructures Limited (MEIL) stranded at project camps in Nil",
       "tags": [
         "Weather",
-        "Traffic"
-      ]
-    },
-    {
-      "title": "Landslides bring Uri-Baramulla highway traffic to a halt",
-      "link": "https://www.greaterkashmir.com/kashmir/landslides-bring-uri-baramulla-highway-traffic-to-a-halt-12950076",
-      "source": "Greater Kashmir",
-      "pubDate": "2026-12-26T06:58:07Z",
-      "summary": "Uri, Dec 26: Continuous landslides along the NS Bridge-Lagama stretch have forced the closure of the Uri-Baramulla National Highway in north Kashmir’s Baramulla district, disrupting vehicular movement on the vital road. ",
-      "tags": [
-        "NH-44",
         "Traffic"
       ]
     }
