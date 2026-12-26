@@ -17,6 +17,7 @@ permissions:
   update-news:
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
