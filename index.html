@@ -3,22 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kashmir Winter Road Trip | Jan 1–8, 2027</title>
+  <title>Kashmir Road Trip · Jan 1–8, 2027</title>
   <style>
     :root {
-      --bg: #eef2f7;
+      --bg: #eef3f8;
       --surface: #ffffff;
       --surface-alt: #f8fafc;
-      --border: #dbe3ee;
-      --border-strong: #cbd5e1;
+      --border: #d8e2ee;
+      --border-strong: #c2d1e2;
       --text: #0f172a;
       --text-muted: #475569;
       --text-subtle: #64748b;
       --navy: #0f2537;
       --navy-mid: #164e63;
-      --glacier: #0284c7;
-      --glacier-bg: #e0f2fe;
-      --glacier-border: #7dd3fc;
+      --ice: #0284c7;
+      --ice-dark: #0369a1;
+      --ice-bg: #e0f2fe;
+      --ice-border: #7dd3fc;
       --pine: #047857;
       --pine-bg: #d1fae5;
       --pine-border: #6ee7b7;
@@ -34,7 +35,7 @@
       --radius: 14px;
       --radius-sm: 10px;
       --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
-      --shadow-md: 0 12px 30px rgba(15, 23, 42, 0.16);
+      --shadow-md: 0 12px 28px rgba(15, 23, 42, 0.16);
     }
 
     *, *::before, *::after { box-sizing: border-box; }
@@ -50,7 +51,7 @@
       overflow-x: hidden;
     }
 
-    a { color: var(--glacier); text-decoration: none; }
+    a { color: var(--ice-dark); text-decoration: none; }
     a:hover { text-decoration: underline; }
     button, input, select, textarea { font-family: inherit; font-size: inherit; }
 
@@ -60,14 +61,14 @@
       padding: 0 14px;
     }
 
-    /* Sticky Compact Header */
+    /* Sticky Header */
     .hero {
       position: sticky;
       top: 0;
       z-index: 40;
       background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%);
       color: #fff;
-      box-shadow: 0 4px 16px rgba(15, 37, 55, 0.25);
+      box-shadow: 0 4px 18px rgba(15, 37, 55, 0.25);
     }
     .hero-top {
       display: flex;
@@ -82,21 +83,26 @@
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 8px;
+      gap: 7px;
     }
     .hero h1 {
       margin: 0;
-      font-size: clamp(18px, 3.8vw, 23px);
+      font-size: clamp(17px, 4vw, 22px);
       font-weight: 800;
       letter-spacing: -0.02em;
       line-height: 1.2;
     }
-    .countdown-pill {
+    .hero-sub {
+      margin: 3px 0 0;
+      font-size: 12px;
+      color: rgba(226, 232, 240, 0.92);
+    }
+    .pill-hero {
       display: inline-flex;
       align-items: center;
       gap: 5px;
       background: rgba(255, 255, 255, 0.14);
-      border: 1px solid rgba(255, 255, 255, 0.26);
+      border: 1px solid rgba(255, 255, 255, 0.28);
       color: #fef3c7;
       font-size: 11.5px;
       font-weight: 700;
@@ -104,10 +110,10 @@
       border-radius: 999px;
       white-space: nowrap;
     }
-    .hero-sub {
-      margin: 3px 0 0;
-      font-size: 12px;
-      color: rgba(226, 232, 240, 0.9);
+    .pill-hero.progress {
+      color: #e0f2fe;
+      background: rgba(56, 189, 248, 0.18);
+      border-color: rgba(125, 211, 252, 0.45);
     }
     .hero-actions {
       display: flex;
@@ -115,33 +121,8 @@
       gap: 7px;
       flex-wrap: wrap;
     }
-    .hero-progress-row {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      padding-bottom: 10px;
-    }
-    .hero-progress-track {
-      flex: 1;
-      height: 7px;
-      background: rgba(255, 255, 255, 0.22);
-      border-radius: 999px;
-      overflow: hidden;
-    }
-    .hero-progress-fill {
-      height: 100%;
-      background: linear-gradient(90deg, #38bdf8, #34d399);
-      border-radius: 999px;
-      transition: width 0.25s ease;
-    }
-    .hero-progress-label {
-      font-size: 11.5px;
-      font-weight: 700;
-      color: #e0f2fe;
-      white-space: nowrap;
-    }
 
-    /* Tabs inside sticky header bar */
+    /* 4-Tab Sticky Scrollable Bar */
     .tabs-strip {
       background: rgba(15, 23, 42, 0.24);
       border-top: 1px solid rgba(255, 255, 255, 0.12);
@@ -152,6 +133,7 @@
       overflow-x: auto;
       padding: 8px 0;
       scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
     }
     .tabs-inner::-webkit-scrollbar { display: none; }
     .tab-pill {
@@ -159,24 +141,26 @@
       align-items: center;
       justify-content: center;
       gap: 6px;
-      min-height: 40px;
-      padding: 7px 14px;
+      min-height: 44px;
+      padding: 8px 14px;
       border-radius: 999px;
-      border: 1px solid rgba(255, 255, 255, 0.22);
-      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      background: rgba(255, 255, 255, 0.10);
       color: #e2e8f0;
       font-size: 13px;
       font-weight: 600;
       cursor: pointer;
       white-space: nowrap;
+      flex-shrink: 0;
       transition: background 0.15s, color 0.15s;
     }
-    .tab-pill:hover { background: rgba(255, 255, 255, 0.2); }
+    .tab-pill:hover { background: rgba(255, 255, 255, 0.20); }
     .tab-pill.active {
       background: #ffffff;
       color: var(--navy);
       border-color: #ffffff;
-      font-weight: 700;
+      font-weight: 800;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.2);
     }
 
     /* Buttons */
@@ -185,8 +169,8 @@
       align-items: center;
       justify-content: center;
       gap: 6px;
-      min-height: 42px;
-      padding: 8px 13px;
+      min-height: 44px;
+      padding: 9px 14px;
       border-radius: var(--radius-sm);
       border: 1px solid var(--border-strong);
       background: var(--surface);
@@ -200,17 +184,17 @@
     .btn:hover { background: var(--surface-alt); }
     .btn:active { transform: translateY(1px); }
     .btn:disabled { opacity: 0.65; cursor: not-allowed; }
-    .btn-sm { min-height: 36px; padding: 6px 11px; font-size: 12px; }
+    .btn-sm { min-height: 38px; padding: 6px 11px; font-size: 12.5px; }
     .btn-primary { background: var(--navy-mid); color: #fff; border-color: var(--navy-mid); }
     .btn-primary:hover { background: var(--navy); border-color: var(--navy); }
-    .btn-glacier { background: var(--glacier); color: #fff; border-color: var(--glacier); }
-    .btn-glacier:hover { background: #0369a1; }
+    .btn-ice { background: var(--ice); color: #fff; border-color: var(--ice); }
+    .btn-ice:hover { background: var(--ice-dark); border-color: var(--ice-dark); }
     .btn-pine { background: var(--pine); color: #fff; border-color: var(--pine); }
     .btn-pine:hover { background: #065f46; }
     .btn-danger { background: var(--crimson-bg); color: var(--crimson); border-color: var(--crimson-border); }
     .btn-danger:hover { background: #fecaca; }
     .btn-hero {
-      min-height: 38px;
+      min-height: 40px;
       padding: 6px 11px;
       background: rgba(255, 255, 255, 0.14);
       color: #fff;
@@ -225,13 +209,18 @@
       border-radius: 50%;
       background: #94a3b8;
       display: inline-block;
+      flex-shrink: 0;
     }
     .sync-dot.synced { background: #34d399; box-shadow: 0 0 0 3px rgba(52, 211, 153, 0.28); }
-    .sync-dot.syncing { background: #fbbf24; }
+    .sync-dot.connecting { background: #fbbf24; }
     .sync-dot.error { background: #f87171; }
 
-    /* Layout */
-    main { padding: 16px 0 46px; }
+    /* Spinner */
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .spin { animation: spin 0.8s linear infinite; }
+
+    /* Main & Cards */
+    main { padding: 16px 0 48px; }
     .tab-panel { display: none; }
     .tab-panel.active { display: block; }
 
@@ -253,7 +242,7 @@
     }
     .card-title {
       margin: 0;
-      font-size: 15.5px;
+      font-size: 16px;
       font-weight: 800;
       display: inline-flex;
       align-items: center;
@@ -277,13 +266,27 @@
     .badge-high { background: var(--amber-bg); color: var(--amber); border-color: var(--amber-border); }
     .badge-normal { background: #f1f5f9; color: var(--text-subtle); border-color: var(--border); }
     .badge-pine { background: var(--pine-bg); color: var(--pine); border-color: var(--pine-border); }
-    .badge-glacier { background: var(--glacier-bg); color: #0369a1; border-color: var(--glacier-border); }
+    .badge-ice { background: var(--ice-bg); color: var(--ice-dark); border-color: var(--ice-border); }
     .badge-violet { background: var(--violet-bg); color: var(--violet); border-color: var(--violet-border); }
+
+    .sub-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+    .sub-pill {
+      min-height: 38px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-alt);
+      color: var(--text-muted);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .sub-pill.active { background: var(--ice); color: #fff; border-color: var(--ice); }
 
     .owner-pill {
       display: inline-flex;
       align-items: center;
-      min-height: 28px;
+      min-height: 30px;
       padding: 2px 10px;
       border-radius: 999px;
       border: 1px solid var(--border-strong);
@@ -298,10 +301,54 @@
     .owner-pill[data-owner="Both"] { background: #ecfdf5; color: #047857; border-color: #a7f3d0; }
     .owner-pill[data-owner="Naina"] { background: #fffbeb; color: #b45309; border-color: #fde68a; }
 
-    .sub-pills { display: flex; flex-wrap: wrap; gap: 6px; }
-    .sub-pill {
-      min-height: 36px;
-      padding: 5px 12px;
+    /* Forms */
+    .input, .select, .textarea {
+      width: 100%;
+      min-height: 44px;
+      padding: 8px 11px;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 13.5px;
+    }
+    .textarea { min-height: 86px; resize: vertical; }
+    .input:focus, .select:focus, .textarea:focus {
+      outline: none;
+      border-color: var(--ice);
+      box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.16);
+    }
+    .filter-row {
+      display: grid;
+      grid-template-columns: 1.5fr auto auto;
+      gap: 8px;
+      align-items: center;
+      margin-top: 10px;
+    }
+    .filter-groups {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 10px;
+      align-items: center;
+    }
+    .filter-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 5px;
+    }
+    .filter-label {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--text-subtle);
+      letter-spacing: 0.03em;
+      margin-right: 2px;
+    }
+    .f-pill {
+      min-height: 34px;
+      padding: 4px 10px;
       border-radius: 999px;
       border: 1px solid var(--border-strong);
       background: var(--surface-alt);
@@ -310,31 +357,8 @@
       font-weight: 600;
       cursor: pointer;
     }
-    .sub-pill.active { background: var(--glacier); color: #fff; border-color: var(--glacier); }
+    .f-pill.active { background: var(--navy-mid); color: #fff; border-color: var(--navy-mid); }
 
-    /* Form Controls */
-    .input, .select, .textarea {
-      width: 100%;
-      min-height: 42px;
-      padding: 8px 11px;
-      border: 1px solid var(--border-strong);
-      border-radius: var(--radius-sm);
-      background: var(--surface);
-      color: var(--text);
-      font-size: 13.5px;
-    }
-    .textarea { min-height: 82px; resize: vertical; }
-    .input:focus, .select:focus, .textarea:focus {
-      outline: none;
-      border-color: var(--glacier);
-      box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.16);
-    }
-    .filter-grid {
-      display: grid;
-      grid-template-columns: 1.6fr repeat(3, minmax(115px, 1fr)) auto;
-      gap: 8px;
-      align-items: center;
-    }
     .add-grid {
       display: grid;
       grid-template-columns: 1.5fr 1.1fr 0.8fr 0.8fr;
@@ -347,97 +371,18 @@
       margin-top: 8px;
     }
 
-    /* Banners */
-    .banner {
-      border-radius: var(--radius);
-      padding: 12px 15px;
-      border: 1px solid var(--border);
-      margin-bottom: 14px;
-      font-size: 13px;
-    }
-    .banner-amber { background: var(--amber-bg); border-color: var(--amber-border); color: #78350f; }
-    .banner-crimson { background: var(--crimson-bg); border-color: var(--crimson-border); color: #7f1d1d; }
-    .banner-glacier { background: var(--glacier-bg); border-color: var(--glacier-border); color: #0c4a6e; }
-    .banner-pine { background: var(--pine-bg); border-color: var(--pine-border); color: #064e3b; }
-
-    /* Automated News Feed */
-    .news-shell { border: 1.5px solid var(--glacier-border); }
-    .news-meta {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-      font-size: 12px;
-      color: var(--text-subtle);
-      margin-bottom: 10px;
-    }
-    .news-list { display: grid; gap: 10px; }
-    .news-item {
-      border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      padding: 12px;
-      background: var(--surface-alt);
-    }
-    .news-item:hover { border-color: var(--glacier-border); background: #f0f9ff; }
-    .news-item-top {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 6px;
-      margin-bottom: 5px;
-    }
-    .news-link {
-      display: block;
-      font-size: 14px;
-      font-weight: 700;
-      color: var(--navy);
-      line-height: 1.35;
-      margin-bottom: 4px;
-    }
-    .news-summary {
-      margin: 0 0 8px;
-      font-size: 12.5px;
-      color: var(--text-muted);
-    }
-    .news-tags { display: flex; flex-wrap: wrap; gap: 5px; }
-    .diag-box {
-      border: 1px solid var(--amber-border);
-      background: var(--amber-bg);
-      color: #78350f;
-      border-radius: var(--radius-sm);
-      padding: 12px;
-      font-size: 12.5px;
-    }
-    .diag-box.error {
-      border-color: var(--crimson-border);
-      background: var(--crimson-bg);
-      color: #7f1d1d;
-    }
-    .diag-code {
-      display: block;
-      margin-top: 6px;
-      padding: 8px 10px;
-      border-radius: 8px;
-      background: rgba(15, 23, 42, 0.08);
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 11.5px;
-      word-break: break-word;
-      white-space: pre-wrap;
-    }
-
-    /* Progress Bars */
+    /* Progress */
     .progress-track {
       width: 100%;
-      height: 10px;
+      height: 9px;
       background: #e2e8f0;
       border-radius: 999px;
       overflow: hidden;
     }
-    .progress-track.sm { height: 6px; width: 92px; }
+    .progress-track.sm { height: 6px; width: 88px; }
     .progress-fill {
       height: 100%;
-      background: linear-gradient(90deg, var(--glacier), var(--pine));
+      background: linear-gradient(90deg, var(--ice), var(--pine));
       border-radius: 999px;
       transition: width 0.25s ease;
     }
@@ -453,7 +398,7 @@
     }
     .cat-head {
       width: 100%;
-      min-height: 50px;
+      min-height: 52px;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -467,7 +412,7 @@
     }
     .cat-card.collapsed .cat-head { border-bottom: none; }
     .cat-card.collapsed .cat-body { display: none; }
-    .cat-title { font-size: 14px; font-weight: 700; color: var(--navy); }
+    .cat-title { font-size: 14px; font-weight: 800; color: var(--navy); }
     .cat-meta { display: flex; align-items: center; gap: 9px; flex-shrink: 0; }
 
     .item-row {
@@ -493,8 +438,8 @@
     .item-note { font-size: 12px; color: var(--text-subtle); margin-top: 2px; }
     .item-tags { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 7px; }
     .item-del {
-      min-width: 36px;
-      min-height: 36px;
+      min-width: 38px;
+      min-height: 38px;
       background: transparent;
       border: 1px solid transparent;
       color: #94a3b8;
@@ -503,6 +448,45 @@
       flex-shrink: 0;
     }
     .item-del:hover { color: var(--crimson); background: var(--crimson-bg); border-color: var(--crimson-border); }
+
+    /* Banners */
+    .banner {
+      border-radius: var(--radius);
+      padding: 13px 15px;
+      border: 1px solid var(--border);
+      margin-bottom: 14px;
+      font-size: 13px;
+    }
+    .banner-amber { background: var(--amber-bg); border-color: var(--amber-border); color: #78350f; }
+    .banner-crimson { background: var(--crimson-bg); border-color: var(--crimson-border); color: #7f1d1d; }
+    .banner-ice { background: var(--ice-bg); border-color: var(--ice-border); color: #0c4a6e; }
+    .banner-pine { background: var(--pine-bg); border-color: var(--pine-border); color: #064e3b; }
+
+    .diag-box {
+      border: 1px solid var(--amber-border);
+      background: var(--amber-bg);
+      color: #78350f;
+      border-radius: var(--radius-sm);
+      padding: 11px 13px;
+      font-size: 12.5px;
+      margin-bottom: 12px;
+    }
+    .diag-box.error {
+      border-color: var(--crimson-border);
+      background: var(--crimson-bg);
+      color: #7f1d1d;
+    }
+    .diag-code {
+      display: block;
+      margin-top: 6px;
+      padding: 8px 10px;
+      border-radius: 8px;
+      background: rgba(15, 23, 42, 0.08);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11.5px;
+      word-break: break-word;
+      white-space: pre-wrap;
+    }
 
     /* Weather */
     .weather-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 14px; }
@@ -516,33 +500,141 @@
     .wc-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
     .wc-city { margin: 0; font-size: 16px; font-weight: 800; color: var(--navy); }
     .wc-elev { font-size: 11.5px; color: var(--text-subtle); }
-    .wc-temp { font-size: 28px; font-weight: 800; margin: 6px 0 2px; }
+    .wc-temp-row { display: flex; align-items: center; gap: 10px; margin: 8px 0 4px; }
+    .wc-temp { font-size: 30px; font-weight: 800; line-height: 1; color: var(--navy); }
     .wc-stats {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       gap: 6px;
-      margin-top: 9px;
-      padding-top: 9px;
+      margin-top: 10px;
+      padding-top: 10px;
       border-top: 1px solid var(--border);
       font-size: 12px;
       color: var(--text-muted);
     }
 
-    .table-wrap { overflow-x: auto; }
+    .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
     table { width: 100%; border-collapse: collapse; font-size: 12.5px; min-width: 560px; }
     th, td { padding: 9px 10px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: middle; }
     th { background: var(--surface-alt); color: var(--text-muted); font-size: 11px; text-transform: uppercase; letter-spacing: 0.03em; }
     tr.trip-row td { background: #f0f9ff; }
     tr.gondola-row td { background: #fffbeb; }
 
-    /* Shared Road Log */
+    /* News & Dedup Ranking */
+    .dedup-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 13px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-size: 12.5px;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+    .news-ranked-list { display: grid; gap: 12px; }
+    .alert-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 5px solid var(--ice);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-sm);
+      padding: 14px;
+    }
+    .alert-card.tier-critical { border-left-color: var(--crimson); }
+    .alert-card.tier-high { border-left-color: var(--amber); }
+    .alert-card.tier-watch { border-left-color: var(--ice); }
+    .alert-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 7px;
+    }
+    .rank-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 26px;
+      height: 24px;
+      padding: 0 7px;
+      border-radius: 999px;
+      background: var(--navy);
+      color: #fff;
+      font-size: 11.5px;
+      font-weight: 800;
+    }
+    .alert-title {
+      display: block;
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.35;
+      margin-bottom: 5px;
+    }
+    .alert-summary {
+      margin: 0 0 9px;
+      font-size: 13px;
+      color: var(--text-muted);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .alert-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      font-size: 12px;
+      color: var(--text-subtle);
+    }
+
+    .summary-card {
+      background: linear-gradient(180deg, #f8fafc 0%, #f1f5f9 100%);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius);
+      padding: 15px;
+      margin-bottom: 14px;
+    }
+    .summary-pills { display: flex; flex-wrap: wrap; gap: 6px; margin: 9px 0 11px; }
+    .summary-prose { margin: 0 0 10px; font-size: 13.5px; color: var(--text); line-height: 1.55; }
+    .rem-details summary {
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 13px;
+      color: var(--ice-dark);
+      padding: 6px 0;
+      min-height: 36px;
+      display: flex;
+      align-items: center;
+    }
+    .rem-list { margin: 8px 0 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+    .rem-item {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 6px;
+      padding: 8px 10px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 12.5px;
+    }
+    .rem-item a { font-weight: 600; color: var(--navy); flex: 1; min-width: 190px; }
+
+    /* Shared TCU Log */
     .log-form-grid {
       display: grid;
-      grid-template-columns: 120px 130px 1fr auto;
+      grid-template-columns: 120px 1fr auto;
       gap: 8px;
       align-items: center;
     }
-    .log-list { display: flex; flex-direction: column; gap: 8px; margin-top: 12px; }
+    .log-list { display: grid; gap: 8px; margin-top: 12px; }
     .log-entry {
       display: flex;
       justify-content: space-between;
@@ -572,7 +664,7 @@
       font-weight: 600;
       font-size: 12.5px;
     }
-    .link-tile:hover { background: var(--glacier-bg); border-color: var(--glacier-border); text-decoration: none; }
+    .link-tile:hover { background: var(--ice-bg); border-color: var(--ice-border); text-decoration: none; }
     .link-tile small { display: block; font-weight: 400; color: var(--text-subtle); font-size: 11px; }
 
     .tcu-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 9px; }
@@ -581,9 +673,9 @@
     .tel-chip {
       display: inline-flex;
       align-items: center;
-      min-height: 36px;
+      min-height: 40px;
       margin: 2px 4px 2px 0;
-      padding: 4px 10px;
+      padding: 5px 10px;
       border-radius: 8px;
       background: var(--surface);
       border: 1px solid var(--border-strong);
@@ -597,15 +689,15 @@
     .day-card {
       border: 1px solid var(--border);
       border-radius: var(--radius-sm);
-      padding: 12px;
+      padding: 13px;
       background: var(--surface-alt);
     }
     .day-card.gondola { background: #fffbeb; border-color: var(--amber-border); }
     .day-card.buffer { background: var(--pine-bg); border-color: var(--pine-border); }
     .day-head { display: flex; justify-content: space-between; align-items: center; gap: 6px; flex-wrap: wrap; margin-bottom: 4px; }
     .day-date { font-size: 12px; font-weight: 800; color: var(--navy-mid); }
-    .day-route { font-size: 14px; font-weight: 800; color: var(--navy); margin: 2px 0; }
-    .day-note { font-size: 12px; color: var(--text-muted); margin-top: 4px; }
+    .day-route { font-size: 14.5px; font-weight: 800; color: var(--navy); margin: 2px 0; }
+    .day-note { font-size: 12.5px; color: var(--text-muted); margin-top: 4px; }
 
     /* Modal */
     .modal-backdrop {
@@ -642,7 +734,6 @@
     .modal-head h3 { margin: 0; font-size: 16px; font-weight: 800; color: var(--navy); }
     .form-grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
     .field label { display: block; font-size: 11.5px; font-weight: 700; color: var(--text-muted); margin-bottom: 3px; }
-    details summary { cursor: pointer; font-weight: 700; font-size: 12.5px; padding: 4px 0; }
 
     .toast {
       position: fixed;
@@ -652,19 +743,30 @@
       z-index: 80;
       background: var(--navy);
       color: #fff;
-      padding: 10px 18px;
+      padding: 10px 16px;
       border-radius: 999px;
       font-size: 13px;
       font-weight: 600;
       box-shadow: var(--shadow-md);
       display: none;
+      align-items: center;
+      gap: 10px;
       max-width: 92vw;
-      text-align: center;
     }
-    .toast.show { display: block; }
+    .toast.show { display: flex; }
+    .toast-undo {
+      background: rgba(255,255,255,0.2);
+      border: 1px solid rgba(255,255,255,0.4);
+      color: #fff;
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
 
     .svg-i { width: 16px; height: 16px; flex-shrink: 0; }
-    .svg-w { width: 28px; height: 28px; flex-shrink: 0; }
+    .svg-w { width: 32px; height: 32px; flex-shrink: 0; }
     .flex-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
     .muted { color: var(--text-subtle); }
     .small { font-size: 12px; }
@@ -681,12 +783,12 @@
     }
 
     @media (max-width: 860px) {
-      .filter-grid, .add-grid, .log-form-grid { grid-template-columns: 1fr 1fr; }
+      .add-grid, .log-form-grid { grid-template-columns: 1fr 1fr; }
       .weather-grid { grid-template-columns: 1fr; }
       .two-col, .links-grid, .timeline, .tcu-grid, .form-grid-2 { grid-template-columns: 1fr; }
     }
-    @media (max-width: 520px) {
-      .filter-grid, .add-grid, .add-row-2, .log-form-grid { grid-template-columns: 1fr; }
+    @media (max-width: 560px) {
+      .filter-row, .add-grid, .add-row-2, .log-form-grid { grid-template-columns: 1fr; }
       .progress-track.sm { display: none; }
     }
 
@@ -694,26 +796,27 @@
       body { background: #fff !important; font-size: 11px; }
       .hero { position: static; background: #fff !important; color: #000 !important; box-shadow: none; border-bottom: 2px solid #000; }
       .tabs-strip, .hero-actions, .no-print, .item-del { display: none !important; }
-      .countdown-pill, .hero-sub, .hero-progress-label { color: #222 !important; background: #fff !important; border-color: #999 !important; }
+      .pill-hero, .hero-sub { color: #222 !important; background: #fff !important; border-color: #999 !important; }
       .tab-panel { display: block !important; page-break-after: always; }
       .tab-panel:last-of-type { page-break-after: auto; }
       .cat-card.collapsed .cat-body { display: block !important; }
-      .card, .cat-card, .weather-card, .day-card, .news-item { box-shadow: none !important; break-inside: avoid; }
+      .card, .cat-card, .weather-card, .alert-card, .summary-card, .day-card { box-shadow: none !important; break-inside: avoid; }
     }
   </style>
 </head>
 <body>
 
-  <!-- STICKY COMPACT HEADER -->
+  <!-- STICKY HEADER -->
   <header class="hero">
     <div class="container">
       <div class="hero-top">
         <div class="hero-title-group">
           <div class="hero-title-row">
-            <h1>Kashmir Winter Road Trip</h1>
-            <span id="countdown-pill" class="countdown-pill">Jan 1, 2027</span>
+            <h1>Kashmir Road Trip · Jan 1–8, 2027</h1>
+            <span id="countdown-pill" class="pill-hero">Jan 1, 2027</span>
+            <span id="header-progress-pill" class="pill-hero progress">0 / 0 done</span>
           </div>
-          <p class="hero-sub">Thar Roxx AX7L 4x4 Diesel MT • Sarthak, Manisha &amp; Naina (8) • Jan 1–8 (+ Jan 9 Buffer)</p>
+          <p class="hero-sub">Sarthak, Manisha &amp; Naina · Thar Roxx AX7L 4x4 Diesel MT</p>
         </div>
 
         <div class="hero-actions no-print">
@@ -721,22 +824,16 @@
             <span id="sync-dot" class="sync-dot"></span>
             <span id="sync-label">Local Only</span>
           </button>
-          <button class="btn btn-hero" onclick="window.print()" title="Print paper backup">
+          <button class="btn btn-hero" onclick="window.print()" title="Print backup">
             <svg class="svg-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
             <span>Print</span>
           </button>
         </div>
       </div>
-
-      <div class="hero-progress-row">
-        <div class="hero-progress-track">
-          <div id="hero-progress-fill" class="hero-progress-fill" style="width:0%"></div>
-        </div>
-        <span id="hero-progress-label" class="hero-progress-label">0 / 0 done (0%)</span>
-      </div>
     </div>
 
-    <nav class="tabs-strip no-print" aria-label="Main sections">
+    <!-- 4 SEPARATE TOP-LEVEL TABS -->
+    <nav class="tabs-strip no-print" aria-label="Main navigation">
       <div class="container tabs-inner">
         <button class="tab-pill active" data-tab="checklist" onclick="switchTab('checklist')">
           <svg class="svg-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
@@ -744,11 +841,15 @@
         </button>
         <button class="tab-pill" data-tab="weather" onclick="switchTab('weather')">
           <svg class="svg-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
-          <span>Live Weather &amp; Advisories</span>
+          <span>Weather</span>
+        </button>
+        <button class="tab-pill" data-tab="news" onclick="switchTab('news')">
+          <svg class="svg-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg>
+          <span>News &amp; Alerts</span>
         </button>
         <button class="tab-pill" data-tab="guide" onclick="switchTab('guide')">
           <svg class="svg-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/></svg>
-          <span>Trip &amp; Prep Guide</span>
+          <span>Trip Guide</span>
         </button>
       </div>
     </nav>
@@ -763,39 +864,44 @@
           <div class="flex-row">
             <strong id="overall-stats" style="font-size:15px; color:var(--navy);">0 / 0 done (0%)</strong>
             <span id="critical-stats" class="badge badge-critical">0 critical left</span>
-            <span class="badge badge-glacier">Acting as: <span id="acting-user-badge">Sarthak</span></span>
+            <span class="badge badge-ice">Editing as: <span id="acting-user-badge">Sarthak</span></span>
           </div>
           <div class="flex-row no-print">
             <button class="btn btn-sm" onclick="toggleAllCategories(false)">Expand All</button>
             <button class="btn btn-sm" onclick="toggleAllCategories(true)">Collapse All</button>
-            <button class="btn btn-sm" onclick="window.print()">Print Backup</button>
           </div>
         </div>
         <div class="progress-track">
           <div id="overall-progress-fill" class="progress-fill" style="width:0%"></div>
         </div>
 
-        <div class="filter-grid no-print mt-3">
+        <div class="filter-row no-print">
           <input id="filter-search" class="input" type="search" placeholder="Search checklist items or notes…" oninput="renderChecklist()" />
-          <select id="filter-priority" class="select" onchange="renderChecklist()">
-            <option value="all">All Priorities</option>
-            <option value="critical">Critical</option>
-            <option value="high">High</option>
-            <option value="normal">Normal</option>
-          </select>
-          <select id="filter-owner" class="select" onchange="renderChecklist()">
-            <option value="all">All Owners</option>
-            <option value="Sarthak">Sarthak</option>
-            <option value="Manisha">Manisha</option>
-            <option value="Both">Both</option>
-            <option value="Naina">Naina</option>
-          </select>
-          <select id="filter-status" class="select" onchange="renderChecklist()">
-            <option value="all">All Status</option>
-            <option value="pending">Pending</option>
-            <option value="done">Done</option>
-          </select>
-          <button class="btn btn-sm" onclick="clearFilters()">Clear</button>
+          <button class="btn btn-sm" onclick="clearFilters()">Reset Filters</button>
+        </div>
+
+        <div class="filter-groups no-print">
+          <div class="filter-group">
+            <span class="filter-label">Priority:</span>
+            <button class="f-pill active" data-fprio="all" onclick="setFilterPriority('all')">All</button>
+            <button class="f-pill" data-fprio="critical" onclick="setFilterPriority('critical')">Critical</button>
+            <button class="f-pill" data-fprio="high" onclick="setFilterPriority('high')">High</button>
+            <button class="f-pill" data-fprio="normal" onclick="setFilterPriority('normal')">Normal</button>
+          </div>
+          <div class="filter-group">
+            <span class="filter-label">Owner:</span>
+            <button class="f-pill active" data-fowner="all" onclick="setFilterOwner('all')">All</button>
+            <button class="f-pill" data-fowner="Sarthak" onclick="setFilterOwner('Sarthak')">Sarthak</button>
+            <button class="f-pill" data-fowner="Manisha" onclick="setFilterOwner('Manisha')">Manisha</button>
+            <button class="f-pill" data-fowner="Both" onclick="setFilterOwner('Both')">Both</button>
+            <button class="f-pill" data-fowner="Naina" onclick="setFilterOwner('Naina')">Naina</button>
+          </div>
+          <div class="filter-group">
+            <span class="filter-label">Status:</span>
+            <button class="f-pill active" data-fstatus="all" onclick="setFilterStatus('all')">All</button>
+            <button class="f-pill" data-fstatus="pending" onclick="setFilterStatus('pending')">Pending</button>
+            <button class="f-pill" data-fstatus="done" onclick="setFilterStatus('done')">Done</button>
+          </div>
         </div>
       </div>
 
@@ -803,11 +909,11 @@
       <div class="card no-print">
         <div class="card-header" style="margin-bottom:8px;">
           <h2 class="card-title">Add Custom Item</h2>
-          <span class="small muted">Tap owner pills below to cycle Sarthak → Manisha → Both → Naina</span>
+          <span class="small muted">Tap any owner pill below to cycle Sarthak → Manisha → Both → Naina</span>
         </div>
         <form onsubmit="addCustomItem(event)">
           <div class="add-grid">
-            <input id="new-title" class="input" type="text" required placeholder="Item title (e.g., Spare warm gloves)" />
+            <input id="new-title" class="input" type="text" required placeholder="Item title (e.g., Spare wool gloves)" />
             <select id="new-category" class="select"></select>
             <select id="new-priority" class="select">
               <option value="high">High</option>
@@ -831,74 +937,49 @@
       <div id="checklist-container"></div>
     </section>
 
-    <!-- ================= TAB 2: LIVE WEATHER & ADVISORIES ================= -->
+    <!-- ================= TAB 2: WEATHER (INDEPENDENTLY REFRESHABLE) ================= -->
     <section id="tab-weather" class="tab-panel">
-
-      <!-- 1. AUTOMATED HEADLINES (./news.json) -->
-      <div class="card news-shell">
-        <div class="card-header" style="margin-bottom:6px;">
-          <div class="flex-row">
-            <h2 class="card-title">
-              <svg class="svg-i" viewBox="0 0 24 24" fill="none" stroke="var(--glacier)" stroke-width="2"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg>
-              Automated Road &amp; Weather Headlines
-            </h2>
-            <span class="badge badge-glacier">./news.json</span>
-          </div>
-          <button id="refresh-news-btn" class="btn btn-glacier btn-sm no-print" onclick="fetchNewsFeed(true)">
-            <svg class="svg-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></svg>
-            <span>Refresh Headlines</span>
-          </button>
-        </div>
-
-        <div class="news-meta">
-          <span id="news-updated-text">Status: Loading <code>./news.json</code>…</span>
-          <span id="news-count-badge" class="badge badge-normal" style="display:none;">0 headlines</span>
-          <span id="news-cache-badge" class="badge badge-violet" style="display:none;">Showing cached feed</span>
-        </div>
-
-        <div class="sub-pills no-print" style="margin-bottom:10px;">
-          <button class="sub-pill active" data-ntag="All" onclick="setNewsTag('All')">All</button>
-          <button class="sub-pill" data-ntag="NH-44" onclick="setNewsTag('NH-44')">NH-44</button>
-          <button class="sub-pill" data-ntag="Gulmarg" onclick="setNewsTag('Gulmarg')">Gulmarg</button>
-          <button class="sub-pill" data-ntag="Weather" onclick="setNewsTag('Weather')">Weather</button>
-          <button class="sub-pill" data-ntag="Traffic" onclick="setNewsTag('Traffic')">Traffic</button>
-          <button class="sub-pill" data-ntag="Flights" onclick="setNewsTag('Flights')">Flights</button>
-        </div>
-
-        <div id="news-diagnostics" style="margin-bottom:10px; display:none;"></div>
-        <div id="news-list-container"></div>
-      </div>
-
-      <!-- 2. LIVE OPEN-METEO WEATHER -->
       <div class="card">
         <div class="card-header" style="margin-bottom:4px;">
           <div>
-            <h2 class="card-title">Live Open-Meteo Weather Forecast</h2>
-            <div id="weather-updated-text" class="small muted">Last updated: Not yet fetched</div>
+            <div class="flex-row">
+              <h2 class="card-title">Weather Forecast (Open-Meteo)</h2>
+              <span id="weather-status-badge" class="badge badge-normal">Unavailable</span>
+            </div>
+            <div id="weather-updated-text" class="small muted mt-2">Last fetched: Not yet fetched</div>
           </div>
           <div class="flex-row no-print">
             <div class="sub-pills">
               <button id="unit-c" class="sub-pill active" onclick="setTempUnit('C')">°C</button>
               <button id="unit-f" class="sub-pill" onclick="setTempUnit('F')">°F</button>
             </div>
-            <button id="refresh-weather-btn" class="btn btn-glacier btn-sm" onclick="fetchAllWeather()">Refresh Weather</button>
+            <button id="refresh-weather-btn" class="btn btn-ice" onclick="fetchAllWeather()">
+              <svg id="refresh-weather-icon" class="svg-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></svg>
+              <span>Refresh Weather</span>
+            </button>
           </div>
         </div>
-        <div id="weather-error-banner" class="banner banner-amber mt-2" style="display:none;"></div>
+        <div id="weather-diag-banner" class="diag-box error mt-2" style="display:none;"></div>
       </div>
 
+      <!-- Gondola Watch Banner -->
+      <div id="gondola-watch-banner" class="banner banner-ice">
+        <strong>Tue, Jan 5 · Phase 1 Gondola Watch (Gulmarg):</strong> Refresh Weather to calculate forecast snow, max wind, and gusts.
+      </div>
+
+      <!-- City Current Cards -->
       <div id="current-weather-grid" class="weather-grid"></div>
 
-      <div id="gondola-watch-banner" class="banner banner-glacier">
-        <strong>Tue, Jan 5 Phase 1 Gondola Watch (Gulmarg):</strong> Refresh weather to see forecast snow, max wind, and gusts.
-      </div>
-
+      <!-- Forecast Switcher -->
       <div class="card">
         <div class="card-header">
           <h3 class="card-title">Forecast Outlook</h3>
-          <div class="sub-pills no-print">
-            <button class="sub-pill active" data-wview="matrix" onclick="setWeatherView('matrix')">Trip Days (Jan 1–8)</button>
-            <button class="sub-pill" data-wview="full" onclick="setWeatherView('full')">16-Day Outlook</button>
+          <div class="flex-row no-print">
+            <div class="sub-pills">
+              <button class="sub-pill active" data-wview="matrix" onclick="setWeatherView('matrix')">Trip Days (Jan 1–8)</button>
+              <button class="sub-pill" data-wview="full" onclick="setWeatherView('full')">16-Day Breakdown</button>
+            </div>
+            <a class="btn btn-sm" href="https://mausam.imd.gov.in/srinagar/" target="_blank" rel="noopener noreferrer">IMD Srinagar ↗</a>
           </div>
         </div>
         <div id="forecast-city-pills" class="sub-pills no-print" style="margin-bottom:10px; display:none;">
@@ -908,8 +989,47 @@
         </div>
         <div id="forecast-table-wrap" class="table-wrap"></div>
       </div>
+    </section>
 
-      <!-- 3. SHARED MORNING TCU / ROAD STATUS LOG -->
+    <!-- ================= TAB 3: NEWS & ALERTS (INDEPENDENTLY REFRESHABLE) ================= -->
+    <section id="tab-news" class="tab-panel">
+      <div class="card">
+        <div class="card-header" style="margin-bottom:4px;">
+          <div>
+            <div class="flex-row">
+              <h2 class="card-title">Road &amp; Travel News Alerts</h2>
+              <span id="news-status-badge" class="badge badge-normal">Diagnostics</span>
+            </div>
+            <div id="news-updated-text" class="small muted mt-2">Feed: Loading <code>./news.json</code>…</div>
+          </div>
+          <div class="flex-row no-print">
+            <button id="refresh-news-btn" class="btn btn-ice" onclick="fetchNewsFeed(true)">
+              <svg id="refresh-news-icon" class="svg-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></svg>
+              <span>Refresh News</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Inline Diagnostics (shown only when there is a fetch/parse/feed error) -->
+      <div id="news-diagnostics" style="display:none;"></div>
+
+      <!-- Compact Dedup Stats Strip -->
+      <div id="dedup-strip" class="dedup-strip" style="display:none;"></div>
+
+      <!-- Top 5 Most Impactful Alerts -->
+      <div class="card">
+        <div class="card-header">
+          <h3 class="card-title">Top 5 Most Impactful Alerts for Your Route</h3>
+          <span class="badge badge-ice">Ranked for NH-44 · Gulmarg · Srinagar · Jammu</span>
+        </div>
+        <div id="top5-news-container"></div>
+      </div>
+
+      <!-- Single Synthesized Summary of Remaining Reports -->
+      <div id="remaining-summary-container"></div>
+
+      <!-- Shared Morning TCU / Road Status Log -->
       <div class="card">
         <div class="card-header">
           <h3 class="card-title">Shared Morning TCU / Road Status Log</h3>
@@ -920,66 +1040,62 @@
             <option value="Sarthak">Sarthak</option>
             <option value="Manisha">Manisha</option>
           </select>
-          <select id="log-status" class="select">
-            <option value="Open">Open</option>
-            <option value="Restricted">Restricted</option>
-            <option value="Closed">Closed</option>
-          </select>
-          <input id="log-message" class="input" type="text" required placeholder="e.g., Called TCU Jammu — NH-44 open both ways, start 7:30 AM" />
+          <input id="log-message" class="input" type="text" required placeholder="e.g., NH-44 open both ways, leaving Jammu 7:30 AM" />
           <button type="submit" class="btn btn-primary">+ Log Update</button>
         </form>
         <div id="road-log-list" class="log-list"></div>
       </div>
 
-      <!-- 4. STATIC BASELINE ADVISORY (DEC 26, 2026) -->
+      <!-- Dec 27, 2026 Baseline Official Advisory Snapshot -->
       <div class="banner banner-crimson">
-        <div class="flex-row" style="justify-content:space-between; margin-bottom:5px;">
-          <strong>Static Baseline Advisory Snapshot — Dec 26, 2026</strong>
-          <span class="badge badge-critical">Static Snapshot</span>
+        <div class="flex-row" style="justify-content:space-between; margin-bottom:6px;">
+          <strong>Dec 27, 2026 Baseline Official Advisory Snapshot</strong>
+          <span class="badge badge-critical">Static Baseline</span>
         </div>
-        <div>
-          As of Dec 26, 2026: <strong>NH-44 temporarily closed</strong> due to heavy snowfall &amp; snow accumulation near <strong>Navyug Tunnel (Qazigund)</strong>;
-          <strong>Mughal Road (NH-701A)</strong>, <strong>SSG Road (Zoji La)</strong>, and <strong>Kishtwar–Sinthan–Anantnag (NH-244)</strong> closed;
-          all <strong>Srinagar flights cancelled</strong> on Dec 26; <strong>16 trains cancelled</strong>; early-morning boulder incident reported at <strong>Chamalwas, Banihal</strong>.
-          <em>Always verify live via the automated headlines above, official PDF, or TCU before moving.</em>
-        </div>
+        <ul style="margin:0; padding-left:18px; line-height:1.55;">
+          <li><strong>NH-44 (Jammu–Srinagar):</strong> Closed to all vehicles due to shooting stones/landslides, road cracks &amp; rain/snow; reopening subject to Dec 27 clearance assessment.</li>
+          <li><strong>Gulmarg Gondola:</strong> Both phases closed on Dec 26 with full refunds announced for Dec 26 tickets (monitor ahead of <strong>Tue, Jan 5</strong> Phase 1 booking).</li>
+          <li><strong>Off-route passes:</strong> Mughal Road (NH-701A), SSG Road (Zoji La), and Kishtwar–Sinthan–Anantnag (NH-244) remain closed.</li>
+          <li><strong>Weather alert:</strong> Gulmarg snowfall likely; Srinagar rain/snow showers possible on Dec 27.</li>
+        </ul>
+        <div class="small mt-2"><em>Refresh News above or tap the official J&amp;K Traffic Police PDF link below for live updates before moving.</em></div>
       </div>
 
-      <!-- 5. OFFICIAL LINKS & ONE-TAP TCU NUMBERS -->
+      <!-- Official Links & One-Tap TCU Helplines -->
       <div class="two-col">
         <div class="card">
-          <h3 class="card-title" style="margin-bottom:10px;">Official Links</h3>
+          <h3 class="card-title" style="margin-bottom:10px;">Official Links &amp; Regional News</h3>
           <div class="links-grid">
             <a class="link-tile" href="https://trafficpolice.jk.gov.in/documents/Advisory/ADVISORY.pdf" target="_blank" rel="noopener noreferrer">
-              <span>J&amp;K Traffic Advisory PDF<small>Daily official PDF</small></span><span>↗</span>
-            </a>
-            <a class="link-tile" href="https://trafficpolice.jk.gov.in/advisory.html" target="_blank" rel="noopener noreferrer">
-              <span>J&amp;K Traffic Plan Page<small>advisory.html</small></span><span>↗</span>
+              <span>J&amp;K Traffic Advisory PDF<small>Daily official advisory</small></span><span>↗</span>
             </a>
             <a class="link-tile" href="https://mausam.imd.gov.in/srinagar/" target="_blank" rel="noopener noreferrer">
-              <span>IMD Srinagar<small>Regional forecasts</small></span><span>↗</span>
+              <span>IMD Srinagar<small>Official forecasts</small></span><span>↗</span>
             </a>
-            <a class="link-tile" href="https://etickets.jammukashmircablecar.com/" target="_blank" rel="noopener noreferrer">
-              <span>JKCCC Gondola e-Tickets<small>Official portal</small></span><span>↗</span>
-            </a>
-            <a class="link-tile" href="https://www.dailyexcelsior.com/" target="_blank" rel="noopener noreferrer">
-              <span>Daily Excelsior<small>Jammu &amp; J&amp;K news</small></span><span>↗</span>
+            <a class="link-tile" href="https://www.jammukashmircablecar.com/" target="_blank" rel="noopener noreferrer">
+              <span>JKCCC Gondola<small>Official cable car site</small></span><span>↗</span>
             </a>
             <a class="link-tile" href="https://www.greaterkashmir.com/" target="_blank" rel="noopener noreferrer">
               <span>Greater Kashmir<small>Valley updates</small></span><span>↗</span>
+            </a>
+            <a class="link-tile" href="https://www.dailyexcelsior.com/" target="_blank" rel="noopener noreferrer">
+              <span>Daily Excelsior<small>Jammu &amp; NH-44 news</small></span><span>↗</span>
+            </a>
+            <a class="link-tile" href="https://kashmirlife.net/" target="_blank" rel="noopener noreferrer">
+              <span>Kashmir Life<small>Regional news</small></span><span>↗</span>
             </a>
           </div>
         </div>
 
         <div class="card">
-          <h3 class="card-title" style="margin-bottom:10px;">One-Tap J&amp;K TCU Numbers</h3>
+          <h3 class="card-title" style="margin-bottom:10px;">One-Tap J&amp;K TCU Helplines</h3>
           <div class="tcu-grid">
             <div class="tcu-box">
               <h4>TCU Jammu</h4>
               <a class="tel-chip" href="tel:01912459048">0191-2459048</a>
-              <a class="tel-chip" href="tel:01912740550">0191-2740550</a>
-              <a class="tel-chip" href="tel:9419147732">9419147732</a>
-              <a class="tel-chip" href="tel:103">103</a>
+              <a class="tel-chip" href="tel:01912950148">0191-2950148</a>
+              <a class="tel-chip" href="tel:1095">1095</a>
+              <a class="tel-chip" href="tel:18001807144">18001807144</a>
             </div>
             <div class="tcu-box">
               <h4>TCU Srinagar</h4>
@@ -1002,99 +1118,93 @@
       </div>
     </section>
 
-    <!-- ================= TAB 3: TRIP & PREP GUIDE ================= -->
+    <!-- ================= TAB 4: TRIP GUIDE ================= -->
     <section id="tab-guide" class="tab-panel">
       <div class="card">
         <div class="card-header">
-          <h2 class="card-title">Itinerary Timeline — Jan 1–8, 2027 (+ Jan 9 Buffer)</h2>
-          <span class="badge badge-glacier">Gurugram ↔ Jammu ↔ Srinagar ↔ Gulmarg</span>
+          <h2 class="card-title">Finalized Itinerary — Jan 1–8, 2027 (+ Jan 9 Buffer)</h2>
+          <span class="badge badge-ice">Gurugram ↔ Jammu ↔ Srinagar ↔ Gulmarg</span>
         </div>
         <div class="timeline">
           <div class="day-card">
-            <div class="day-head"><span class="day-date">Jan 1 (Fri)</span><span class="badge badge-normal">~600–620 km</span></div>
+            <div class="day-head"><span class="day-date">Jan 1 (Fri)</span><span class="badge badge-normal">~600–620 km · 9.5–11 hrs</span></div>
             <div class="day-route">Gurugram → Jammu</div>
-            <div class="small"><strong>Stay:</strong> Radisson Blu Hotel</div>
-            <div class="day-note">Leave 5:30–6:00 AM for plains fog. Request outdoor/surface valet parking.</div>
+            <div class="small"><strong>Stay:</strong> Radisson Blu Hotel, Radisson Square, Narwal Bala Bypass Road</div>
+            <div class="day-note">Start <strong>5:30–6:00 AM</strong> for Haryana/Punjab fog. <strong>Height alert:</strong> Indoor parking limit is <strong>182 cm</strong> vs Thar Roxx <strong>1,923 mm</strong> — confirm outdoor/surface valet parking.</div>
           </div>
           <div class="day-card">
-            <div class="day-head"><span class="day-date">Jan 2 (Sat)</span><span class="badge badge-normal">~250–265 km</span></div>
+            <div class="day-head"><span class="day-date">Jan 2 (Sat)</span><span class="badge badge-normal">~250–265 km · 6–7.5 hrs</span></div>
             <div class="day-route">Jammu → Srinagar</div>
-            <div class="small"><strong>Stay:</strong> The Orchard Retreat &amp; Spa</div>
-            <div class="day-note">Call J&amp;K TCU before rolling out. Clear Navyug Tunnel in daylight.</div>
+            <div class="small"><strong>Stay:</strong> The Orchard Retreat &amp; Spa, Zakura (Night 1/2)</div>
+            <div class="day-note">Call J&amp;K TCU before departure; clear Navyug Tunnel in daylight.</div>
           </div>
           <div class="day-card">
-            <div class="day-head"><span class="day-date">Jan 3 (Sun)</span><span class="badge badge-glacier">Local</span></div>
+            <div class="day-head"><span class="day-date">Jan 3 (Sun)</span><span class="badge badge-ice">Local</span></div>
             <div class="day-route">Srinagar Sightseeing</div>
-            <div class="small"><strong>Stay:</strong> The Orchard Retreat &amp; Spa</div>
-            <div class="day-note">Relaxed day: Dal / Nigeen Lake Shikara ride &amp; Mughal Gardens.</div>
+            <div class="small"><strong>Stay:</strong> The Orchard Retreat &amp; Spa, Zakura (Night 2/2)</div>
+            <div class="day-note">Dal/Nigeen Lake Shikara, Mughal Gardens, hotel kids' play area / indoor games / mini theatre for Naina.</div>
           </div>
           <div class="day-card">
-            <div class="day-head"><span class="day-date">Jan 4 (Mon)</span><span class="badge badge-normal">~56 km</span></div>
+            <div class="day-head"><span class="day-date">Jan 4 (Mon)</span><span class="badge badge-normal">~56 km · 1.5–2 hrs</span></div>
             <div class="day-route">Srinagar → Gulmarg</div>
-            <div class="small"><strong>Stay:</strong> Hotel Hilltop</div>
-            <div class="day-note">Daylight climb via Tangmarg; keep snow chains accessible in boot.</div>
+            <div class="small"><strong>Stay:</strong> Hotel Hilltop (Night 1/2)</div>
+            <div class="day-note">Route via Narbal, Magam &amp; Tangmarg. 4x4/snow chain rules apply above Tangmarg under snowfall advisories.</div>
           </div>
           <div class="day-card gondola">
             <div class="day-head"><span class="day-date">Jan 5 (Tue)</span><span class="badge badge-high">Phase 1 Gondola</span></div>
-            <div class="day-route">Gulmarg — Kongdoori Phase 1</div>
-            <div class="small"><strong>Stay:</strong> Hotel Hilltop (~290 m walk to base)</div>
-            <div class="day-note">Opens <strong>8:30 AM</strong> • Last upward <strong>3:30 PM</strong> • Last return <strong>5:00 PM</strong>. Bring printed QR tickets &amp; physical photo IDs.</div>
+            <div class="day-route">Gulmarg → Kongdoori (Phase 1)</div>
+            <div class="small"><strong>Stay:</strong> Hotel Hilltop (Night 2/2 · ~290 m walk to base)</div>
+            <div class="day-note">Boarding opens <strong>8:30 AM</strong> • Last up <strong>3:30 PM</strong> • Last down <strong>5:00 PM</strong>. Carry <strong>printed e-tickets + physical photo IDs for all 3</strong> &amp; warm windproof layers for Kongdoori.</div>
           </div>
           <div class="day-card">
             <div class="day-head"><span class="day-date">Jan 6 (Wed)</span><span class="badge badge-normal">~56 km</span></div>
             <div class="day-route">Gulmarg → Srinagar</div>
-            <div class="small"><strong>Stay:</strong> The Orchard Retreat &amp; Spa</div>
-            <div class="day-note">Midday descent (~11 AM–2 PM) after morning frost softens.</div>
+            <div class="small"><strong>Stay:</strong> The Orchard Retreat &amp; Spa, Zakura</div>
+            <div class="day-note">Midday descent (<strong>~11:00 AM–2:00 PM</strong>) after morning frost eases.</div>
           </div>
           <div class="day-card">
             <div class="day-head"><span class="day-date">Jan 7 (Thu)</span><span class="badge badge-normal">~250–265 km</span></div>
             <div class="day-route">Srinagar → Jammu</div>
             <div class="small"><strong>Stay:</strong> Radisson Blu Hotel</div>
-            <div class="day-note">Depart 7:30–8:00 AM after checking TCU Srinagar. Outdoor valet parking.</div>
+            <div class="day-note">Start <strong>~7:30–8:00 AM</strong> to clear Srinagar outskirts &amp; hit NH-44 early. Outdoor valet parking.</div>
           </div>
           <div class="day-card">
             <div class="day-head"><span class="day-date">Jan 8 (Fri)</span><span class="badge badge-normal">~600–620 km</span></div>
-            <div class="day-route">Jammu → Gurugram (Home)</div>
-            <div class="small"><strong>End of planned drive</strong></div>
-            <div class="day-note">Early start ahead of Punjab/Haryana winter fog.</div>
+            <div class="day-route">Jammu → Gurugram</div>
+            <div class="small"><strong>Home</strong></div>
+            <div class="day-note">Early fog-buffer start for the return plains leg.</div>
           </div>
           <div class="day-card buffer">
             <div class="day-head"><span class="day-date">Jan 9 (Sat)</span><span class="badge badge-pine">Buffer Day</span></div>
             <div class="day-route">Weather Buffer Day</div>
-            <div class="day-note">Dedicated cushion if NH-44 experiences winter closures or convoy delays.</div>
+            <div class="day-note">Dedicated cushion for winter NH-44 weather or convoy delays.</div>
           </div>
         </div>
       </div>
 
-      <div class="two-col">
-        <div class="card">
-          <h3 class="card-title" style="margin-bottom:8px;">Parking &amp; Connectivity Warnings</h3>
-          <div class="banner banner-amber" style="margin-bottom:10px;">
-            <strong>Radisson Blu Jammu Parking Height:</strong> Official property FAQ lists an <strong>182 cm</strong> indoor parking ceiling vs the <strong>Thar Roxx 1,923 mm (192.3 cm)</strong> height. Call ahead for <strong>surface / outdoor valet parking</strong>.
-          </div>
-          <div class="banner banner-glacier" style="margin-bottom:0;">
-            <strong>J&amp;K Postpaid SIM Reminder:</strong> Out-of-state <strong>prepaid SIMs do not work</strong> in Jammu &amp; Kashmir for calls, data, or OTPs. Carry at least one active postpaid SIM and download offline Google Maps.
-          </div>
-        </div>
-
-        <div class="card">
-          <h3 class="card-title" style="margin-bottom:8px;">Thar Roxx AX7L 4x4 Diesel MT Winter Tips</h3>
-          <ul style="margin:0; padding-left:18px; font-size:13px; color:var(--text-muted);">
-            <li><strong>Glow plug cold start:</strong> Wait until the glow plug coil indicator turns off fully before cranking; cycle twice in sub-zero mornings.</li>
-            <li><strong>Diesel anti-gel additive:</strong> Dose your tank before climbing into the valley and keep the bottle inside the warm cabin, never the boot.</li>
-            <li><strong>Tangmarg 4x4 / snow-chain rules:</strong> Under snow advisories, police restrict the Tangmarg–Gulmarg stretch to 4x4s or snow-chain vehicles — keep chains accessible.</li>
-            <li><strong>4H / 4L engine braking:</strong> Use lower gears and engine braking on the Jan 6 Tangmarg descent rather than riding the foot brakes on icy bends.</li>
+      <div class="card">
+        <h3 class="card-title" style="margin-bottom:10px;">Thar Roxx AX7L 4x4 Diesel Manual — Winter Driving Card</h3>
+        <div class="two-col">
+          <ul style="margin:0; padding-left:18px; font-size:13px; color:var(--text-muted); line-height:1.65;">
+            <li><strong>Diesel anti-gel additive:</strong> Dose fuel before climbing into the valley; keep the bottle in the warm cabin, never the freezing boot.</li>
+            <li><strong>Full glow-plug cycle:</strong> Wait for the glow-plug indicator to extinguish completely before cranking (cycle twice in sub-zero Gulmarg mornings).</li>
+            <li><strong>Snow chains accessible:</strong> Test-fit before leaving Gurugram and store on top of boot luggage so they are easy to reach at Tangmarg.</li>
+          </ul>
+          <ul style="margin:0; padding-left:18px; font-size:13px; color:var(--text-muted); line-height:1.65;">
+            <li><strong>4H / 4L engine braking:</strong> Use lower gears and engine braking on the Jan 6 Tangmarg descent instead of riding foot brakes on icy curves.</li>
+            <li><strong>Black ice awareness:</strong> Watch shaded curves between Tangmarg–Gulmarg and early morning bridges around Banihal–Qazigund.</li>
+            <li><strong>NH-44 pinch point:</strong> Watch for the <strong>Dewal single-lane slowdown in Udhampur</strong>. Note that the <strong>Digdool–Khooni Nallah 2.57 km tube</strong> is operational.</li>
           </ul>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- ================= CLOUD SYNC & BACKUP MODAL ================= -->
+  <!-- ================= SYNC & BACKUP MODAL ================= -->
   <div id="sync-modal" class="modal-backdrop no-print" role="dialog" aria-modal="true" aria-labelledby="sync-title">
     <div class="modal">
       <div class="modal-head">
-        <h3 id="sync-title">Cloud Sync &amp; JSON Backup</h3>
+        <h3 id="sync-title">Sync &amp; Backup</h3>
         <button class="btn btn-sm" onclick="closeSyncModal()">✕ Close</button>
       </div>
 
@@ -1107,18 +1217,15 @@
       </div>
 
       <div class="banner banner-amber" style="font-size:12px; margin-bottom:12px;">
-        <strong>Firestore Test-Mode Privacy Reminder:</strong> Do <strong>not</strong> enter Aadhaar, PAN, passport numbers, or booking PINs into custom items or road logs while Firestore is in open test mode.
+        <strong>Security Warning (Test Mode):</strong> Do <strong>not</strong> type Aadhaar, PAN, passport numbers, or booking PINs into checklist notes or road logs while Firestore is in open test mode.
       </div>
 
-      <h4 style="margin:0 0 6px; font-size:14px; color:var(--navy);">Firebase Firestore v13.5.1 Sync</h4>
+      <h4 style="margin:0 0 6px; font-size:14px; color:var(--navy);">Firebase Firestore v13.5.1 Cloud Sync</h4>
+      <div class="small muted" style="margin-bottom:8px;">Document path: <code>trips/kashmir-2027/state/main</code></div>
+
       <div class="field" style="margin-bottom:8px;">
-        <label for="fb-raw">Paste raw <code>const firebaseConfig = { ... };</code> OR strict JSON</label>
+        <label for="fb-raw">Paste full <code>const firebaseConfig = { ... };</code>, bare object literal, or JSON</label>
         <textarea id="fb-raw" class="textarea" placeholder='const firebaseConfig = { apiKey: "...", projectId: "...", ... };' oninput="parseRawFbConfig()"></textarea>
-      </div>
-
-      <div class="form-grid-2" style="margin-bottom:8px;">
-        <div class="field"><label for="fb-collection">Firestore Collection</label><input id="fb-collection" class="input" type="text" value="kashmir_trip_2027" /></div>
-        <div class="field"><label for="fb-doc">Firestore Document</label><input id="fb-doc" class="input" type="text" value="shared_state" /></div>
       </div>
 
       <div class="form-grid-2" style="margin-bottom:10px;">
@@ -1131,18 +1238,18 @@
       </div>
 
       <div class="flex-row" style="margin-bottom:6px;">
-        <button class="btn btn-primary btn-sm" onclick="connectFirebase(false)">Connect</button>
-        <button class="btn btn-sm" onclick="disconnectFirebase()">Disconnect</button>
-        <button class="btn btn-pine btn-sm" onclick="pushLocalToCloud()">Push Local to Cloud</button>
+        <button class="btn btn-primary btn-sm" onclick="connectFirebase(false)">Save &amp; Connect</button>
+        <button class="btn btn-pine btn-sm" onclick="pushLocalToCloud()">Push Local</button>
+        <button class="btn btn-danger btn-sm" onclick="disconnectFirebase()">Disconnect / Clear Config</button>
       </div>
-      <div id="fb-status-msg" class="small muted">Status: Local Only.</div>
+      <div id="fb-status-msg" class="small muted">Status: Local Only</div>
 
       <hr style="border:none; border-top:1px solid var(--border); margin:14px 0;" />
 
       <h4 style="margin:0 0 8px; font-size:14px; color:var(--navy);">JSON Export / Import Backup</h4>
       <div class="flex-row">
         <button class="btn btn-sm" onclick="exportJsonBackup()">Export JSON Backup</button>
-        <button class="btn btn-sm btn-glacier" onclick="document.getElementById('import-file').click()">Import JSON Backup</button>
+        <button class="btn btn-sm btn-ice" onclick="document.getElementById('import-file').click()">Import JSON Backup</button>
         <input id="import-file" type="file" accept="application/json,.json" style="display:none" onchange="onImportFileSelected(event)" />
       </div>
     </div>
@@ -1152,18 +1259,18 @@
   <div id="import-modal" class="modal-backdrop no-print" role="dialog" aria-modal="true">
     <div class="modal" style="max-width:440px;">
       <div class="modal-head">
-        <h3>Import Backup</h3>
+        <h3>Import JSON Backup</h3>
         <button class="btn btn-sm" onclick="closeImportModal()">✕</button>
       </div>
       <p id="import-summary" class="small muted"></p>
       <div style="display:flex; flex-direction:column; gap:10px; margin:12px 0;">
         <label style="display:flex; gap:8px; cursor:pointer; font-size:13px;">
           <input type="radio" name="import-mode" value="merge" checked />
-          <span><strong>Merge by id &amp; updatedAt</strong> (recommended — keeps newest changes).</span>
+          <span><strong>Merge (newest wins)</strong> — combines items &amp; TCU logs by id and updatedAt.</span>
         </label>
         <label style="display:flex; gap:8px; cursor:pointer; font-size:13px;">
           <input type="radio" name="import-mode" value="replace" />
-          <span><strong>Replace All</strong> (overwrites local checklist and road logs).</span>
+          <span><strong>Replace All</strong> — overwrites local checklist and TCU log.</span>
         </label>
       </div>
       <div class="flex-row" style="justify-content:flex-end;">
@@ -1173,153 +1280,144 @@
     </div>
   </div>
 
-  <!-- DELETE CONFIRM MODAL (no browser confirm()) -->
-  <div id="delete-modal" class="modal-backdrop no-print" role="dialog" aria-modal="true">
-    <div class="modal" style="max-width:400px;">
-      <div class="modal-head">
-        <h3>Delete Item?</h3>
-        <button class="btn btn-sm" onclick="closeDeleteModal()">✕</button>
-      </div>
-      <p id="delete-item-name" class="small muted"></p>
-      <div class="flex-row" style="justify-content:flex-end; margin-top:12px;">
-        <button class="btn btn-sm" onclick="closeDeleteModal()">Cancel</button>
-        <button class="btn btn-sm btn-danger" onclick="confirmDeleteItem()">Delete</button>
-      </div>
-    </div>
-  </div>
-
   <div id="toast" class="toast no-print"></div>
 
   <footer>
-    Offline-first single-file web app • Zero external CSS/font dependencies • Reads <code>./news.json</code> + Open-Meteo
+    Offline-first single-file web app • Zero external CSS/font/JS framework dependencies • Separate Weather &amp; Deduplicated Top-5 News Alerts
   </footer>
 
   <script>
-    const STATE_KEY = 'kashmir_roadtrip_state_v4';
-    const NEWS_CACHE_KEY = 'kashmir_news_cache_v1';
+    // ---------- Storage Keys (with legacy fallback reads) ----------
+    const STATE_KEY = 'kashmir_state_v5';
     const WEATHER_CACHE_KEY = 'kashmir_weather_cache_v2';
-    const FB_CONFIG_KEY = 'kashmir_fb_cfg_v13';
+    const NEWS_CACHE_KEY = 'kashmir_news_cache_v2';
+    const FB_CONFIG_KEY = 'kashmir_firebase_config_v1';
     const USER_KEY = 'kashmir_active_user_v1';
+
+    const LEGACY_STATE_KEYS = ['kashmir_roadtrip_state_v4', 'kashmir_checklist_v3', 'kashmir_checklist_v2', 'kashmir_checklist_v1'];
+    const LEGACY_TCU_KEYS = ['kashmir_tcu_log_v1'];
+    const LEGACY_WEATHER_KEYS = ['kashmir_weather_cache_v1'];
+    const LEGACY_NEWS_KEYS = ['kashmir_news_cache_v1'];
+    const LEGACY_FB_KEYS = ['kashmir_fb_cfg_v13', 'kashmir_fb_config_v1'];
+
     const OWNERS = ['Sarthak', 'Manisha', 'Both', 'Naina'];
 
     const CATEGORIES = [
-      { id: 'thar', name: '1. Thar Roxx AX7L 4x4 & Diesel MT Winter Prep' },
-      { id: 'docs', name: '2. Documents, Permits & Connectivity' },
-      { id: 'clothes', name: '3. Winter Clothing & Footwear' },
-      { id: 'kids', name: '4. Kids, Cabin Comfort & Electronics' },
-      { id: 'safety', name: '5. Safety, First Aid & Emergency Kit' },
-      { id: 'departure', name: '6. Departure Day & Hotel Checks' }
+      { id: 'thar', name: '1. Mahindra Thar Roxx 4x4 Diesel MT Prep' },
+      { id: 'clothes', name: '2. Winter Clothing & Layers (Sarthak, Manisha & Naina)' },
+      { id: 'docs', name: '3. Documents, IDs, Tickets & Connectivity' },
+      { id: 'health', name: '4. Health, Comfort & 8-Year-Old Essentials' },
+      { id: 'safety', name: '5. Safety, Highway Fog & Emergency Kit' },
+      { id: 'departure', name: '6. Departure & Hotel Night-Before Checks' }
     ];
 
     const DEFAULT_ITEMS = [
-      // 1. Thar Roxx
-      { id: 't1', cat: 'thar', title: 'Snow chains accessible in boot', note: 'Verify tyre size fitment before packing.', priority: 'critical', owner: 'Sarthak' },
-      { id: 't2', cat: 'thar', title: 'Diesel anti-gel additive', note: 'Keep bottle inside warm cabin, never the freezing boot.', priority: 'critical', owner: 'Sarthak' },
-      { id: 't3', cat: 'thar', title: 'Glow plug & battery cold-crank check', note: '', priority: 'critical', owner: 'Sarthak' },
-      { id: 't4', cat: 'thar', title: 'Coolant & winter washer antifreeze topped up', note: '', priority: 'high', owner: 'Sarthak' },
-      { id: 't5', cat: 'thar', title: 'Tyre pressure & tread check', note: 'Check cold on Jan 1 morning.', priority: 'high', owner: 'Sarthak' },
-      { id: 't6', cat: 'thar', title: 'Tow strap & D-shackles', note: 'Rated 4x4 recovery gear.', priority: 'high', owner: 'Sarthak' },
-      { id: 't7', cat: 'thar', title: 'Portable 12V compressor', note: '', priority: 'high', owner: 'Sarthak' },
-      { id: 't8', cat: 'thar', title: 'Ice scraper & microfiber cloths', note: 'Anti-fog wipe for inside windshield.', priority: 'high', owner: 'Sarthak' },
-      { id: 't9', cat: 'thar', title: 'Wiper blades inspected', note: '', priority: 'normal', owner: 'Sarthak' },
-      { id: 't10', cat: 'thar', title: 'Jump starter / jumper cables', note: '', priority: 'high', owner: 'Sarthak' },
-      { id: 't11', cat: 'thar', title: 'FASTag topped up', note: '', priority: 'high', owner: 'Sarthak' },
-      { id: 't12', cat: 'thar', title: 'Puncture repair kit', note: '', priority: 'normal', owner: 'Sarthak' },
-      { id: 't13', cat: 'thar', title: 'Spare wheel check', note: '', priority: 'high', owner: 'Sarthak' },
+      // 1. Mahindra Thar Roxx 4x4 Diesel MT Prep
+      { id: 't1', cat: 'thar', title: 'Diesel anti-gel winter additive', note: 'Keep bottle inside warm cabin, never the freezing boot.', priority: 'critical', owner: 'Sarthak' },
+      { id: 't2', cat: 'thar', title: 'Full glow-plug cold-start check', note: 'Cycle fully before cranking in sub-zero mornings.', priority: 'critical', owner: 'Sarthak' },
+      { id: 't3', cat: 'thar', title: 'Battery voltage check', note: '', priority: 'high', owner: 'Sarthak' },
+      { id: 't4', cat: 'thar', title: 'Wiper winter fluid & blades checked', note: '', priority: 'high', owner: 'Sarthak' },
+      { id: 't5', cat: 'thar', title: 'Snow chains test-fitted & stored on top of boot luggage', note: 'Easy reach at Tangmarg checkpost.', priority: 'critical', owner: 'Sarthak' },
+      { id: 't6', cat: 'thar', title: 'Tow strap & D-shackles', note: '', priority: 'high', owner: 'Sarthak' },
+      { id: 't7', cat: 'thar', title: 'Portable 12V tyre inflator', note: '', priority: 'high', owner: 'Sarthak' },
+      { id: 't8', cat: 'thar', title: 'Jumper cables / jump starter', note: '', priority: 'high', owner: 'Sarthak' },
+      { id: 't9', cat: 'thar', title: 'Puncture repair kit', note: '', priority: 'normal', owner: 'Sarthak' },
+      { id: 't10', cat: 'thar', title: 'Torque wrench / wheel spanner', note: '', priority: 'normal', owner: 'Sarthak' },
+      { id: 't11', cat: 'thar', title: 'Dashcam SD card formatted & backed up', note: '', priority: 'normal', owner: 'Sarthak' },
+      { id: 't12', cat: 'thar', title: 'FASTag recharged', note: '', priority: 'high', owner: 'Sarthak' },
+      { id: 't13', cat: 'thar', title: 'Headlight & fog lamp alignment checked', note: 'Important for Haryana/Punjab morning fog.', priority: 'high', owner: 'Sarthak' },
+      { id: 't14', cat: 'thar', title: 'DEF / AdBlue topped up', note: '', priority: 'high', owner: 'Sarthak' },
+      { id: 't15', cat: 'thar', title: 'Coolant, engine oil & brake fluid check', note: '', priority: 'high', owner: 'Sarthak' },
+      { id: 't16', cat: 'thar', title: 'Tyre pressure check incl. spare', note: 'Check cold on Jan 1 morning.', priority: 'high', owner: 'Sarthak' },
 
-      // 2. Documents, Permits & Connectivity
-      { id: 'd1', cat: 'docs', title: 'DL / RC / PUC / Insurance (physical + DigiLocker)', note: '', priority: 'critical', owner: 'Sarthak' },
-      { id: 'd2', cat: 'docs', title: 'Aadhaar / photo IDs matching Gondola tickets (Sarthak, Manisha, Naina)', note: 'Physical originals required at boarding gate.', priority: 'critical', owner: 'Both' },
-      { id: 'd3', cat: 'docs', title: 'Printed Phase 1 Gondola QR e-tickets (Jan 5)', note: 'Cell coverage on the meadow is patchy.', priority: 'critical', owner: 'Both' },
-      { id: 'd4', cat: 'docs', title: 'Hotel confirmations: Radisson Blu Jammu / Orchard Retreat & Spa / Hotel Hilltop', note: '', priority: 'high', owner: 'Manisha' },
-      { id: 'd5', cat: 'docs', title: 'J&K postpaid SIM check', note: 'Prepaid SIMs do not work in J&K.', priority: 'critical', owner: 'Both' },
-      { id: 'd6', cat: 'docs', title: 'Offline Google Maps downloaded (NH-44 / Srinagar / Gulmarg)', note: '', priority: 'high', owner: 'Both' },
+      // 2. Winter Clothing & Layers
+      { id: 'c1', cat: 'clothes', title: 'Thermal base layers', note: 'For Sarthak, Manisha & Naina.', priority: 'critical', owner: 'Both' },
+      { id: 'c2', cat: 'clothes', title: 'Fleece mid-layers', note: '', priority: 'high', owner: 'Both' },
+      { id: 'c3', cat: 'clothes', title: 'Waterproof insulated outer jackets', note: 'Windproof shell essential for Kongdoori.', priority: 'critical', owner: 'Both' },
+      { id: 'c4', cat: 'clothes', title: 'Waterproof snow gloves for Naina + adults', note: 'Pack a spare pair for Naina.', priority: 'critical', owner: 'Manisha' },
+      { id: 'c5', cat: 'clothes', title: 'Insulated waterproof boots with grip', note: '', priority: 'critical', owner: 'Both' },
+      { id: 'c6', cat: 'clothes', title: 'Woollen caps / balaclavas', note: '', priority: 'high', owner: 'Both' },
+      { id: 'c7', cat: 'clothes', title: 'Neck gaiters / buffs', note: '', priority: 'high', owner: 'Both' },
+      { id: 'c8', cat: 'clothes', title: 'Thick merino / woollen socks', note: '', priority: 'high', owner: 'Both' },
+      { id: 'c9', cat: 'clothes', title: 'Sunglasses / UV goggles for snow glare', note: '', priority: 'normal', owner: 'Both' },
+      { id: 'c10', cat: 'clothes', title: 'Extra spare clothes / socks in daypack', note: '', priority: 'high', owner: 'Manisha' },
+      { id: 'c11', cat: 'clothes', title: 'Hand / toe warmers', note: '', priority: 'normal', owner: 'Manisha' },
 
-      // 3. Winter Clothing & Footwear
-      { id: 'c1', cat: 'clothes', title: 'Thermal base layers', note: '', priority: 'critical', owner: 'Both' },
-      { id: 'c2', cat: 'clothes', title: 'Fleece / down jackets', note: 'Windproof outer shell for Kongdoori.', priority: 'critical', owner: 'Both' },
-      { id: 'c3', cat: 'clothes', title: 'Waterproof snow boots / grippy shoes for Manisha & Naina', note: '', priority: 'critical', owner: 'Manisha' },
-      { id: 'c4', cat: 'clothes', title: 'Waterproof gloves + spare pair for Naina', note: 'So wet gloves can dry overnight.', priority: 'critical', owner: 'Manisha' },
-      { id: 'c5', cat: 'clothes', title: 'Woollen caps / beanies', note: '', priority: 'high', owner: 'Both' },
-      { id: 'c6', cat: 'clothes', title: 'Neck warmers / buffs', note: '', priority: 'high', owner: 'Both' },
-      { id: 'c7', cat: 'clothes', title: 'Extra wool socks', note: '', priority: 'high', owner: 'Both' },
-      { id: 'c8', cat: 'clothes', title: 'UV sunglasses for snow glare', note: '', priority: 'normal', owner: 'Both' },
-      { id: 'c9', cat: 'clothes', title: 'Lip balm, sunscreen & heavy moisturizer', note: '', priority: 'high', owner: 'Manisha' },
+      // 3. Documents, IDs, Tickets & Connectivity
+      { id: 'd1', cat: 'docs', title: 'Printed Phase 1 Gondola QR e-tickets for Jan 5', note: 'Meadow signal is patchy — print physical copies.', priority: 'critical', owner: 'Both' },
+      { id: 'd2', cat: 'docs', title: 'Physical govt photo IDs matching Gondola ticket names (all 3)', note: 'Required at boarding gate.', priority: 'critical', owner: 'Both' },
+      { id: 'd3', cat: 'docs', title: 'RC / Insurance / PUC / DL (physical + DigiLocker)', note: '', priority: 'critical', owner: 'Sarthak' },
+      { id: 'd4', cat: 'docs', title: 'Hotel confirmations: Radisson Blu Jammu / Orchard Retreat / Hotel Hilltop', note: '', priority: 'high', owner: 'Manisha' },
+      { id: 'd5', cat: 'docs', title: 'J&K TCU numbers saved offline in phones', note: '', priority: 'high', owner: 'Both' },
+      { id: 'd6', cat: 'docs', title: 'Check postpaid Jio/Airtel SIM roaming rules in J&K', note: 'Prepaid SIMs do not work in J&K.', priority: 'critical', owner: 'Both' },
+      { id: 'd7', cat: 'docs', title: 'Power banks charged 100%', note: 'Keep inside warm jacket pocket.', priority: 'high', owner: 'Both' },
+      { id: 'd8', cat: 'docs', title: 'Offline Google Maps downloaded (Delhi–Jammu–Srinagar–Gulmarg)', note: '', priority: 'high', owner: 'Both' },
+      { id: 'd9', cat: 'docs', title: 'Cash reserve for Tangmarg chains / sledges / local cabs', note: '', priority: 'high', owner: 'Both' },
 
-      // 4. Kids, Cabin Comfort & Electronics
-      { id: 'k1', cat: 'kids', title: 'iPad + offline downloads/games & headphones for Naina', note: '', priority: 'high', owner: 'Naina' },
-      { id: 'k2', cat: 'kids', title: 'Power banks kept warm inside jacket', note: 'Cold drains lithium batteries fast.', priority: 'high', owner: 'Both' },
-      { id: 'k3', cat: 'kids', title: 'Car chargers & spare cables', note: '', priority: 'high', owner: 'Both' },
-      { id: 'k4', cat: 'kids', title: 'Thermos flask for warm water / chai', note: '', priority: 'high', owner: 'Manisha' },
-      { id: 'k5', cat: 'kids', title: 'Road snacks', note: '', priority: 'normal', owner: 'Naina' },
-      { id: 'k6', cat: 'kids', title: 'Wet wipes & tissues', note: '', priority: 'normal', owner: 'Both' },
-      { id: 'k7', cat: 'kids', title: 'Extra blankets & travel pillows for backseat', note: '', priority: 'normal', owner: 'Naina' },
-      { id: 'k8', cat: 'kids', title: 'Kindle Scribe / Kindle', note: '', priority: 'normal', owner: 'Sarthak' },
+      // 4. Health, Comfort & 8-Year-Old Essentials
+      { id: 'h1', cat: 'health', title: 'Lip balm, heavy moisturizer & SPF sunscreen', note: 'For snow reflection.', priority: 'high', owner: 'Manisha' },
+      { id: 'h2', cat: 'health', title: 'Regular/kids meds + paracetamol, ORS & motion-sickness tablets', note: '', priority: 'critical', owner: 'Manisha' },
+      { id: 'h3', cat: 'health', title: 'Hot-water thermos flasks', note: '', priority: 'high', owner: 'Manisha' },
+      { id: 'h4', cat: 'health', title: 'Dry snacks & electrolytes for Naina on Kongdoori queue', note: '', priority: 'high', owner: 'Naina' },
+      { id: 'h5', cat: 'health', title: 'Tissues, wet wipes & sanitizer', note: '', priority: 'normal', owner: 'Both' },
+      { id: 'h6', cat: 'health', title: 'Reusable trash bags', note: '', priority: 'normal', owner: 'Both' },
+      { id: 'h7', cat: 'health', title: 'Quick-dry towels', note: '', priority: 'normal', owner: 'Manisha' },
+      { id: 'h8', cat: 'health', title: 'Car charger + spare cables', note: '', priority: 'high', owner: 'Both' },
+      { id: 'h9', cat: 'health', title: 'Compact entertainment / iPad downloaded offline for Naina', note: 'For highway legs.', priority: 'high', owner: 'Naina' },
 
-      // 5. Safety, First Aid & Emergency Kit
-      { id: 's1', cat: 'safety', title: 'First-aid kit', note: '', priority: 'high', owner: 'Manisha' },
-      { id: 's2', cat: 'safety', title: 'Fever, cold & motion-sickness meds', note: 'Handy for Tangmarg climb.', priority: 'critical', owner: 'Manisha' },
-      { id: 's3', cat: 'safety', title: 'ORS / electrolytes', note: '', priority: 'high', owner: 'Both' },
-      { id: 's4', cat: 'safety', title: 'Torch / headlamp with spare batteries', note: '', priority: 'high', owner: 'Sarthak' },
-      { id: 's5', cat: 'safety', title: 'Reflective warning triangle & high-vis vest', note: '', priority: 'high', owner: 'Sarthak' },
-      { id: 's6', cat: 'safety', title: 'Emergency high-calorie snacks & drinking water', note: '', priority: 'high', owner: 'Both' },
-      { id: 's7', cat: 'safety', title: 'Pocket tissues & garbage bags', note: '', priority: 'normal', owner: 'Both' },
-      { id: 's8', cat: 'safety', title: 'Power-bank-safe hand warmers', note: '', priority: 'normal', owner: 'Manisha' },
+      // 5. Safety, Highway Fog & Emergency Kit
+      { id: 's1', cat: 'safety', title: 'Reflective warning triangle', note: '', priority: 'high', owner: 'Sarthak' },
+      { id: 's2', cat: 'safety', title: 'High-vis vest', note: '', priority: 'normal', owner: 'Sarthak' },
+      { id: 's3', cat: 'safety', title: 'LED flashlight / headlamp + extra batteries', note: '', priority: 'high', owner: 'Sarthak' },
+      { id: 's4', cat: 'safety', title: 'Fleece emergency blanket', note: '', priority: 'high', owner: 'Both' },
+      { id: 's5', cat: 'safety', title: 'Microfiber defog cloths', note: '', priority: 'high', owner: 'Sarthak' },
+      { id: 's6', cat: 'safety', title: 'Ice scraper / plastic card', note: '', priority: 'high', owner: 'Sarthak' },
+      { id: 's7', cat: 'safety', title: 'Basic first-aid kit', note: '', priority: 'high', owner: 'Manisha' },
+      { id: 's8', cat: 'safety', title: 'Drinking water jugs kept inside cabin away from freezing', note: '', priority: 'high', owner: 'Both' },
 
-      // 6. Departure Day & Hotel Checks
-      { id: 'dp1', cat: 'departure', title: 'Confirm Radisson Blu Jammu outdoor/surface valet parking', note: 'Indoor limit is 182 cm vs Thar Roxx 192.3 cm height.', priority: 'critical', owner: 'Sarthak' },
-      { id: 'dp2', cat: 'departure', title: 'Leave Gurugram 5:30–6:00 AM on Jan 1 for plains fog', note: '', priority: 'critical', owner: 'Both' },
-      { id: 'dp3', cat: 'departure', title: 'Call J&K TCU before Jan 2 Jammu→Srinagar and Jan 7 Srinagar→Jammu', note: '', priority: 'critical', owner: 'Sarthak' },
-      { id: 'dp4', cat: 'departure', title: 'Top up diesel + anti-gel before climbing', note: '', priority: 'critical', owner: 'Sarthak' },
-      { id: 'dp5', cat: 'departure', title: 'Check home locks, smart switches, geyser & gas before leaving', note: '', priority: 'high', owner: 'Both' }
+      // 6. Departure & Hotel Night-Before Checks
+      { id: 'dp1', cat: 'departure', title: 'Confirm Radisson Blu Jammu outdoor/surface valet parking', note: 'Thar Roxx 1,923 mm height vs 182 cm indoor limit.', priority: 'critical', owner: 'Sarthak' },
+      { id: 'dp2', cat: 'departure', title: 'Call TCU Jammu night before Jan 2', note: '', priority: 'critical', owner: 'Sarthak' },
+      { id: 'dp3', cat: 'departure', title: 'Call TCU Srinagar night before Jan 7', note: '', priority: 'critical', owner: 'Sarthak' },
+      { id: 'dp4', cat: 'departure', title: 'Download / save J&K Traffic Police PDF advisory', note: '', priority: 'high', owner: 'Sarthak' },
+      { id: 'dp5', cat: 'departure', title: 'Set 5:30 AM fog-buffer alarm for Jan 1 Gurugram start', note: '', priority: 'critical', owner: 'Both' },
+      { id: 'dp6', cat: 'departure', title: 'Confirm Hotel Hilltop room heating control on check-in', note: '', priority: 'normal', owner: 'Manisha' }
     ];
 
     const LOCATIONS = [
-      { key: 'jammu', name: 'Jammu', lat: 32.7266, lon: 74.8570, elev: '357 m', stay: 'Jan 1 & Jan 7' },
-      { key: 'srinagar', name: 'Srinagar', lat: 34.0837, lon: 74.7973, elev: '1,589 m', stay: 'Jan 2–4 & Jan 6' },
-      { key: 'gulmarg', name: 'Gulmarg', lat: 34.0484, lon: 74.3805, elev: '2,650 m', stay: 'Jan 4–6 • Gondola Jan 5' }
+      { key: 'jammu', name: 'Jammu', lat: 32.7266, lon: 74.8570, elev: '300 m', stay: 'Jan 1 & Jan 7' },
+      { key: 'srinagar', name: 'Srinagar', lat: 34.0837, lon: 74.7973, elev: '1,585 m', stay: 'Jan 2–4 & Jan 6' },
+      { key: 'gulmarg', name: 'Gulmarg', lat: 34.0484, lon: 74.3805, elev: '2,650 m', stay: 'Jan 4–6 · Gondola Jan 5' }
     ];
 
     const TRIP_DAYS = [
-      { date: '2027-01-01', label: 'Jan 1 (Fri)', cities: ['jammu'], route: 'Gurugram → Jammu' },
-      { date: '2027-01-02', label: 'Jan 2 (Sat)', cities: ['jammu', 'srinagar'], route: 'Jammu → Srinagar' },
-      { date: '2027-01-03', label: 'Jan 3 (Sun)', cities: ['srinagar'], route: 'Srinagar Local' },
-      { date: '2027-01-04', label: 'Jan 4 (Mon)', cities: ['srinagar', 'gulmarg'], route: 'Srinagar → Gulmarg' },
-      { date: '2027-01-05', label: 'Jan 5 (Tue)', cities: ['gulmarg'], route: 'Phase 1 Gondola', gondola: true },
-      { date: '2027-01-06', label: 'Jan 6 (Wed)', cities: ['gulmarg', 'srinagar'], route: 'Gulmarg → Srinagar' },
-      { date: '2027-01-07', label: 'Jan 7 (Thu)', cities: ['srinagar', 'jammu'], route: 'Srinagar → Jammu' },
-      { date: '2027-01-08', label: 'Jan 8 (Fri)', cities: ['jammu'], route: 'Jammu → Gurugram' }
+      { date: '2027-01-01', label: 'Jan 1 (Fri)', stay: 'Jammu', cities: ['jammu'], route: 'Gurugram → Jammu' },
+      { date: '2027-01-02', label: 'Jan 2 (Sat)', stay: 'Srinagar', cities: ['jammu', 'srinagar'], route: 'Jammu → Srinagar' },
+      { date: '2027-01-03', label: 'Jan 3 (Sun)', stay: 'Srinagar', cities: ['srinagar'], route: 'Srinagar Local' },
+      { date: '2027-01-04', label: 'Jan 4 (Mon)', stay: 'Gulmarg', cities: ['srinagar', 'gulmarg'], route: 'Srinagar → Gulmarg' },
+      { date: '2027-01-05', label: 'Jan 5 (Tue)', stay: 'Gulmarg', cities: ['gulmarg'], route: 'Phase 1 Gondola', gondola: true },
+      { date: '2027-01-06', label: 'Jan 6 (Wed)', stay: 'Srinagar', cities: ['gulmarg', 'srinagar'], route: 'Gulmarg → Srinagar' },
+      { date: '2027-01-07', label: 'Jan 7 (Thu)', stay: 'Jammu', cities: ['srinagar', 'jammu'], route: 'Srinagar → Jammu' },
+      { date: '2027-01-08', label: 'Jan 8 (Fri)', stay: 'Home', cities: ['jammu'], route: 'Jammu → Gurugram' }
     ];
 
-    let state = {
-      items: [],
-      roadLogs: [],
-      collapsed: {},
-      updatedAt: 0,
-      updatedBy: 'Sarthak'
-    };
-
+    // ---------- App State ----------
+    let state = { items: [], roadLogs: [], collapsed: {}, updatedAt: 0, updatedBy: 'Sarthak' };
     let activeUser = 'Sarthak';
-    let newsPayload = null;
-    let newsTag = 'All';
-    let newsShowingCache = false;
-    let newsDiag = null;
+    let filterPrio = 'all', filterOwner = 'all', filterStatus = 'all';
 
-    let weatherData = null;
-    let weatherUpdatedAt = null;
-    let tempUnit = 'C';
-    let weatherView = 'matrix';
-    let weatherCity = 'gulmarg';
+    let weatherData = null, weatherUpdatedAt = null, weatherSource = 'none', weatherErrorMsg = '';
+    let tempUnit = 'C', weatherView = 'matrix', weatherCity = 'gulmarg';
+
+    let newsPayload = null, newsLocalFetchedAt = null, newsSource = 'none', newsDiag = null;
 
     let pendingImport = null;
-    let pendingDeleteId = null;
+    let lastDeletedItem = null;
+    let fbDb = null, fbDocRef = null, fbUnsub = null, fbMod = null;
+    let applyingRemote = false, pushTimer = null;
 
-    let fbDb = null, fbDocRef = null, fbUnsub = null, fbMod = null, fbAppMod = null;
-    let applyingRemote = false;
-    let pushTimer = null;
-
-    // ---------- Helpers ----------
-    function esc(str) {
+    // ---------- Utilities ----------
+    function escapeHtml(str) {
       return String(str == null ? '' : str)
         .replace(/&/g, '&amp;')
         .replace(/</g, '&lt;')
@@ -1328,37 +1426,69 @@
         .replace(/'/g, '&#39;');
     }
 
-    function safeHttpUrl(url) {
+    function decodeEntities(str) {
+      return String(str == null ? '' : str)
+        .replace(/&amp;/gi, '&')
+        .replace(/&lt;/gi, '<')
+        .replace(/&gt;/gi, '>')
+        .replace(/&quot;/gi, '"')
+        .replace(/&#39;|&apos;/gi, "'")
+        .replace(/&nbsp;/gi, ' ')
+        .replace(/&#(\d+);/g, (_, n) => { try { return String.fromCharCode(parseInt(n, 10)); } catch (e) { return ' '; } });
+    }
+
+    function safeUrl(url) {
+      const s = String(url || '').trim();
       try {
-        const u = new URL(String(url || ''));
-        return (u.protocol === 'http:' || u.protocol === 'https:') ? u.href : '#';
+        const u = new URL(s);
+        return (u.protocol === 'https:' || u.protocol === 'http:') ? u.href : '#';
       } catch (e) {
         return '#';
       }
     }
 
     let toastTimer;
-    function showToast(msg) {
+    function showToast(msg, undoLabel, undoFn) {
       const el = document.getElementById('toast');
-      el.textContent = msg;
+      el.innerHTML = `<span>${escapeHtml(msg)}</span>`;
+      if (undoLabel && typeof undoFn === 'function') {
+        const btn = document.createElement('button');
+        btn.className = 'toast-undo';
+        btn.textContent = undoLabel;
+        btn.onclick = () => { el.classList.remove('show'); undoFn(); };
+        el.appendChild(btn);
+      }
       el.classList.add('show');
       clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => el.classList.remove('show'), 2800);
+      toastTimer = setTimeout(() => el.classList.remove('show'), undoFn ? 4500 : 2800);
     }
 
-    function fmtIST(isoOrMs) {
-      if (!isoOrMs) return '';
-      const d = new Date(isoOrMs);
-      if (Number.isNaN(d.getTime())) return String(isoOrMs);
+    function fmtIST(val) {
+      if (!val) return '';
+      const d = new Date(val);
+      if (Number.isNaN(d.getTime())) return String(val);
       try {
         return new Intl.DateTimeFormat('en-IN', {
           timeZone: 'Asia/Kolkata',
           day: '2-digit', month: 'short', year: 'numeric',
           hour: '2-digit', minute: '2-digit', hour12: true
         }).format(d) + ' IST';
-      } catch (e) {
-        return d.toLocaleString();
-      }
+      } catch (e) { return d.toLocaleString(); }
+    }
+
+    function relativeAge(iso) {
+      if (!iso) return '';
+      const ms = new Date(iso).getTime();
+      if (Number.isNaN(ms)) return '';
+      const diffSec = Math.max(0, Math.floor((Date.now() - ms) / 1000));
+      const shortDate = (() => {
+        try { return new Intl.DateTimeFormat('en-IN', { timeZone: 'Asia/Kolkata', day: 'numeric', month: 'short' }).format(new Date(ms)); }
+        catch (e) { return ''; }
+      })();
+      if (diffSec < 3600) return `${Math.max(1, Math.floor(diffSec / 60))}m ago${shortDate ? ' · ' + shortDate : ''}`;
+      if (diffSec < 86400) return `${Math.floor(diffSec / 3600)}h ago${shortDate ? ' · ' + shortDate : ''}`;
+      const days = Math.floor(diffSec / 86400);
+      return `${days}d ago${shortDate ? ' · ' + shortDate : ''}`;
     }
 
     function fmtTemp(c) {
@@ -1367,7 +1497,7 @@
     }
 
     function cloneDefaults() {
-      return DEFAULT_ITEMS.map(item => ({ ...item, done: false, custom: false, updatedAt: 0, updatedBy: 'default' }));
+      return DEFAULT_ITEMS.map(it => ({ ...it, done: false, custom: false, updatedAt: 0, updatedBy: 'default' }));
     }
 
     function saveState(pushCloud = true) {
@@ -1375,44 +1505,62 @@
       if (pushCloud && !applyingRemote && fbDocRef) schedulePush();
     }
 
+    function readFirstJson(keys) {
+      for (const k of keys) {
+        try {
+          const r = localStorage.getItem(k);
+          if (r) return { key: k, data: JSON.parse(r) };
+        } catch (e) {}
+      }
+      return null;
+    }
+
     function loadState() {
       try {
         const u = localStorage.getItem(USER_KEY);
         if (u === 'Manisha' || u === 'Sarthak') activeUser = u;
-        const raw = localStorage.getItem(STATE_KEY);
-        if (raw) {
-          const p = JSON.parse(raw);
-          state.items = Array.isArray(p.items) ? p.items : cloneDefaults();
-          state.roadLogs = Array.isArray(p.roadLogs) ? p.roadLogs : [];
-          state.collapsed = p.collapsed || {};
-          state.updatedAt = p.updatedAt || 0;
-          state.updatedBy = p.updatedBy || activeUser;
-        } else {
-          state.items = cloneDefaults();
-        }
-      } catch (e) {
+      } catch (e) {}
+
+      const found = readFirstJson([STATE_KEY, ...LEGACY_STATE_KEYS]);
+      if (found && found.data) {
+        const p = found.data;
+        if (Array.isArray(p.items)) state.items = p.items;
+        else if (Array.isArray(p)) state.items = p;
+        else state.items = cloneDefaults();
+        if (Array.isArray(p.roadLogs)) state.roadLogs = p.roadLogs;
+        if (p.collapsed && typeof p.collapsed === 'object') state.collapsed = p.collapsed;
+        state.updatedAt = p.updatedAt || 0;
+        state.updatedBy = p.updatedBy || activeUser;
+      } else {
         state.items = cloneDefaults();
       }
 
-      try {
-        const n = localStorage.getItem(NEWS_CACHE_KEY);
-        if (n) newsPayload = normalizeNewsPayload(JSON.parse(n));
-      } catch (e) {}
+      if (!state.roadLogs.length) {
+        const legacyTcu = readFirstJson(LEGACY_TCU_KEYS);
+        if (legacyTcu && Array.isArray(legacyTcu.data)) state.roadLogs = legacyTcu.data;
+      }
 
-      try {
-        const w = localStorage.getItem(WEATHER_CACHE_KEY);
-        if (w) {
-          const wp = JSON.parse(w);
-          weatherData = wp.data || null;
-          weatherUpdatedAt = wp.updatedAt || null;
-        }
-      } catch (e) {}
+      const wFound = readFirstJson([WEATHER_CACHE_KEY, ...LEGACY_WEATHER_KEYS]);
+      if (wFound && wFound.data) {
+        weatherData = wFound.data.data || wFound.data;
+        weatherUpdatedAt = wFound.data.updatedAt || null;
+        if (weatherData && weatherData.jammu) weatherSource = 'cached';
+      }
+
+      const nFound = readFirstJson([NEWS_CACHE_KEY, ...LEGACY_NEWS_KEYS]);
+      if (nFound && nFound.data) {
+        try {
+          newsPayload = normalizeNewsPayload(nFound.data.payload || nFound.data);
+          newsLocalFetchedAt = nFound.data.localFetchedAt || null;
+          newsSource = 'cached';
+        } catch (e) {}
+      }
     }
 
     function updateCountdown() {
       const now = new Date();
-      const istDate = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Kolkata', year: 'numeric', month: '2-digit', day: '2-digit' }).format(now);
-      const todayMs = new Date(istDate + 'T00:00:00+05:30').getTime();
+      const istStr = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Kolkata', year: 'numeric', month: '2-digit', day: '2-digit' }).format(now);
+      const todayMs = new Date(istStr + 'T00:00:00+05:30').getTime();
       const startMs = new Date('2027-01-01T00:00:00+05:30').getTime();
       const endMs = new Date('2027-01-08T00:00:00+05:30').getTime();
       const diff = Math.round((startMs - todayMs) / 86400000);
@@ -1425,10 +1573,8 @@
     function switchTab(tab) {
       document.querySelectorAll('.tab-pill').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
       document.querySelectorAll('.tab-panel').forEach(p => p.classList.toggle('active', p.id === 'tab-' + tab));
-      if (tab === 'weather') {
-        if (!weatherData) fetchAllWeather();
-        fetchNewsFeed(false);
-      }
+      if (tab === 'weather' && !weatherData) fetchAllWeather();
+      if (tab === 'news' && newsSource === 'none') fetchNewsFeed(false);
     }
 
     function setActiveUser(user) {
@@ -1440,27 +1586,44 @@
       document.getElementById('who-manisha').classList.toggle('active', user === 'Manisha');
     }
 
-    // ---------- Checklist ----------
+    // ---------- TAB 1: CHECKLIST ----------
     function populateCategories() {
-      document.getElementById('new-category').innerHTML = CATEGORIES.map(c => `<option value="${esc(c.id)}">${esc(c.name)}</option>`).join('');
+      document.getElementById('new-category').innerHTML = CATEGORIES.map(c => `<option value="${escapeHtml(c.id)}">${escapeHtml(c.name)}</option>`).join('');
+    }
+
+    function setFilterPriority(v) {
+      filterPrio = v;
+      document.querySelectorAll('[data-fprio]').forEach(b => b.classList.toggle('active', b.dataset.fprio === v));
+      renderChecklist();
+    }
+    function setFilterOwner(v) {
+      filterOwner = v;
+      document.querySelectorAll('[data-fowner]').forEach(b => b.classList.toggle('active', b.dataset.fowner === v));
+      renderChecklist();
+    }
+    function setFilterStatus(v) {
+      filterStatus = v;
+      document.querySelectorAll('[data-fstatus]').forEach(b => b.classList.toggle('active', b.dataset.fstatus === v));
+      renderChecklist();
+    }
+    function clearFilters() {
+      document.getElementById('filter-search').value = '';
+      setFilterPriority('all');
+      setFilterOwner('all');
+      setFilterStatus('all');
     }
 
     function renderChecklist() {
       const q = (document.getElementById('filter-search').value || '').trim().toLowerCase();
-      const prio = document.getElementById('filter-priority').value;
-      const owner = document.getElementById('filter-owner').value;
-      const status = document.getElementById('filter-status').value;
-
       const total = state.items.length;
       const done = state.items.filter(i => i.done).length;
       const pct = total ? Math.round((done / total) * 100) : 0;
       const critLeft = state.items.filter(i => i.priority === 'critical' && !i.done).length;
 
-      document.getElementById('hero-progress-fill').style.width = pct + '%';
-      document.getElementById('hero-progress-label').textContent = `${done} / ${total} done (${pct}%)`;
+      document.getElementById('header-progress-pill').textContent = `${done} / ${total} done (${pct}%)`;
       document.getElementById('overall-progress-fill').style.width = pct + '%';
       document.getElementById('overall-stats').textContent = `${done} / ${total} done (${pct}%)`;
-      document.getElementById('critical-stats').textContent = critLeft === 0 ? 'All critical done!' : `${critLeft} critical left`;
+      document.getElementById('critical-stats').textContent = critLeft === 0 ? 'All critical done' : `${critLeft} critical left`;
 
       let html = '';
       CATEGORIES.forEach(cat => {
@@ -1469,21 +1632,21 @@
         const catPct = allCat.length ? Math.round((catDone / allCat.length) * 100) : 0;
 
         const visible = allCat.filter(it => {
-          if (prio !== 'all' && it.priority !== prio) return false;
-          if (owner !== 'all' && it.owner !== owner) return false;
-          if (status === 'pending' && it.done) return false;
-          if (status === 'done' && !it.done) return false;
+          if (filterPrio !== 'all' && it.priority !== filterPrio) return false;
+          if (filterOwner !== 'all' && it.owner !== filterOwner) return false;
+          if (filterStatus === 'pending' && it.done) return false;
+          if (filterStatus === 'done' && !it.done) return false;
           if (q && !(`${it.title} ${it.note || ''}`).toLowerCase().includes(q)) return false;
           return true;
         });
 
-        if (!visible.length && (q || prio !== 'all' || owner !== 'all' || status !== 'all')) return;
+        if (!visible.length && (q || filterPrio !== 'all' || filterOwner !== 'all' || filterStatus !== 'all')) return;
         const isCol = !!state.collapsed[cat.id];
 
         html += `
           <div class="cat-card ${isCol ? 'collapsed' : ''}">
-            <button class="cat-head" onclick="toggleCat('${esc(cat.id)}')">
-              <span class="cat-title">${esc(cat.name)}</span>
+            <button class="cat-head" onclick="toggleCat('${escapeHtml(cat.id)}')">
+              <span class="cat-title">${escapeHtml(cat.name)}</span>
               <div class="cat-meta">
                 <div class="progress-track sm"><div class="progress-fill" style="width:${catPct}%"></div></div>
                 <span class="small muted"><strong>${catDone}</strong>/${allCat.length}</span>
@@ -1493,18 +1656,18 @@
             <div class="cat-body">
               ${visible.map(it => `
                 <div class="item-row ${it.done ? 'done' : ''}">
-                  <input class="item-checkbox" type="checkbox" id="chk-${esc(it.id)}" ${it.done ? 'checked' : ''} onchange="toggleItem('${esc(it.id)}')" />
+                  <input class="item-checkbox" type="checkbox" id="chk-${escapeHtml(it.id)}" ${it.done ? 'checked' : ''} onchange="toggleItem('${escapeHtml(it.id)}')" />
                   <div class="item-main">
-                    <label class="item-title" for="chk-${esc(it.id)}">${esc(it.title)}</label>
-                    ${it.note ? `<div class="item-note">${esc(it.note)}</div>` : ''}
+                    <label class="item-title" for="chk-${escapeHtml(it.id)}">${escapeHtml(it.title)}</label>
+                    ${it.note ? `<div class="item-note">${escapeHtml(it.note)}</div>` : ''}
                     <div class="item-tags">
-                      <span class="badge badge-${esc(it.priority)}">${esc(it.priority)}</span>
-                      <button type="button" class="owner-pill" data-owner="${esc(it.owner)}" onclick="cycleOwner('${esc(it.id)}')">${esc(it.owner)}</button>
+                      <span class="badge badge-${escapeHtml(it.priority)}">${escapeHtml(it.priority)}</span>
+                      <button type="button" class="owner-pill" data-owner="${escapeHtml(it.owner)}" onclick="cycleOwner('${escapeHtml(it.id)}')">${escapeHtml(it.owner)}</button>
                       ${it.custom ? '<span class="badge badge-violet">Custom</span>' : ''}
-                      ${it.updatedAt ? `<span class="small muted">${esc(it.updatedBy || '')} • ${esc(fmtIST(it.updatedAt))}</span>` : ''}
+                      ${it.updatedAt ? `<span class="small muted">${escapeHtml(it.updatedBy || '')} · ${escapeHtml(fmtIST(it.updatedAt))}</span>` : ''}
                     </div>
                   </div>
-                  <button class="item-del no-print" onclick="requestDeleteItem('${esc(it.id)}')" title="Delete item">✕</button>
+                  ${it.custom ? `<button class="item-del no-print" onclick="deleteCustomItem('${escapeHtml(it.id)}')" title="Delete custom item">✕</button>` : ''}
                 </div>
               `).join('')}
             </div>
@@ -1512,7 +1675,7 @@
         `;
       });
 
-      document.getElementById('checklist-container').innerHTML = html || '<div class="card small muted" style="text-align:center;">No items match your current filters.</div>';
+      document.getElementById('checklist-container').innerHTML = html || '<div class="card small muted" style="text-align:center;">No checklist items match your filters.</div>';
     }
 
     function toggleItem(id) {
@@ -1564,31 +1727,26 @@
       document.getElementById('new-note').value = '';
       saveState(true);
       renderChecklist();
-      showToast('Item added');
+      showToast('Custom item added');
     }
 
-    function requestDeleteItem(id) {
-      const it = state.items.find(i => i.id === id);
-      if (!it) return;
-      pendingDeleteId = id;
-      document.getElementById('delete-item-name').textContent = `Remove "${it.title}" from the checklist?`;
-      document.getElementById('delete-modal').classList.add('open');
-    }
-
-    function closeDeleteModal() {
-      pendingDeleteId = null;
-      document.getElementById('delete-modal').classList.remove('open');
-    }
-
-    function confirmDeleteItem() {
-      if (!pendingDeleteId) return;
-      state.items = state.items.filter(i => i.id !== pendingDeleteId);
+    function deleteCustomItem(id) {
+      const idx = state.items.findIndex(i => i.id === id);
+      if (idx < 0) return;
+      lastDeletedItem = { item: state.items[idx], idx };
+      state.items.splice(idx, 1);
       state.updatedAt = Date.now();
       state.updatedBy = activeUser;
       saveState(true);
-      closeDeleteModal();
       renderChecklist();
-      showToast('Item deleted');
+      showToast('Item deleted', 'Undo', () => {
+        if (!lastDeletedItem) return;
+        state.items.splice(lastDeletedItem.idx, 0, lastDeletedItem.item);
+        lastDeletedItem = null;
+        state.updatedAt = Date.now();
+        saveState(true);
+        renderChecklist();
+      });
     }
 
     function toggleCat(id) {
@@ -1596,257 +1754,60 @@
       saveState(false);
       renderChecklist();
     }
-
     function toggleAllCategories(collapse) {
       CATEGORIES.forEach(c => { state.collapsed[c.id] = collapse; });
       saveState(false);
       renderChecklist();
     }
 
-    function clearFilters() {
-      document.getElementById('filter-search').value = '';
-      document.getElementById('filter-priority').value = 'all';
-      document.getElementById('filter-owner').value = 'all';
-      document.getElementById('filter-status').value = 'all';
-      renderChecklist();
+    // ---------- TAB 2: WEATHER (INDEPENDENT OPEN-METEO) ----------
+    function wmoInfo(code) {
+      if (code === 0 || code === 1) return { label: code === 0 ? 'Clear' : 'Mostly Clear', icon: 'sun' };
+      if (code === 2 || code === 3) return { label: code === 2 ? 'Partly Cloudy' : 'Overcast', icon: 'cloud' };
+      if (code === 45 || code === 48) return { label: code === 48 ? 'Freezing Fog' : 'Fog', icon: 'fog' };
+      if ([71, 73, 75, 77, 85, 86].includes(code)) return { label: code >= 75 || code === 86 ? 'Heavy Snow' : 'Snow', icon: 'snow' };
+      if ([51, 53, 55, 61, 63, 65, 80, 81, 82].includes(code)) return { label: 'Rain / Showers', icon: 'rain' };
+      if (code >= 95) return { label: 'Storm', icon: 'rain' };
+      return { label: 'Variable', icon: 'cloud' };
     }
 
-    // ---------- AUTOMATED HEADLINES (./news.json) WITH FULL DIAGNOSTICS ----------
-    function normalizeNewsPayload(raw) {
-      if (Array.isArray(raw)) {
-        return {
-          updatedAt: '',
-          updatedAtIST: '',
-          sources: [],
-          fetchErrors: [],
-          items: raw.map(normalizeNewsItem)
-        };
-      }
-      if (!raw || typeof raw !== 'object') {
-        throw new Error('Root JSON value is not an object or array.');
-      }
-      const list = Array.isArray(raw.items) ? raw.items : (Array.isArray(raw.articles) ? raw.articles : []);
-      return {
-        updatedAt: raw.updatedAt || raw.updated_at || '',
-        updatedAtIST: raw.updatedAtIST || raw.updated_at_ist || '',
-        sources: Array.isArray(raw.sources) ? raw.sources : [],
-        fetchErrors: Array.isArray(raw.fetchErrors) ? raw.fetchErrors : [],
-        items: list.map(normalizeNewsItem)
-      };
-    }
-
-    function normalizeNewsItem(it) {
-      const obj = (it && typeof it === 'object') ? it : {};
-      return {
-        title: String(obj.title || 'Untitled headline'),
-        link: String(obj.link || obj.url || ''),
-        source: String(obj.source || 'News'),
-        pubDate: String(obj.pubDate || obj.publishedAt || obj.published || ''),
-        summary: String(obj.summary || obj.description || ''),
-        tags: Array.isArray(obj.tags) ? obj.tags.map(String) : []
-      };
-    }
-
-    async function fetchNewsFeed(manual = false) {
-      const btn = document.getElementById('refresh-news-btn');
-      if (btn) {
-        btn.disabled = true;
-        btn.querySelector('span').textContent = 'Refreshing…';
-      }
-
-      const fetchUrl = `./news.json?t=${Date.now()}`;
-      const proto = location.protocol;
-      const host = location.host || '(no host)';
-      newsDiag = null;
-      newsShowingCache = false;
-
-      if (proto === 'file:' || proto === 'content:') {
-        newsShowingCache = !!newsPayload;
-        newsDiag = {
-          level: 'error',
-          title: 'Cannot fetch ./news.json from a local file URL',
-          detail: `Protocol: ${proto} | Host: ${host} | Attempted URL: ${fetchUrl}. Open this app from your live GitHub Pages HTTPS URL so relative ./news.json requests work.`
-        };
-        if (btn) { btn.disabled = false; btn.querySelector('span').textContent = 'Refresh Headlines'; }
-        renderNewsFeed();
-        return;
-      }
-
-      try {
-        const res = await fetch(fetchUrl, { cache: 'no-store' });
-        if (!res.ok) {
-          throw { kind: 'http', status: res.status, statusText: res.statusText || 'Error', url: res.url || fetchUrl };
-        }
-        const rawText = await res.text();
-        let parsed;
-        try {
-          parsed = JSON.parse(rawText);
-        } catch (parseErr) {
-          throw { kind: 'parse', message: parseErr.message, snippet: rawText.slice(0, 120), url: res.url || fetchUrl };
-        }
-        newsPayload = normalizeNewsPayload(parsed);
-        try { localStorage.setItem(NEWS_CACHE_KEY, JSON.stringify(newsPayload)); } catch (e) {}
-        if (manual) showToast(`Loaded ${newsPayload.items.length} headlines`);
-      } catch (err) {
-        newsShowingCache = !!newsPayload;
-        if (err && err.kind === 'http') {
-          newsDiag = {
-            level: 'error',
-            title: `HTTP ${err.status} (${err.statusText}) fetching ./news.json`,
-            detail: `Protocol: ${proto} | Host: ${host} | URL: ${err.url}`
-          };
-        } else if (err && err.kind === 'parse') {
-          newsDiag = {
-            level: 'error',
-            title: `JSON parse failed: ${err.message}`,
-            detail: `URL: ${err.url}\nFirst 120 chars received:\n${err.snippet}`
-          };
-        } else {
-          newsDiag = {
-            level: 'error',
-            title: 'Network / fetch error reading ./news.json',
-            detail: `Protocol: ${proto} | Host: ${host} | Attempted URL: ${fetchUrl}\nError: ${err && err.message ? err.message : String(err)}`
-          };
-        }
-        if (manual) showToast('Headlines fetch failed — see diagnostic box');
-      } finally {
-        if (btn) { btn.disabled = false; btn.querySelector('span').textContent = 'Refresh Headlines'; }
-        renderNewsFeed();
-      }
-    }
-
-    function setNewsTag(tag) {
-      newsTag = tag;
-      document.querySelectorAll('[data-ntag]').forEach(b => b.classList.toggle('active', b.dataset.ntag === tag));
-      renderNewsFeed();
-    }
-
-    function renderNewsFeed() {
-      const updatedEl = document.getElementById('news-updated-text');
-      const countEl = document.getElementById('news-count-badge');
-      const cacheEl = document.getElementById('news-cache-badge');
-      const diagEl = document.getElementById('news-diagnostics');
-      const listEl = document.getElementById('news-list-container');
-
-      const diagBlocks = [];
-      if (newsDiag) {
-        diagBlocks.push(`
-          <div class="diag-box ${newsDiag.level === 'error' ? 'error' : ''}">
-            <strong>${esc(newsDiag.title)}</strong>
-            <code class="diag-code">${esc(newsDiag.detail)}</code>
-          </div>
-        `);
-      }
-
-      if (!newsPayload) {
-        updatedEl.textContent = 'Last updated: unavailable';
-        countEl.style.display = 'none';
-        cacheEl.style.display = 'none';
-        diagEl.style.display = diagBlocks.length ? 'block' : 'none';
-        diagEl.innerHTML = diagBlocks.join('');
-        listEl.innerHTML = `<div class="small muted">No cached headlines available yet. Once <code>./news.json</code> is reachable on your GitHub Pages host, headlines will appear here automatically.</div>`;
-        return;
-      }
-
-      const items = newsPayload.items || [];
-      const filtered = newsTag === 'All'
-        ? items
-        : items.filter(it => it.tags.some(t => t.toLowerCase() === newsTag.toLowerCase()));
-
-      const updatedLabel = newsPayload.updatedAtIST || (newsPayload.updatedAt ? fmtIST(newsPayload.updatedAt) : 'Unknown timestamp');
-      updatedEl.innerHTML = `Updated: <strong>${esc(updatedLabel)}</strong>`;
-      countEl.style.display = 'inline-flex';
-      countEl.textContent = `${filtered.length} / ${items.length} headline${items.length === 1 ? '' : 's'}`;
-      cacheEl.style.display = newsShowingCache ? 'inline-flex' : 'none';
-
-      if (items.length > 0 && newsPayload.fetchErrors && newsPayload.fetchErrors.length > 0) {
-        diagBlocks.push(`
-          <div class="diag-box">
-            <details>
-              <summary>⚠️ ${newsPayload.fetchErrors.length} feed source warning${newsPayload.fetchErrors.length === 1 ? '' : 's'} (headlines still shown)</summary>
-              <code class="diag-code">${esc(newsPayload.fetchErrors.join('\n'))}</code>
-            </details>
-          </div>
-        `);
-      }
-
-      if (items.length === 0) {
-        diagBlocks.push(`
-          <div class="diag-box">
-            <strong>0 matching headlines returned in ./news.json</strong>
-            ${newsPayload.fetchErrors && newsPayload.fetchErrors.length
-              ? `<code class="diag-code">${esc(newsPayload.fetchErrors.join('\n'))}</code>`
-              : `<div class="small mt-2">The workflow succeeded, but no RSS items matched the keyword rules.</div>`}
-          </div>
-        `);
-      }
-
-      diagEl.style.display = diagBlocks.length ? 'block' : 'none';
-      diagEl.innerHTML = diagBlocks.join('');
-
-      if (items.length === 0) {
-        listEl.innerHTML = '';
-        return;
-      }
-      if (filtered.length === 0) {
-        listEl.innerHTML = `<div class="small muted">No headlines tagged <strong>${esc(newsTag)}</strong>. Tap <strong>All</strong> to view all ${items.length} headlines.</div>`;
-        return;
-      }
-
-      listEl.innerHTML = `<div class="news-list">${filtered.map(it => {
-        const href = safeHttpUrl(it.link);
-        const pubText = it.pubDate ? fmtIST(it.pubDate) : '';
-        return `
-          <article class="news-item">
-            <div class="news-item-top">
-              <span class="badge badge-glacier">${esc(it.source)}</span>
-              ${pubText ? `<span class="small muted">${esc(pubText)}</span>` : ''}
-            </div>
-            <a class="news-link" href="${esc(href)}" target="_blank" rel="noopener noreferrer">${esc(it.title)} ↗</a>
-            ${it.summary ? `<p class="news-summary">${esc(it.summary)}</p>` : ''}
-            ${it.tags.length ? `<div class="news-tags">${it.tags.map(t => `<span class="badge badge-normal">${esc(t)}</span>`).join('')}</div>` : ''}
-          </article>
-        `;
-      }).join('')}</div>`;
-    }
-
-    // ---------- Open-Meteo Weather ----------
-    function wmoLabel(code) {
-      const map = {
-        0: 'Clear Sky', 1: 'Mostly Clear', 2: 'Partly Cloudy', 3: 'Overcast',
-        45: 'Fog', 48: 'Freezing Fog', 51: 'Light Drizzle', 53: 'Drizzle',
-        61: 'Light Rain', 63: 'Moderate Rain', 65: 'Heavy Rain',
-        71: 'Light Snow', 73: 'Moderate Snow', 75: 'Heavy Snow', 77: 'Snow Grains',
-        80: 'Showers', 85: 'Snow Showers', 86: 'Heavy Snow Showers', 95: 'Thunderstorm'
-      };
-      return map[code] || 'Variable';
+    function weatherSvg(kind) {
+      if (kind === 'sun') return `<svg class="svg-w" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>`;
+      if (kind === 'snow') return `<svg class="svg-w" viewBox="0 0 24 24" fill="none" stroke="#0284c7" stroke-width="2"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/><path d="M8 21h.01M12 22h.01M16 21h.01"/></svg>`;
+      if (kind === 'rain') return `<svg class="svg-w" viewBox="0 0 24 24" fill="none" stroke="#0369a1" stroke-width="2"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/><path d="M9 19l-1 3M13 19l-1 3M17 19l-1 3"/></svg>`;
+      if (kind === 'fog') return `<svg class="svg-w" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2"><path d="M4 14h16M4 18h12M7 10h10a4 4 0 0 0-8-1"/></svg>`;
+      return `<svg class="svg-w" viewBox="0 0 24 24" fill="none" stroke="#475569" stroke-width="2"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>`;
     }
 
     async function fetchAllWeather() {
       const btn = document.getElementById('refresh-weather-btn');
-      const errBanner = document.getElementById('weather-error-banner');
+      const icon = document.getElementById('refresh-weather-icon');
       btn.disabled = true;
-      btn.textContent = 'Fetching…';
-      errBanner.style.display = 'none';
+      icon.classList.add('spin');
+      btn.querySelector('span').textContent = 'Refreshing…';
+      weatherErrorMsg = '';
 
       try {
-        const out = {};
-        for (const loc of LOCATIONS) {
-          const url = `https://api.open-meteo.com/v1/forecast?latitude=${loc.lat}&longitude=${loc.lon}&current=temperature_2m,wind_speed_10m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,snowfall_sum,precipitation_probability_max,wind_speed_10m_max,wind_gusts_10m_max&timezone=Asia%2FKolkata&forecast_days=16`;
-          const res = await fetch(url);
+        const results = await Promise.all(LOCATIONS.map(async loc => {
+          const url = `https://api.open-meteo.com/v1/forecast?latitude=${loc.lat}&longitude=${loc.lon}&current=temperature_2m,apparent_temperature,weather_code,wind_speed_10m,wind_gusts_10m&daily=weather_code,temperature_2m_max,temperature_2m_min,snowfall_sum,precipitation_probability_max,wind_speed_10m_max,wind_gusts_10m_max&timezone=Asia%2FKolkata&forecast_days=16`;
+          const res = await fetch(url, { cache: 'no-store' });
           if (!res.ok) throw new Error(`${loc.name}: HTTP ${res.status}`);
-          out[loc.key] = await res.json();
-        }
+          return [loc.key, await res.json()];
+        }));
+        const out = {};
+        results.forEach(([k, v]) => { out[k] = v; });
         weatherData = out;
         weatherUpdatedAt = Date.now();
+        weatherSource = 'live';
         try { localStorage.setItem(WEATHER_CACHE_KEY, JSON.stringify({ data: weatherData, updatedAt: weatherUpdatedAt })); } catch (e) {}
-        showToast('Live weather refreshed');
+        showToast('Weather refreshed');
       } catch (err) {
-        errBanner.style.display = 'block';
-        errBanner.textContent = `Could not refresh live weather (${err.message || err}).${weatherData ? ' Showing cached forecast.' : ''}`;
+        weatherSource = weatherData ? 'cached' : 'none';
+        weatherErrorMsg = `Live Open-Meteo refresh failed (${err.message || err}).${weatherData ? ' Keeping cached offline forecast below.' : ''}`;
       } finally {
         btn.disabled = false;
-        btn.textContent = 'Refresh Weather';
+        icon.classList.remove('spin');
+        btn.querySelector('span').textContent = 'Refresh Weather';
         renderWeather();
       }
     }
@@ -1857,14 +1818,12 @@
       document.getElementById('unit-f').classList.toggle('active', u === 'F');
       renderWeather();
     }
-
     function setWeatherView(v) {
       weatherView = v;
       document.querySelectorAll('[data-wview]').forEach(b => b.classList.toggle('active', b.dataset.wview === v));
       document.getElementById('forecast-city-pills').style.display = v === 'full' ? 'flex' : 'none';
       renderForecastTable();
     }
-
     function setWeatherCity(c) {
       weatherCity = c;
       document.querySelectorAll('[data-wcity]').forEach(b => b.classList.toggle('active', b.dataset.wcity === c));
@@ -1872,15 +1831,29 @@
     }
 
     function renderWeather() {
-      document.getElementById('weather-updated-text').textContent = weatherUpdatedAt ? `Last updated: ${fmtIST(weatherUpdatedAt)}` : 'Last updated: Not yet fetched';
-      const grid = document.getElementById('current-weather-grid');
+      const badge = document.getElementById('weather-status-badge');
+      badge.className = 'badge ' + (weatherSource === 'live' ? 'badge-pine' : (weatherSource === 'cached' ? 'badge-violet' : 'badge-normal'));
+      badge.textContent = weatherSource === 'live' ? 'Live' : (weatherSource === 'cached' ? 'Cached Offline' : 'Unavailable');
 
+      document.getElementById('weather-updated-text').textContent = weatherUpdatedAt
+        ? `Last fetched: ${fmtIST(weatherUpdatedAt)}`
+        : 'Last fetched: Not yet fetched';
+
+      const diag = document.getElementById('weather-diag-banner');
+      if (weatherErrorMsg) {
+        diag.style.display = 'block';
+        diag.innerHTML = `<strong>Weather Refresh Notice</strong><code class="diag-code">${escapeHtml(weatherErrorMsg)}</code>`;
+      } else {
+        diag.style.display = 'none';
+      }
+
+      const grid = document.getElementById('current-weather-grid');
       if (!weatherData) {
         grid.innerHTML = LOCATIONS.map(l => `
           <div class="weather-card">
-            <h3 class="wc-city">${esc(l.name)}</h3>
-            <div class="wc-elev">${esc(l.elev)} • ${esc(l.stay)}</div>
-            <div class="wc-temp muted">—</div>
+            <h3 class="wc-city">${escapeHtml(l.name)}</h3>
+            <div class="wc-elev">${escapeHtml(l.elev)} · ${escapeHtml(l.stay)}</div>
+            <div class="wc-temp muted" style="margin-top:10px;">—</div>
             <div class="small muted">Tap Refresh Weather when online.</div>
           </div>
         `).join('');
@@ -1889,38 +1862,60 @@
       }
 
       grid.innerHTML = LOCATIONS.map(l => {
-        const d = weatherData[l.key];
+        const d = weatherData[l.key] || {};
         const cur = d.current || {};
+        const info = wmoInfo(cur.weather_code);
         return `
           <div class="weather-card">
             <div class="wc-top">
-              <div><h3 class="wc-city">${esc(l.name)}</h3><div class="wc-elev">${esc(l.elev)} • ${esc(l.stay)}</div></div>
-              <span class="badge ${cur.temperature_2m <= 0 ? 'badge-high' : 'badge-glacier'}">${esc(wmoLabel(cur.weather_code))}</span>
+              <div>
+                <h3 class="wc-city">${escapeHtml(l.name)}</h3>
+                <div class="wc-elev">${escapeHtml(l.elev)} · ${escapeHtml(l.stay)}</div>
+              </div>
+              <span class="badge ${cur.temperature_2m <= 0 ? 'badge-high' : 'badge-ice'}">${escapeHtml(info.label)}</span>
             </div>
-            <div class="wc-temp">${fmtTemp(cur.temperature_2m)}</div>
+            <div class="wc-temp-row">
+              ${weatherSvg(info.icon)}
+              <div class="wc-temp">${fmtTemp(cur.temperature_2m)}</div>
+            </div>
+            <div class="small muted">Feels like <strong>${fmtTemp(cur.apparent_temperature)}</strong></div>
             <div class="wc-stats">
               <div>Wind: <strong>${Math.round(cur.wind_speed_10m || 0)} km/h</strong></div>
-              <div>Today Min/Max: <strong>${fmtTemp(d.daily?.temperature_2m_min?.[0])} / ${fmtTemp(d.daily?.temperature_2m_max?.[0])}</strong></div>
+              <div>Gusts: <strong>${Math.round(cur.wind_gusts_10m || 0)} km/h</strong></div>
+              <div>Today Low: <strong>${fmtTemp(d.daily?.temperature_2m_min?.[0])}</strong></div>
+              <div>Today High: <strong>${fmtTemp(d.daily?.temperature_2m_max?.[0])}</strong></div>
             </div>
           </div>
         `;
       }).join('');
 
+      // Dynamic Tue, Jan 5 Gondola Watch
       const gDaily = weatherData.gulmarg?.daily;
       const idx = gDaily?.time?.indexOf('2027-01-05');
-      const banner = document.getElementById('gondola-watch-banner');
+      const gBanner = document.getElementById('gondola-watch-banner');
       if (idx !== undefined && idx >= 0) {
         const minT = gDaily.temperature_2m_min[idx];
         const maxT = gDaily.temperature_2m_max[idx];
         const snow = gDaily.snowfall_sum[idx] || 0;
+        const precip = gDaily.precipitation_probability_max[idx] || 0;
         const wind = gDaily.wind_speed_10m_max[idx] || 0;
         const gust = gDaily.wind_gusts_10m_max?.[idx] ?? wind;
-        const alert = gust > 35 || snow >= 5;
-        banner.className = `banner ${alert ? 'banner-amber' : 'banner-pine'}`;
-        banner.innerHTML = `<strong>Tue, Jan 5 Phase 1 Gondola Watch (Gulmarg):</strong> ${fmtTemp(minT)} / ${fmtTemp(maxT)} • Snow <strong>${snow.toFixed(1)} cm</strong> • Max Wind <strong>${Math.round(wind)} km/h</strong> • Gusts <strong>${Math.round(gust)} km/h</strong>. ${alert ? '⚠️ High gusts/snow forecast — double-check JKCCC status early Tuesday.' : 'Conditions look favorable — still confirm morning status before boarding.'}`;
+
+        let chip = 'Favorable', cls = 'banner-pine', badgeCls = 'badge-pine';
+        if (gust >= 50 || snow >= 12) { chip = 'High Disruption Risk'; cls = 'banner-crimson'; badgeCls = 'badge-critical'; }
+        else if (gust >= 35 || snow >= 5) { chip = 'Watch Gusts & Snow'; cls = 'banner-amber'; badgeCls = 'badge-high'; }
+
+        gBanner.className = `banner ${cls}`;
+        gBanner.innerHTML = `
+          <div class="flex-row" style="justify-content:space-between; margin-bottom:4px;">
+            <strong>Tue, Jan 5 · Phase 1 Gondola Watch (Gulmarg)</strong>
+            <span class="badge ${badgeCls}">${escapeHtml(chip)}</span>
+          </div>
+          <div>${fmtTemp(minT)} / <strong>${fmtTemp(maxT)}</strong> · Snow <strong>${snow.toFixed(1)} cm</strong> · Precip <strong>${precip}%</strong> · Wind <strong>${Math.round(wind)} km/h</strong> · Gusts <strong>${Math.round(gust)} km/h</strong>. <em>JKCCC may pause cable car operations during high wind gusts or heavy snow.</em></div>
+        `;
       } else {
-        banner.className = 'banner banner-glacier';
-        banner.innerHTML = '<strong>Tue, Jan 5 Phase 1 Gondola Watch (Gulmarg):</strong> 2027-01-05 is outside the current 16-day forecast window.';
+        gBanner.className = 'banner banner-ice';
+        gBanner.innerHTML = '<strong>Tue, Jan 5 · Phase 1 Gondola Watch (Gulmarg):</strong> 2027-01-05 is outside the current 16-day forecast window.';
       }
 
       renderForecastTable();
@@ -1935,16 +1930,19 @@
 
       if (weatherView === 'matrix') {
         const rows = TRIP_DAYS.map(td => {
-          const summary = td.cities.map(ck => {
+          const cells = td.cities.map(ck => {
             const loc = LOCATIONS.find(x => x.key === ck);
             const d = weatherData[ck]?.daily;
             const i = d?.time?.indexOf(td.date);
-            if (i === undefined || i < 0) return `<div><strong>${esc(loc.name)}:</strong> <span class="muted">Outside 16-day window</span></div>`;
-            return `<div><strong>${esc(loc.name)}:</strong> ${fmtTemp(d.temperature_2m_min[i])} / ${fmtTemp(d.temperature_2m_max[i])} • ${esc(wmoLabel(d.weather_code[i]))} • Snow ${(d.snowfall_sum[i] || 0).toFixed(1)} cm • Wind ${Math.round(d.wind_speed_10m_max[i] || 0)} km/h</div>`;
+            if (i === undefined || i < 0) return `<div><strong>${escapeHtml(loc.name)}:</strong> <span class="muted">Outside 16-day window</span></div>`;
+            const snow = d.snowfall_sum[i] || 0;
+            const gust = d.wind_gusts_10m_max?.[i] || d.wind_speed_10m_max[i] || 0;
+            const warn = snow >= 5 || gust >= 35 ? ` <span class="badge badge-high">${snow >= 5 ? 'Snow' : ''}${snow >= 5 && gust >= 35 ? ' & ' : ''}${gust >= 35 ? 'Wind' : ''}</span>` : '';
+            return `<div><strong>${escapeHtml(loc.name)}:</strong> ${fmtTemp(d.temperature_2m_min[i])} / <strong>${fmtTemp(d.temperature_2m_max[i])}</strong> · ${escapeHtml(wmoInfo(d.weather_code[i]).label)} · Snow ${snow.toFixed(1)} cm · Gusts ${Math.round(gust)} km/h${warn}</div>`;
           }).join('');
-          return `<tr class="${td.gondola ? 'gondola-row' : 'trip-row'}"><td><strong>${esc(td.label)}</strong></td><td>${esc(td.route)}</td><td>${summary}</td></tr>`;
+          return `<tr class="${td.gondola ? 'gondola-row' : 'trip-row'}"><td><strong>${escapeHtml(td.label)}</strong><div class="small muted">${escapeHtml(td.stay)}</div></td><td>${escapeHtml(td.route)}</td><td>${cells}</td></tr>`;
         }).join('');
-        wrap.innerHTML = `<table><thead><tr><th>Trip Date</th><th>Route</th><th>Forecast</th></tr></thead><tbody>${rows}</tbody></table>`;
+        wrap.innerHTML = `<table><thead><tr><th>Date / Stay</th><th>Route</th><th>Daily Forecast</th></tr></thead><tbody>${rows}</tbody></table>`;
         return;
       }
 
@@ -1955,8 +1953,8 @@
         const isG = dt === '2027-01-05' && weatherCity === 'gulmarg';
         const isT = tripSet.has(dt);
         return `<tr class="${isG ? 'gondola-row' : (isT ? 'trip-row' : '')}">
-          <td><strong>${esc(dt)}</strong>${isG ? ' <span class="badge badge-high">Gondola</span>' : (isT ? ' <span class="badge badge-glacier">Trip</span>' : '')}</td>
-          <td>${esc(wmoLabel(d.weather_code[i]))}</td>
+          <td><strong>${escapeHtml(dt)}</strong>${isG ? ' <span class="badge badge-high">Gondola</span>' : (isT ? ' <span class="badge badge-ice">Trip</span>' : '')}</td>
+          <td>${escapeHtml(wmoInfo(d.weather_code[i]).label)}</td>
           <td>${fmtTemp(d.temperature_2m_min[i])} / <strong>${fmtTemp(d.temperature_2m_max[i])}</strong></td>
           <td>${(d.snowfall_sum[i] || 0).toFixed(1)} cm</td>
           <td>${d.precipitation_probability_max[i] || 0}%</td>
@@ -1966,17 +1964,395 @@
       wrap.innerHTML = `<table><thead><tr><th>Date</th><th>Condition</th><th>Min / Max</th><th>Snow</th><th>Precip %</th><th>Wind / Gusts</th></tr></thead><tbody>${rows}</tbody></table>`;
     }
 
-    // ---------- Shared Road Status Log ----------
-    function statusBadgeClass(st) {
-      if (st === 'Open') return 'badge-pine';
-      if (st === 'Closed') return 'badge-critical';
-      return 'badge-high';
+    // ---------- TAB 3: NEWS & ALERTS (DEDUP + TOP 5 IMPACT + SINGLE SUMMARY) ----------
+    function normalizeNewsPayload(raw) {
+      if (!raw || typeof raw !== 'object') throw new Error('Root JSON is not an object.');
+      const items = Array.isArray(raw.items) ? raw.items : [];
+      return {
+        updatedAt: raw.updatedAt || '',
+        updatedAtIST: raw.updatedAtIST || '',
+        sources: Array.isArray(raw.sources) ? raw.sources : [],
+        fetchErrors: Array.isArray(raw.fetchErrors) ? raw.fetchErrors : [],
+        items: items.map(it => ({
+          title: decodeEntities(it?.title || ''),
+          link: String(it?.link || ''),
+          source: decodeEntities(it?.source || 'Regional News'),
+          pubDate: String(it?.pubDate || ''),
+          summary: decodeEntities(it?.summary || ''),
+          tags: Array.isArray(it?.tags) ? it.tags.map(String) : []
+        })).filter(it => it.title)
+      };
     }
 
+    const STOPWORDS = new Set([
+      'the','and','for','with','from','that','this','are','was','were','has','have','had','been','will','would','could','should',
+      'into','onto','about','against','between','under','during','before','after','since','until','while','where','when','which',
+      'update','updates','latest','today','yesterday','tomorrow','news','report','reports','says','said','remains','amid','due',
+      'near','over','more','very','jk','kashmir','jammu','india','also','still','even','just','only','both','some','many','most'
+    ]);
+
+    const KEEP_TOKENS = new Set([
+      'nh44','gondola','gulmarg','tangmarg','srinagar','banihal','ramban','navyug','qazigund','udhampur',
+      'mughal','zojila','sinthan','airport','flight','train','closed','open','snow','fog','avalanche',
+      'landslide','chains','refund','advisory','boulder','cracks'
+    ]);
+
+    const PRIMARY_SOURCES = ['greater kashmir', 'daily excelsior', 'kashmir life', 'kashmir observer', 'rising kashmir', 'pti', 'ani'];
+
+    function canonicalUrl(url) {
+      try {
+        const u = new URL(url);
+        u.protocol = 'https:';
+        [...u.searchParams.keys()].forEach(k => { if (k.toLowerCase().startsWith('utm_')) u.searchParams.delete(k); });
+        return (u.host + u.pathname.replace(/\/+$/, '') + (u.searchParams.toString() ? '?' + u.searchParams.toString() : '')).toLowerCase();
+      } catch (e) {
+        return String(url || '').trim().toLowerCase().replace(/^http:\/\//, 'https://').replace(/\/+$/, '');
+      }
+    }
+
+    function normalizeForMatch(title) {
+      let s = decodeEntities(title).toLowerCase();
+      // Strip common trailing source suffixes
+      s = s.replace(/\s*[-|–—]\s*(greater kashmir|daily excelsior|kashmir life|kashmir observer|rising kashmir|the hindu|indian express|times of india|hindustan times|ndtv|news18|pti|ani).*$/i, '');
+      // Normalize key variants
+      s = s.replace(/\bnh[\s-]*44\b/g, 'nh44')
+           .replace(/\b(jammu[\s-]+srinagar|srinagar[\s-]+jammu)\s*(national\s*)?highway\b/g, 'nh44')
+           .replace(/\b(snowfall|snowing|heavy\s+snow)\b/g, 'snow')
+           .replace(/\bzoji[\s-]*la\b/g, 'zojila')
+           .replace(/\b(closed|shut|suspended|halted)\b/g, 'closed')
+           .replace(/\b(reopen|reopened|restored|cleared|resumed)\b/g, 'open')
+           .replace(/\b(gondola|cable\s*car)\b/g, 'gondola')
+           .replace(/\b(anti[\s-]*skid|antiskid|snow\s*chains?)\b/g, 'chains');
+      return s.replace(/[^a-z0-9\s]/g, ' ').replace(/\s+/g, ' ').trim();
+    }
+
+    function tokenizeTitle(normTitle) {
+      const tokens = normTitle.split(' ').filter(w => {
+        if (w.length < 2) return false;
+        if (KEEP_TOKENS.has(w)) return true;
+        return !STOPWORDS.has(w);
+      });
+      return new Set(tokens);
+    }
+
+    function eventSignature(tokens) {
+      const corridors = ['nh44', 'gondola', 'mughal', 'zojila', 'sinthan', 'flight', 'train'];
+      const actions = ['closed', 'open', 'advisory', 'refund', 'avalanche', 'landslide'];
+      const c = corridors.find(k => tokens.has(k));
+      const a = actions.find(k => tokens.has(k));
+      return (c && a) ? `${c}:${a}` : null;
+    }
+
+    function primarySourceRank(src) {
+      const low = String(src || '').toLowerCase();
+      return PRIMARY_SOURCES.some(p => low.includes(p)) ? 1 : 0;
+    }
+
+    function scoreClusterItem(item, mergedCount) {
+      const txt = `${item.title} ${item.summary} ${(item.tags || []).join(' ')}`.toLowerCase();
+      const hasAny = arr => arr.some(k => txt.includes(k));
+
+      let score = 0;
+      const badges = [];
+
+      const hitNH44 = hasAny(['nh-44', 'nh44', 'jammu-srinagar', 'srinagar-jammu', 'navyug', 'banihal', 'ramban', 'qazigund', 'digdool', 'khooni nallah', 'chenani', 'nashri', 'udhampur', 'dewal', 'kishtwari pather', 'chamalwas']);
+      const hitGulmarg = hasAny(['gulmarg', 'tangmarg', 'gondola', 'kongdoori', 'apharwat', 'anti-skid', 'snow chain', 'chains', '4x4']);
+      const hitSrinagar = hasAny(['srinagar', 'dal lake', 'nigeen', 'zakura', 'hazratbal', 'pampore', 'pantha chowk', 'narbal', 'magam', 'nishat', 'shalimar']);
+      const hitJammuPlains = hasAny(['jammu', 'lakhanpur', 'pathankot', 'jalandhar', 'ludhiana', 'ambala', 'panipat', 'gurugram', 'dense fog']);
+
+      if (hitNH44) { score += 42; badges.push('NH-44'); }
+      if (hitGulmarg) { score += 38; badges.push('Gulmarg/Gondola'); }
+      if (hitSrinagar) { score += 24; badges.push('Srinagar'); }
+      if (hitJammuPlains) { score += 22; badges.push('Jammu/Fog'); }
+
+      if (hasAny(['closed', 'shut', 'suspended', 'blocked', 'stranded', 'avalanche', 'landslide', 'shooting stone', 'boulder', 'road crack', 'black ice', 'slippery', 'mandatory', 'refund', 'cut-off', 'convoy', 'fatality', 'killed', 'warning'])) score += 30;
+      if (hasAny(['reopen', 'reopened', 'restored', 'cleared', 'one-way', 'traffic advisory', 'traffic plan', 'advisory', 'alert', 'orange alert', 'red alert', 'yellow alert', 'heavy snow', 'heavy rain'])) score += 22;
+      if (hasAny(['snowfall', 'snow', 'frost', 'cold wave', 'sub-zero', 'chillai', 'fog', 'visibility', 'met dept', 'imd'])) score += 12;
+
+      const onRoute = hitNH44 || hitGulmarg || hitSrinagar;
+      const offRoutePass = hasAny(['mughal road', 'zojila', 'zoji la', 'ssg road', 'sonamarg', 'sinthan', 'nh-244', 'kargil', 'ladakh', 'leh', 'uri', 'baramulla', 'pahalgam', 'doda', 'kishtwar', 'bhaderwah', 'vaishno devi', 'katra']);
+      if (offRoutePass && !onRoute) score -= 20;
+
+      const airRailOnly = hasAny(['flight', 'srinagar airport', 'train', 'railway']) && !hasAny(['nh-44', 'nh44', 'gulmarg', 'gondola', 'road', 'highway']);
+      if (airRailOnly) score -= 12;
+
+      if (item.pubDate) {
+        const hrs = (Date.now() - new Date(item.pubDate).getTime()) / 3600000;
+        if (!Number.isNaN(hrs)) {
+          if (hrs < 12) score += 20;
+          else if (hrs < 24) score += 15;
+          else if (hrs < 48) score += 10;
+          else if (hrs < 72) score += 6;
+          else if (hrs < 168) score += 2;
+        }
+      }
+
+      if (mergedCount > 1) score += Math.min(12, (mergedCount - 1) * 4);
+
+      const tier = score >= 85 ? 'Critical' : (score >= 60 ? 'High' : 'Watch');
+      return { score, tier, badges, hitRouteCore: hitNH44 || hitGulmarg || hitSrinagar || hitJammuPlains, offRoutePass, airRailOnly, isWeather: hasAny(['snow', 'cold wave', 'fog', 'weather', 'imd', 'met dept', 'frost']) };
+    }
+
+    function dedupAndRankNews(rawItems) {
+      const prepared = rawItems.map(it => {
+        const norm = normalizeForMatch(it.title);
+        const tokens = tokenizeTitle(norm);
+        const pubMs = it.pubDate ? (new Date(it.pubDate).getTime() || 0) : 0;
+        return { item: it, canon: canonicalUrl(it.link), tokens, sig: eventSignature(tokens), pubMs };
+      });
+
+      const clusters = [];
+      prepared.forEach(p => {
+        let matched = null;
+        for (const cl of clusters) {
+          for (const m of cl.members) {
+            if (p.canon && m.canon && p.canon === m.canon) { matched = cl; break; }
+            let inter = 0;
+            p.tokens.forEach(t => { if (m.tokens.has(t)) inter++; });
+            const union = p.tokens.size + m.tokens.size - inter;
+            const minLen = Math.min(p.tokens.size, m.tokens.size);
+            const jaccard = union > 0 ? inter / union : 0;
+            const containment = minLen > 0 ? inter / minLen : 0;
+            const sameSig = p.sig && m.sig && p.sig === m.sig && Math.abs(p.pubMs - m.pubMs) <= 48 * 3600000;
+            if (jaccard >= 0.44 || (containment >= 0.65 && inter >= 3) || sameSig) {
+              matched = cl;
+              break;
+            }
+          }
+          if (matched) break;
+        }
+        if (matched) matched.members.push(p);
+        else clusters.push({ members: [p] });
+      });
+
+      const ranked = clusters.map(cl => {
+        const sorted = [...cl.members].sort((a, b) => {
+          const pDiff = primarySourceRank(b.item.source) - primarySourceRank(a.item.source);
+          if (pDiff !== 0) return pDiff;
+          const sDiff = (b.item.summary || '').length - (a.item.summary || '').length;
+          if (Math.abs(sDiff) > 20) return sDiff;
+          return b.pubMs - a.pubMs;
+        });
+        const rep = sorted[0].item;
+        const uniqueSources = [...new Set(cl.members.map(m => m.item.source).filter(Boolean))];
+        const meta = scoreClusterItem(rep, cl.members.length);
+        return {
+          ...rep,
+          mergedCount: cl.members.length,
+          mergedSources: uniqueSources,
+          mergedLinks: cl.members.map(m => m.item.link),
+          score: meta.score,
+          tier: meta.tier,
+          badges: meta.badges,
+          hitRouteCore: meta.hitRouteCore,
+          offRoutePass: meta.offRoutePass,
+          airRailOnly: meta.airRailOnly,
+          isWeather: meta.isWeather
+        };
+      });
+
+      ranked.sort((a, b) => b.score - a.score || (new Date(b.pubDate).getTime() || 0) - (new Date(a.pubDate).getTime() || 0));
+      return {
+        rawCount: rawItems.length,
+        uniqueCount: ranked.length,
+        dupsMerged: Math.max(0, rawItems.length - ranked.length),
+        top5: ranked.slice(0, 5),
+        remaining: ranked.slice(5)
+      };
+    }
+
+    async function fetchNewsFeed(manual = false) {
+      const btn = document.getElementById('refresh-news-btn');
+      const icon = document.getElementById('refresh-news-icon');
+      btn.disabled = true;
+      icon.classList.add('spin');
+      btn.querySelector('span').textContent = 'Refreshing…';
+
+      const fetchUrl = `./news.json?t=${Date.now()}`;
+      const proto = location.protocol;
+      const host = location.host || '(no host)';
+      newsDiag = null;
+
+      if (proto === 'file:' || proto === 'content:') {
+        newsSource = newsPayload ? 'cached' : 'error';
+        newsDiag = {
+          title: 'Cannot fetch ./news.json from a local file URL',
+          detail: `Protocol: ${proto} | Host: ${host} | Attempted URL: ${fetchUrl}\nOpen from your https://*.github.io/ URL so ./news.json can load.`
+        };
+        btn.disabled = false;
+        icon.classList.remove('spin');
+        btn.querySelector('span').textContent = 'Refresh News';
+        renderNewsSection();
+        return;
+      }
+
+      try {
+        const res = await fetch(fetchUrl, { cache: 'no-store' });
+        if (!res.ok) throw { kind: 'http', status: res.status, statusText: res.statusText || 'Error', url: res.url || fetchUrl };
+        const text = await res.text();
+        let parsed;
+        try { parsed = JSON.parse(text); }
+        catch (e) { throw { kind: 'parse', message: e.message, snippet: text.slice(0, 120), url: res.url || fetchUrl }; }
+        newsPayload = normalizeNewsPayload(parsed);
+        newsLocalFetchedAt = Date.now();
+        newsSource = 'live';
+        try { localStorage.setItem(NEWS_CACHE_KEY, JSON.stringify({ payload: newsPayload, localFetchedAt: newsLocalFetchedAt })); } catch (e) {}
+        if (manual) showToast(`Refreshed ${newsPayload.items.length} reports`);
+      } catch (err) {
+        newsSource = newsPayload ? 'cached' : 'error';
+        if (err && err.kind === 'http') {
+          newsDiag = {
+            title: `HTTP ${err.status} (${err.statusText}) fetching ./news.json`,
+            detail: `Protocol: ${proto} | Host: ${host} | URL: ${err.url}`
+          };
+        } else if (err && err.kind === 'parse') {
+          newsDiag = {
+            title: `JSON parse failed: ${err.message}`,
+            detail: `URL: ${err.url}\nSnippet: ${err.snippet}`
+          };
+        } else {
+          newsDiag = {
+            title: 'Network error fetching ./news.json',
+            detail: `Protocol: ${proto} | Host: ${host} | URL: ${fetchUrl}\nError: ${err?.message || err}`
+          };
+        }
+      } finally {
+        btn.disabled = false;
+        icon.classList.remove('spin');
+        btn.querySelector('span').textContent = 'Refresh News';
+        renderNewsSection();
+      }
+    }
+
+    function renderNewsSection() {
+      const badge = document.getElementById('news-status-badge');
+      badge.className = 'badge ' + (newsSource === 'live' ? 'badge-pine' : (newsSource === 'cached' ? 'badge-violet' : 'badge-high'));
+      badge.textContent = newsSource === 'live' ? 'Live ./news.json' : (newsSource === 'cached' ? 'Cached Offline' : 'Diagnostics');
+
+      const updEl = document.getElementById('news-updated-text');
+      const feedTime = newsPayload?.updatedAtIST || (newsPayload?.updatedAt ? fmtIST(newsPayload.updatedAt) : '');
+      const localTime = newsLocalFetchedAt ? fmtIST(newsLocalFetchedAt) : '';
+      updEl.textContent = feedTime
+        ? `Feed: ${feedTime}${localTime ? ' · Checked ' + localTime : ''}`
+        : (localTime ? `Checked ${localTime}` : 'Feed: Not yet fetched');
+
+      const diagEl = document.getElementById('news-diagnostics');
+      const diagHtml = [];
+      if (newsDiag) {
+        diagHtml.push(`<div class="diag-box error"><strong>${escapeHtml(newsDiag.title)}</strong><code class="diag-code">${escapeHtml(newsDiag.detail)}</code></div>`);
+      }
+      if (newsPayload?.fetchErrors?.length) {
+        diagHtml.push(`<div class="diag-box"><strong>Source fetch warnings (${newsPayload.fetchErrors.length}):</strong><code class="diag-code">${escapeHtml(newsPayload.fetchErrors.join('\n'))}</code></div>`);
+      }
+      diagEl.style.display = diagHtml.length ? 'block' : 'none';
+      diagEl.innerHTML = diagHtml.join('');
+
+      const strip = document.getElementById('dedup-strip');
+      const topEl = document.getElementById('top5-news-container');
+      const remEl = document.getElementById('remaining-summary-container');
+
+      if (!newsPayload || !newsPayload.items.length) {
+        strip.style.display = 'none';
+        topEl.innerHTML = `<div class="small muted">No articles loaded yet.${newsDiag ? ' See diagnostics box above.' : ' Tap Refresh News once ./news.json is deployed.'}</div>`;
+        remEl.innerHTML = '';
+        return;
+      }
+
+      const res = dedupAndRankNews(newsPayload.items);
+      strip.style.display = 'flex';
+      strip.innerHTML = `
+        <strong>Raw: ${res.rawCount}</strong> → <strong>${res.uniqueCount} unique</strong>
+        <span class="badge badge-pine">${res.dupsMerged} duplicate${res.dupsMerged === 1 ? '' : 's'} merged</span>
+        <span>· Showing <strong>Top ${res.top5.length}</strong>${res.remaining.length ? ` + Summary of <strong>${res.remaining.length}</strong> other${res.remaining.length === 1 ? '' : 's'}` : ''}</span>
+      `;
+
+      topEl.innerHTML = `<div class="news-ranked-list">${res.top5.map((it, idx) => {
+        const tierCls = it.tier === 'Critical' ? 'tier-critical' : (it.tier === 'High' ? 'tier-high' : 'tier-watch');
+        const tierBadge = it.tier === 'Critical' ? 'badge-critical' : (it.tier === 'High' ? 'badge-high' : 'badge-ice');
+        const age = relativeAge(it.pubDate);
+        return `
+          <article class="alert-card ${tierCls}">
+            <div class="alert-top">
+              <span class="rank-pill">#${idx + 1}</span>
+              <span class="badge ${tierBadge}">${escapeHtml(it.tier)}</span>
+              ${it.badges.map(b => `<span class="badge badge-normal">${escapeHtml(b)}</span>`).join('')}
+              ${it.mergedCount > 1 ? `<span class="badge badge-violet">Consolidated from ${it.mergedCount} reports</span>` : ''}
+            </div>
+            <a class="alert-title" href="${escapeHtml(safeUrl(it.link))}" target="_blank" rel="noopener noreferrer">${escapeHtml(it.title)} ↗</a>
+            ${it.summary ? `<p class="alert-summary">${escapeHtml(it.summary)}</p>` : ''}
+            <div class="alert-meta">
+              <span><strong>${escapeHtml(it.source)}</strong>${it.mergedSources.length > 1 ? ` + ${it.mergedSources.length - 1} more` : ''}</span>
+              <span>${escapeHtml(age)}</span>
+            </div>
+          </article>
+        `;
+      }).join('')}</div>`;
+
+      // Single Synthesized Summary of Remaining Reports
+      if (!res.remaining.length) {
+        remEl.innerHTML = '';
+        return;
+      }
+
+      let catPass = 0, catWeather = 0, catAirRail = 0, catOther = 0;
+      const routeMentions = [];
+      const remSources = new Set();
+      res.remaining.forEach(it => {
+        remSources.add(it.source);
+        if (it.hitRouteCore) routeMentions.push(it);
+        if (it.offRoutePass) catPass++;
+        else if (it.airRailOnly) catAirRail++;
+        else if (it.isWeather) catWeather++;
+        else catOther++;
+      });
+
+      const pills = [];
+      if (catPass) pills.push(`<span class="badge badge-normal">Off-route passes: ${catPass}</span>`);
+      if (catWeather) pills.push(`<span class="badge badge-ice">Weather / Cold wave: ${catWeather}</span>`);
+      if (catAirRail) pills.push(`<span class="badge badge-violet">Flights &amp; Rail: ${catAirRail}</span>`);
+      if (catOther) pills.push(`<span class="badge badge-normal">Other local updates: ${catOther}</span>`);
+
+      const sourceList = [...remSources].slice(0, 5).join(', ') + (remSources.size > 5 ? ` and ${remSources.size - 5} more` : '');
+      const topicParts = [];
+      if (catPass) topicParts.push(`${catPass} off-route pass report${catPass === 1 ? '' : 's'}`);
+      if (catWeather) topicParts.push(`${catWeather} general weather/cold-wave update${catWeather === 1 ? '' : 's'}`);
+      if (catAirRail) topicParts.push(`${catAirRail} flight or rail disruption note${catAirRail === 1 ? '' : 's'}`);
+      if (catOther) topicParts.push(`${catOther} other local item${catOther === 1 ? '' : 's'}`);
+
+      const routeNote = routeMentions.length
+        ? `${routeMentions.length} of these remaining item${routeMentions.length === 1 ? '' : 's'} still mention NH-44, Gulmarg, Srinagar, or Jammu at lower priority—expand below if you want to skim them.`
+        : `None of the remaining items add new direct advisories for your NH-44, Gulmarg, Srinagar, or Jammu driving corridor.`;
+
+      const prose = `Beyond the Top 5 alerts, ${res.remaining.length} lower-impact unique report${res.remaining.length === 1 ? '' : 's'} (${res.dupsMerged} total duplicates collapsed across the full feed) cover ${topicParts.join(', ')}. Sources represented include ${sourceList}. ${routeNote}`;
+
+      remEl.innerHTML = `
+        <div class="summary-card">
+          <div class="card-header" style="margin-bottom:4px;">
+            <h3 class="card-title">Summary of Remaining Reports</h3>
+            <span class="badge badge-normal">${res.remaining.length} unique</span>
+          </div>
+          <div class="summary-pills">${pills.join('')}</div>
+          <p class="summary-prose">${escapeHtml(prose)}</p>
+          <details class="rem-details">
+            <summary>Browse remaining ${res.remaining.length} unique headline${res.remaining.length === 1 ? '' : 's'}</summary>
+            <ul class="rem-list">
+              ${res.remaining.map(it => `
+                <li class="rem-item">
+                  <a href="${escapeHtml(safeUrl(it.link))}" target="_blank" rel="noopener noreferrer">${escapeHtml(it.title)} ↗</a>
+                  <span class="small muted">${escapeHtml(it.source)}${it.pubDate ? ' · ' + escapeHtml(relativeAge(it.pubDate)) : ''}</span>
+                </li>
+              `).join('')}
+            </ul>
+          </details>
+        </div>
+      `;
+    }
+
+    // ---------- Shared Morning TCU / Road Status Log ----------
     function renderRoadLogs() {
       const list = document.getElementById('road-log-list');
       if (!state.roadLogs.length) {
-        list.innerHTML = '<div class="small muted">No TCU / road updates logged yet.</div>';
+        list.innerHTML = '<div class="small muted">No TCU / road status notes logged yet.</div>';
         return;
       }
       const sorted = [...state.roadLogs].sort((a, b) => (b.at || 0) - (a.at || 0));
@@ -1984,13 +2360,12 @@
         <div class="log-entry">
           <div>
             <div class="flex-row" style="margin-bottom:3px;">
-              <span class="badge ${statusBadgeClass(l.status)}">${esc(l.status || 'Restricted')}</span>
-              <strong>${esc(l.by || 'Unknown')}</strong>
-              <span class="small muted">${esc(fmtIST(l.at))}</span>
+              <strong>${escapeHtml(l.by || 'Unknown')}</strong>
+              <span class="small muted">${escapeHtml(fmtIST(l.at))}</span>
             </div>
-            <div>${esc(l.text)}</div>
+            <div>${escapeHtml(l.text)}</div>
           </div>
-          <button class="item-del no-print" onclick="deleteRoadLog('${esc(l.id)}')" title="Delete update">✕</button>
+          <button class="item-del no-print" onclick="deleteRoadLog('${escapeHtml(l.id)}')" title="Delete entry">✕</button>
         </div>
       `).join('');
     }
@@ -2003,7 +2378,6 @@
       state.roadLogs.push({
         id: 'log_' + now + '_' + Math.random().toString(36).slice(2, 6),
         by: document.getElementById('log-author').value,
-        status: document.getElementById('log-status').value,
         text,
         at: now
       });
@@ -2012,7 +2386,7 @@
       document.getElementById('log-message').value = '';
       saveState(true);
       renderRoadLogs();
-      showToast('Road update logged');
+      showToast('TCU update logged');
     }
 
     function deleteRoadLog(id) {
@@ -2053,9 +2427,9 @@
         try {
           const parsed = JSON.parse(reader.result);
           const data = parsed.data && Array.isArray(parsed.data.items) ? parsed.data : (Array.isArray(parsed.items) ? parsed : null);
-          if (!data) throw new Error('No items array found');
+          if (!data) throw new Error('Invalid structure');
           pendingImport = data;
-          document.getElementById('import-summary').textContent = `Found ${data.items.length} items and ${(data.roadLogs || []).length} road logs.`;
+          document.getElementById('import-summary').textContent = `Found ${data.items.length} checklist items and ${(data.roadLogs || []).length} TCU log entries.`;
           document.getElementById('import-modal').classList.add('open');
         } catch (err) {
           showToast('Invalid JSON backup file');
@@ -2094,7 +2468,7 @@
       showToast('Backup imported');
     }
 
-    // ---------- Firebase Firestore v13.5.1 Dynamic Sync ----------
+    // ---------- Firebase Firestore v13.5.1 Lazy Sync ----------
     function openSyncModal() { document.getElementById('sync-modal').classList.add('open'); }
     function closeSyncModal() { document.getElementById('sync-modal').classList.remove('open'); }
 
@@ -2111,9 +2485,7 @@
         projectId: document.getElementById('fb-projectId').value.trim(),
         storageBucket: document.getElementById('fb-storageBucket').value.trim(),
         messagingSenderId: document.getElementById('fb-messagingSenderId').value.trim(),
-        appId: document.getElementById('fb-appId').value.trim(),
-        collection: document.getElementById('fb-collection').value.trim() || 'kashmir_trip_2027',
-        docId: document.getElementById('fb-doc').value.trim() || 'shared_state'
+        appId: document.getElementById('fb-appId').value.trim()
       };
     }
 
@@ -2121,8 +2493,6 @@
       ['apiKey', 'authDomain', 'projectId', 'storageBucket', 'messagingSenderId', 'appId'].forEach(k => {
         if (cfg[k]) document.getElementById('fb-' + k).value = cfg[k];
       });
-      if (cfg.collection) document.getElementById('fb-collection').value = cfg.collection;
-      if (cfg.docId) document.getElementById('fb-doc').value = cfg.docId;
     }
 
     function parseRawFbConfig() {
@@ -2130,8 +2500,8 @@
       if (!raw) return;
       try {
         const cleaned = raw
-          .replace(/^[\s\S]*?=\s*/, '')
-          .replace(/;\s*$/, '')
+          .replace(/^[\s\S]*?\{/, '{')
+          .replace(/\}[\s\S]*$/, '}')
           .replace(/\/\*[\s\S]*?\*\/|\/\/.*/g, '')
           .replace(/([{,]\s*)([a-zA-Z0-9_]+)\s*:/g, '$1"$2":')
           .replace(/'/g, '"')
@@ -2150,25 +2520,17 @@
         if (!silent) showToast('Enter apiKey and projectId first');
         return;
       }
-      setSyncStatus('syncing', 'Connecting…');
+      setSyncStatus('connecting', 'Connecting');
       try {
         const [appMod, fsMod] = await Promise.all([
           import('https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js'),
           import('https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js')
         ]);
-        fbAppMod = appMod;
         fbMod = fsMod;
         if (fbUnsub) { fbUnsub(); fbUnsub = null; }
-        const app = appMod.getApps().length ? appMod.getApp() : appMod.initializeApp({
-          apiKey: cfg.apiKey,
-          authDomain: cfg.authDomain,
-          projectId: cfg.projectId,
-          storageBucket: cfg.storageBucket,
-          messagingSenderId: cfg.messagingSenderId,
-          appId: cfg.appId
-        });
+        const app = appMod.getApps().length ? appMod.getApp() : appMod.initializeApp(cfg);
         fbDb = fsMod.getFirestore(app);
-        fbDocRef = fsMod.doc(fbDb, cfg.collection, cfg.docId);
+        fbDocRef = fsMod.doc(fbDb, 'trips', 'kashmir-2027', 'state', 'main');
         try { localStorage.setItem(FB_CONFIG_KEY, JSON.stringify(cfg)); } catch (e) {}
 
         fbUnsub = fsMod.onSnapshot(fbDocRef, snap => {
@@ -2188,13 +2550,13 @@
           }
           setSyncStatus('synced', 'Live Synced');
         }, err => {
-          setSyncStatus('error', `Sync Error (${err.code || 'check rules'})`);
+          setSyncStatus('error', 'Sync Error');
         });
 
-        if (!silent) showToast(`Connected to ${cfg.collection}/${cfg.docId}`);
+        if (!silent) showToast('Connected to trips/kashmir-2027/state/main');
       } catch (e) {
-        setSyncStatus('error', 'Offline / Connection Failed');
-        if (!silent) showToast('Firebase connection failed');
+        setSyncStatus('error', 'Sync Error');
+        if (!silent) showToast('Could not connect to Firebase');
       }
     }
 
@@ -2203,12 +2565,12 @@
       fbDocRef = null;
       try { localStorage.removeItem(FB_CONFIG_KEY); } catch (e) {}
       setSyncStatus('', 'Local Only');
-      showToast('Disconnected from Firebase');
+      showToast('Disconnected & cleared config');
     }
 
     async function pushLocalToCloud() {
       if (!fbDocRef || !fbMod) { showToast('Connect to Firebase first'); return; }
-      setSyncStatus('syncing', 'Pushing…');
+      setSyncStatus('connecting', 'Connecting');
       try {
         await fbMod.setDoc(fbDocRef, {
           items: state.items,
@@ -2219,8 +2581,8 @@
         setSyncStatus('synced', 'Live Synced');
         showToast('Local state pushed to cloud');
       } catch (e) {
-        setSyncStatus('error', 'Push Failed');
-        showToast('Could not push to Firestore');
+        setSyncStatus('error', 'Sync Error');
+        showToast('Push failed');
       }
     }
 
@@ -2230,19 +2592,16 @@
     }
 
     async function bootFirebase() {
-      try {
-        const raw = localStorage.getItem(FB_CONFIG_KEY);
-        if (raw) {
-          const cfg = JSON.parse(raw);
-          fillFbForm(cfg);
-          await connectFirebase(true);
-        }
-      } catch (e) {}
+      const fbFound = readFirstJson([FB_CONFIG_KEY, ...LEGACY_FB_KEYS]);
+      if (fbFound && fbFound.data && fbFound.data.apiKey && fbFound.data.projectId) {
+        fillFbForm(fbFound.data);
+        await connectFirebase(true);
+      }
     }
 
     // Modal Escape / Backdrop close
     document.addEventListener('keydown', e => {
-      if (e.key === 'Escape') { closeSyncModal(); closeImportModal(); closeDeleteModal(); }
+      if (e.key === 'Escape') { closeSyncModal(); closeImportModal(); }
     });
     document.querySelectorAll('.modal-backdrop').forEach(el => {
       el.addEventListener('click', e => { if (e.target === el) el.classList.remove('open'); });
@@ -2255,9 +2614,8 @@
     setActiveUser(activeUser);
     renderChecklist();
     renderRoadLogs();
-    renderNewsFeed();
     renderWeather();
-    fetchNewsFeed(false);
+    renderNewsSection();
     bootFirebase();
   </script>
 </body>
