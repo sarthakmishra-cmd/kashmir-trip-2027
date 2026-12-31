@@ -1,190 +1,16 @@
 {
-  "updatedAt": "2026-12-31T02:30:51.302705Z",
-  "updatedAtIST": "31 Dec 2026, 08:00 AM IST",
+  "updatedAt": "2026-12-31T14:33:22.118891Z",
+  "updatedAtIST": "31 Dec 2026, 08:03 PM IST",
   "sources": [
     "Greater Kashmir",
     "Daily Excelsior",
     "Google News (J&K Roads)"
   ],
   "fetchErrors": [
+    "Greater Kashmir: HTTP Error 404: Not Found",
     "Daily Excelsior: HTTP Error 403: Forbidden"
   ],
   "items": [
-    {
-      "title": "Kupwara records coldest December night in 40 years at minus 9.8°C",
-      "link": "https://www.greaterkashmir.com/kashmir/kupwara-records-coldest-december-night-in-40-years-at-minus-98c-12966779",
-      "source": "Greater Kashmir",
-      "pubDate": "2026-12-31T02:23:18Z",
-      "summary": "Kupwara, Dec 30: North Kashmir’s Kupwara district witnessed an intense cold wave as the minimum temperature plunged to minus 9.8 degrees Celsius, breaking a 40-year-old December record. The mercury dropped below the prev",
-      "tags": [
-        "Weather"
-      ]
-    },
-    {
-      "title": "Frozen roads, slippery stretches leave Srinagar commuters struggling",
-      "link": "https://www.greaterkashmir.com/srinagar/frozen-roads-slippery-stretches-leave-srinagar-commuters-struggling-12966773",
-      "source": "Greater Kashmir",
-      "pubDate": "2026-12-31T02:21:42Z",
-      "summary": "Srinagar, Dec 30: Bitter cold conditions on Wednesday compounded the difficulties faced by commuters in Srinagar, as frozen roads, icy footpaths and slippery stretches disrupted movement across several parts of the city.",
-      "tags": [
-        "Traffic"
-      ]
-    },
-    {
-      "title": "Over 1000 tourists evacuated from snowbound Sonamarg: Div Com Kashmir",
-      "link": "https://www.greaterkashmir.com/kashmir/over-1000-tourists-evacuated-from-snowbound-sonamarg-div-com-kashmir-12966203",
-      "source": "Greater Kashmir",
-      "pubDate": "2026-12-30T18:55:11Z",
-      "summary": "Ganderbal, Dec 30: The evacuation of more than 1000 tourists stranded in snowbound Sonamarg was completed on Wednesday, with authorities moving all visitors to safety after a five-day multi-agency rescue operation amid h",
-      "tags": [
-        "Weather",
-        "Traffic"
-      ]
-    },
-    {
-      "title": "Chief Secretary sets 2027 deadline for Srinagar drainage makeover",
-      "link": "https://www.greaterkashmir.com/srinagar/chief-secretary-sets-2027-deadline-for-srinagar-drainage-makeover-12966201",
-      "source": "Greater Kashmir",
-      "pubDate": "2026-12-30T18:54:01Z",
-      "summary": "Jammu, Dec 30: Chief Secretary Sajjan Singh Yadav on Wednesday set the 2027 deadline for makeover of Srinagar drainage. Undertaking an extensive field visit of Srinagar city to assess the post-snowfall situation, he revi",
-      "tags": [
-        "Weather"
-      ]
-    },
-    {
-      "title": "Srinagar-Jammu NH reopens after 4 days",
-      "link": "https://www.greaterkashmir.com/chenab-valley/srinagar-jammu-nh-reopens-after-4-days-12966198",
-      "source": "Greater Kashmir",
-      "pubDate": "2026-12-30T18:52:30Z",
-      "summary": "Ramban, Dec 30: Vehicular connectivity on the Srinagar-Jammu National Highway was restored on Wednesday after nearly four days of disruption caused by heavy snowfall in the Banihal-Qazigund sector and continuous rainfall",
-      "tags": [
-        "NH-44",
-        "Weather",
-        "Traffic"
-      ]
-    },
-    {
-      "title": "Record cold grips Kashmir",
-      "link": "https://www.greaterkashmir.com/kashmir/record-cold-grips-kashmir-12966197",
-      "source": "Greater Kashmir",
-      "pubDate": "2026-12-30T18:50:38Z",
-      "summary": "Srinagar, Dec 30: An intense cold wave gripped Kashmir on Wednesday, with temperatures plunging to December lows at several places, parts of Dal, Nigeen, and Wular lakes freezing and black ice turning roads into hazardou",
-      "tags": [
-        "Weather"
-      ]
-    },
-    {
-      "title": "Around 5 feet of snow accumulated near Pir Ki Gali",
-      "link": "https://www.greaterkashmir.com/pir-panjal/around-5-feet-of-snow-accumulated-near-pir-ki-gali-12966173",
-      "source": "Greater Kashmir",
-      "pubDate": "2026-12-30T18:34:48Z",
-      "summary": "Rajouri, Dec 30: The Border Roads Organisation (BRO) has intensified snow clearance operations on Mughal Road, with men and machinery deployed on a fast-track basis to remove heavy snow accumulation and restore traffic o",
-      "tags": [
-        "Weather",
-        "Traffic"
-      ]
-    },
-    {
-      "title": "Frozen Dal, forgotten icicles: Srinagar revisits memories of harsh winters amid fresh cold wave",
-      "link": "https://www.greaterkashmir.com/srinagar/frozen-dal-forgotten-icicles-srinagar-revisits-memories-of-harsh-winters-amid-fresh-cold-wave-12966158",
-      "source": "Greater Kashmir",
-      "pubDate": "2026-12-30T18:31:12Z",
-      "summary": "Srinagar, Dec 30: For many Srinagarites, the sight of long icicles hanging from rooftops and frozen Dal Lake is not just a winter phenomenon but a return of forgotten memories! As Srinagar continues to reel under an inte",
-      "tags": [
-        "Weather"
-      ]
-    },
-    {
-      "title": "PDP criticises Omar government over disruption of essential services after snowfall",
-      "link": "https://www.greaterkashmir.com/politics/pdp-criticises-omar-government-over-disruption-of-essential-services-after-snowfall-12966149",
-      "source": "Greater Kashmir",
-      "pubDate": "2026-12-30T18:29:22Z",
-      "summary": "Srinagar, Dec 30: A high-level meeting of senior leaders of the Jammu and Kashmir Peoples Democratic Party (JKPDP) was held at the party headquarters in Srinagar to deliberate on the hardships faced by people across Jamm",
-      "tags": [
-        "Weather"
-      ]
-    },
-    {
-      "title": "MLA Sajjad Shaheen stresses early restoration of road connectivity, essential services",
-      "link": "https://www.greaterkashmir.com/politics/mla-sajjad-shaheen-stresses-early-restoration-of-road-connectivity-essential-services-12966145",
-      "source": "Greater Kashmir",
-      "pubDate": "2026-12-30T18:28:03Z",
-      "summary": "Banihal, Dec 30: National Conference leader and MLA Banihal-Gool, Haji Sajjad Shaheen, Wednesday visited the Neel area of the constituency to take stock of the progress of snow clearance operations and assess the difficu",
-      "tags": [
-        "NH-44",
-        "Weather"
-      ]
-    },
-    {
-      "title": "Advisor Nasir Aslam Wani flags off J&K athletes for World SnowShoe Championship in Italy",
-      "link": "https://www.greaterkashmir.com/sports/advisor-nasir-aslam-wani-flags-off-jk-athletes-for-world-snowshoe-championship-in-italy-12966134",
-      "source": "Greater Kashmir",
-      "pubDate": "2026-12-30T18:22:19Z",
-      "summary": "Srinagar, Dec 30: Advisor to Chief Minister, Nasir Aslam Wani on Wednesday flagged off the Jammu and Kashmir athletes selected to represent India at the World SnowShoe Championship-2027, scheduled to be held in Fondo, It",
-      "tags": [
-        "Weather"
-      ]
-    },
-    {
-      "title": "IAF choppers rescue 195 civilians in avalanche-hit Kashmir, Ladakh",
-      "link": "https://www.greaterkashmir.com/kashmir/iaf-choppers-rescue-195-civilians-in-avalanche-hit-kashmir-ladakh-12965776",
-      "source": "Greater Kashmir",
-      "pubDate": "2026-12-30T17:09:42Z",
-      "summary": "New Delhi, Dec 30: Helicopters deployed by the Indian Air Force have evacuated 195 civilians and airlifted 580 kg of essential rations to the affected areas as part of its relief operations in the wake of multiple avalan",
-      "tags": [
-        "Weather"
-      ]
-    },
-    {
-      "title": "IGP Kashmir reviews security arrangements, disaster preparedness ahead of New Year celebrations",
-      "link": "https://www.greaterkashmir.com/kashmir/igp-kashmir-reviews-security-arrangements-disaster-preparedness-ahead-of-new-year-celebrations-12965311",
-      "source": "Greater Kashmir",
-      "pubDate": "2026-12-30T14:24:23Z",
-      "summary": "Srinagar, Dec 30: In anticipation of security and weather-related challenges, IGP Kashmir Sujit Kumar today chaired a comprehensive review meeting with all Range DIGs and District SSPs of Kashmir Zone to assess security ",
-      "tags": [
-        "Weather"
-      ]
-    },
-    {
-      "title": "Sakina Itoo visits Noorabad, D.H. Pora to review post-snowfall situation",
-      "link": "https://www.greaterkashmir.com/videos/sakina-itoo-visits-noorabad-dh-pora-to-review-post-snowfall-situation-12965059",
-      "source": "Greater Kashmir",
-      "pubDate": "2026-12-30T13:07:07Z",
-      "summary": "",
-      "tags": [
-        "Weather"
-      ]
-    },
-    {
-      "title": "Medium danger avalanche warning issued for Kishtwar's higher reaches",
-      "link": "https://www.greaterkashmir.com/chenab-valley/medium-danger-avalanche-warning-issued-for-kishtwars-higher-reaches-12965029",
-      "source": "Greater Kashmir",
-      "pubDate": "2026-12-30T13:02:33Z",
-      "summary": "Kishtwar, Dec 30: The District Disaster Management Authority (DDMA) Kishtwar has issued a medium danger avalanche warning for areas situated above 2,200 metres in the district for the next 24 hours. According to an urgen",
-      "tags": [
-        "Weather"
-      ]
-    },
-    {
-      "title": "Srinagar admin issues advisory against walking over frozen water bodies",
-      "link": "https://www.greaterkashmir.com/srinagar/srinagar-admin-issues-advisory-against-walking-or-venturing-over-frozen-water-bodies-12964799",
-      "source": "Greater Kashmir",
-      "pubDate": "2026-12-30T12:16:11Z",
-      "summary": "Srinagar, Dec 30: District Magistrate Srinagar on Wednesday issued an advisory against walking or venturing over frozen water bodies, including Dal Lake and Nigeen, in view of prevailing cold weather conditions and signi",
-      "tags": [
-        "Weather"
-      ]
-    },
-    {
-      "title": "J&K Chief Secretary reviews restoration of essential supplies in snow-hit Budgam",
-      "link": "https://www.greaterkashmir.com/videos/jk-chief-secretary-reviews-restoration-of-essential-supplies-in-snow-hit-budgam-12964605",
-      "source": "Greater Kashmir",
-      "pubDate": "2026-12-30T11:30:51Z",
-      "summary": "",
-      "tags": [
-        "Weather"
-      ]
-    },
     {
       "title": "In Photos: J-K highway remains closed as BRO teams clear heavy snowfall - Mid-Day",
       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNYWtYcU5kRWFBdGpReVV6M2tpQjZUUmxYUXlXMTdpbzQ1akQxZm5ZQnh2OERDNzVPcHVZTmpJbm1PS0poajFUanhMRzdZLU8xVmQ4ZXp3VElJdW82OEJPb0JBeVFDRGZwWDdtMlNIZ0lXRWYzSm90TndrbmQzYW5JZl8zVGRuTXNKdzdaY2Vob3RaRDltUEZ4c0ZiV1pJcU9mRVBFVzNtb2k3U2JKdGN2M0sxbUNUVVRpQWp3cDNWTmQyM1Vuc2ZGMHRtWEI1OVNUOThBSVFaeWhfdjJLLUoycTYyVURRMGhq?oc=5",
@@ -265,6 +91,184 @@
       "summary": "Jammu-Srinagar National Highway Closed Due to Heavy Snow and Landslides Asianet Newsable",
       "tags": [
         "NH-44",
+        "Weather",
+        "Traffic"
+      ]
+    },
+    {
+      "title": "Heavy snowfall closes NH-44 in Jammu; special trains arranged - The News Mill",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNN1hhTzk2ZmRYbERQelZMaUxlRGZUZGx0bDY5NUN3dUo0Zk42LVc0UEVFQVRXQUh6dDJSVHhuam9ycHBVMW9Rek84eWhyZW9pc2c5eWFqQkpRQ3Y2bERRX21YQnV0RWZiN3RTTlVqVGZXbkRYR29FU1hvZG45OWtyUzBCVlcxc0JuUHphcVVQRENiM1d3clhvQQ?oc=5",
+      "source": "The News Mill",
+      "pubDate": "2026-12-28T15:27:45Z",
+      "summary": "Heavy snowfall closes NH-44 in Jammu; special trains arranged The News Mill",
+      "tags": [
+        "NH-44",
+        "Weather"
+      ]
+    },
+    {
+      "title": "Jammu-Srinagar National Highway reopened for traffic after four days’ closure - Kashmir Independent Media Service",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUkRpRUxMNHRkMVZRRmdlSmFxZGFDeWwyUGVTc2UxTkVQR0xxcFFjb3U3N2E5UVloVk13QzNsSzdieXlUeDFuYnhaZHVoYWYzZVBjdEhfa1NGMjlvMXpLTm5XUGlRSkp2ODZTTmRnc2hCZG4wemVEUnhaVTNTODZ0dWZZTEk2eGtwSFo2MDBfQlh0MkEtWjBwNVVGSklCdW5tTVp3?oc=5",
+      "source": "Kashmir Independent Media Service",
+      "pubDate": "2026-12-28T14:41:09Z",
+      "summary": "Jammu-Srinagar National Highway reopened for traffic after four days’ closure Kashmir Independent Media Service",
+      "tags": [
+        "NH-44",
+        "Traffic"
+      ]
+    },
+    {
+      "title": "Kashmir snowfall: 11 dead, seven missing as avalanches hit Gurez - Down To Earth",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTHNpYmhIYnVDVmZtMzlwcEtFdFJ2akxmX2xGN2tYM1NWVkhoX1VtZmZybmV5bjFrcDA3dmZ4V0d6TG5COTBPbFh4OWM1ay1jenZzU3ZNdXowdnVRSnUzbko2RkR2a1NxSndSODJQcm03SmNYR1FWX1Q2QjhHMUNOb2RxWTh5cG44Zzl1LVNjUUxCTi1Qd2tVMkRGaGU4bkRNdFVzQWhEanZhbm9p0gG6AUFVX3lxTE1xUEIwOFVqNjdlcmlXbm9DeW0xNjhsR2JxbWRBUkpHSXZhaUdsLUE4R0hoOWJCMWxwN19JSU9kcnBIeVE4aERIT09CbWNONjJZM2xQc2VUaFh3NHg0ejZ5akVFdzZabUZoTzdiell0SGNIUmdpd0dTRjFxQTdFZ0R5TW5teUxheklWRzJLRk1xMFhNMWRFWjZka0xUUnBPOHF5LWNoOXZpZW5TeGZTRWF5cUJNcjhkLVlqQQ?oc=5",
+      "source": "Down To Earth",
+      "pubDate": "2026-12-28T12:48:21Z",
+      "summary": "Kashmir snowfall: 11 dead, seven missing as avalanches hit Gurez Down To Earth",
+      "tags": [
+        "Weather"
+      ]
+    },
+    {
+      "title": "DC oversees road restoration operations in Ramban - 5 Dariya News",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSEhZcXllWEYyTlhnQ21xS2poUURTWjRjLVVsQ3p6V0w3YWxVSFJJR0NFX2xCa09wb2JGa3JlRUpxODlvS2JnWmY2N3V3ekZKTkxhU3hTN3BYOHg4MlA5ODVmcGZCNEo0Q25BZzRDVUpsYmhnZ3dGUWlLaVBkR01DMGJXZzFTcWdCelRmMmpkYkI2d0XSAZIBQVVfeXFMUHh3Ykh6Y3EzZnljWlhzUW5maE9oVExfalIxTGZFcF9EZjQ0TXdQWVVYbmRybGpnM0h0anROV3NNaVpVb1NEUk5jSnNRaVgxX2NTRjYzQmUxaDZGMnR0NUxaS0EwSC1UQVYta093VjBIalh5eHM0aVVWd1dCcGJ6NzB0WkxJdUMxN3ExNU92Nzc2Mnc?oc=5",
+      "source": "5 Dariya News",
+      "pubDate": "2026-12-28T08:52:44Z",
+      "summary": "DC oversees road restoration operations in Ramban 5 Dariya News",
+      "tags": [
+        "NH-44"
+      ]
+    },
+    {
+      "title": "Record Rainfall, Heavy Snowfall Disrupt Life Across Kashmir and Ladakh; Power Supply Hit, Highways Closed - Hindusthan Samachar English",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZmlpODZxNlBianZjZjBwNzg4UnJCN0ljakJhZlpGUFZKWW84MVY2V1JwSUlqQ1d0WjFLLVlhZmd0VjV6bnZxd3AxTURVQ2lOYTNZSGREdjJLV2tjSVc5Q0lHdWlIT2UwZGZvZlFZQTRvVHlxV0k0MnZlM2tmWkZEVDdyc183UFB3?oc=5",
+      "source": "Hindusthan Samachar English",
+      "pubDate": "2026-12-27T05:51:01Z",
+      "summary": "Record Rainfall, Heavy Snowfall Disrupt Life Across Kashmir and Ladakh; Power Supply Hit, Highways Closed Hindusthan Samachar English",
+      "tags": [
+        "Weather"
+      ]
+    },
+    {
+      "title": "Jawahar Tunnel road closed after fresh snowfall; BRO launches snow-clearance operation, NH-44 remains shut for third day - Greater Kashmir",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPWmVRNjlja25oekhzZ3BQeDN0WEVYdE5mZUpjdG9ENU16QmZtLXplRGFUOXFUWWwwbktBMUNPWDhDbFp1akpFV1drTk5idF9XSU9rSzliMkpIY0pUY1Z1TGxPd3MtMXY5bkYydjU1Yl8yUEFTd01pRnktSGV5ZDdOSlE4T0JpM2RfNlRienZVdHllTzhLcGJpMkF5QXlzT19KakFPOEFhQjVPTXVuTGo2RFFTcV9HQ1h2VXJoMlo1UGktYmE5UGFBUXpBeHN1MTZ5Wk12WmpfRXMtQWlwUERYdVRKbXBOOG9fQTMwNC1pdnpadXdzdnhpQWxhdzBsWU1DNXfSAYcCQVVfeXFMTkRmaEVLTDlxNVF0djZUbHBhRmRRYWR1ZmpPclhyZzYxM0NGek1KdXNZbDdyWEJ5RGtqdUNsWldrUk51V0I0WnhfZld0TzRNYUJHOHc1QVdqa2dZYm1HMGY5Y1RtNmtCN28wOFJ5RkZ3R1otZ1MwVUozNVVTSlBSSFBYQVNFbUlyYko1OEZuQ1EwbEhMaEs1M1phdXEyc2w0Z3JlNGlmV0IyNUwtR2ttaHBxN0gzZXNBVHZheDRBbjBWNmFrSmFrR3ZqWDByTzFsMGMtUXY5MkVNTlFJZ2pXejk5UXI2NGM4c3hIc3ZWZC1hQ0FrUUhqN1FmUGVZWlVqbGpoMlliYkU?oc=5",
+      "source": "Greater Kashmir",
+      "pubDate": "2026-12-27T04:30:33Z",
+      "summary": "Jawahar Tunnel road closed after fresh snowfall; BRO launches snow-clearance operation, NH-44 remains shut for third day Greater Kashmir",
+      "tags": [
+        "NH-44",
+        "Weather",
+        "Traffic"
+      ]
+    },
+    {
+      "title": "Jammu to Srinagar Highway Closed After Boulder Kills Four - https://deeparrival.com/",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZGV0cGRNOWRzRlpwNVR6bUp4ZjVBQkVndnR0Qks5S0hwWFl2S0NkVXBoRUR2ZlhZVHd2UlJEcE1IODQ0bHhOdlI3eC02QXBTY1ZFOUsxenZsanRhRHgtRlYyV1paNTZsM2FzbEg3cFU4a3hXSU82TzZ2NWNnWVBJWFVicUp5N2cxQTRlelNNZWVUUV9rZ2hZ?oc=5",
+      "source": "https://deeparrival.com/",
+      "pubDate": "2026-12-26T23:07:10Z",
+      "summary": "Jammu to Srinagar Highway Closed After Boulder Kills Four https://deeparrival.com/",
+      "tags": [
+        "Traffic"
+      ]
+    },
+    {
+      "title": "Inclement weather batters Jammu region; 4 killed as boulder crushes cab on NH-44 at Banihal - Daily Excelsior",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQM3JNZDgxMXZuSGFjUktoOGNSR3VpZHZMZzdpNGdkS1FJT0U0RXVBTF9tYXFXelphbEM2WDZ1eDhkS0I5YTU4SUQ5RTJQdnVROE9MNzBGbVBmTy15SFFGUTVyWEdjcHpxMmk4RFl4UHY2bFlaNUtiVUJlZmM2MFIxelpmQW9IQTJYaUswR3E3RHlVMGZadklwTHM5ZEpZbkJQaDUwRDM5RVplX2d2ekJrRkpwMFVqekNWYUZQRDdmQdIBwwFBVV95cUxPV0F6S1lPLTdQbjFHZVhUZi0wb3Q0OHRSOUZTNFRhZkNCSGstRkQ0Ni0xMENtLXN4ZzZhdENTV2ZjbHZPX2wwNVlKM01GYjBXd0Mwd0FCTnVvTmlZbjAtX0dkZ1Q4WUVCNHVXQTRFb2g4cE9BU0x6U1g3bmE4Tk90MjhxLUh4T1gzWExsZW1BNk5HcE5RX1RCMkxUVENDWU5mMWF3MmdPYTBCa19neUFFSnFRaVRJa1R0VjUyXzJrLXJTbWs?oc=5",
+      "source": "Daily Excelsior",
+      "pubDate": "2026-12-26T23:02:36Z",
+      "summary": "Inclement weather batters Jammu region; 4 killed as boulder crushes cab on NH-44 at Banihal Daily Excelsior",
+      "tags": [
+        "NH-44",
+        "Weather"
+      ]
+    },
+    {
+      "title": "Nine Killed as Avalanches, Boulder Strike Wreak Havoc Across JK, Ladakh - Kashmir Convener",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaGxCTDZHWWFfRzE0MjZHQXloM3lhNW1oV2FXNFVwa1lrdFcyYnhnMWlTempiWldBcXNyTUJSTUJ2ZVJmTVVEVG9XT2d2bmt0eUduLU84T2tHRVBwbW1tN0dwanlmZ0dyNWhjY1BySl9lRHFDZWFwRjdPNEZZdzIzMGIwaG5EdXpPdzJXRktVSXNFNTNuYjZDNGdmYXdxaHM?oc=5",
+      "source": "Kashmir Convener",
+      "pubDate": "2026-12-26T17:53:17Z",
+      "summary": "Nine Killed as Avalanches, Boulder Strike Wreak Havoc Across JK, Ladakh Kashmir Convener",
+      "tags": [
+        "Weather"
+      ]
+    },
+    {
+      "title": "Four Killed, Four Injured as Shooting Stones Hit Vehicle on NH-44 - Border News Mirror",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT21UNDVzVnQxTllQZU9TVlUwX3FBdGlUWlc5NXNHMlBtejZqcmhhSUNJSmllV0R4NFRia3pGQ2FlR0hLN2NTcFozYmhQaDBEZUpENTU5Q1R2Vy1vR1dfSnJZQnFkeHQyNXRwOFA0UE5fR29wNXZFTFJpUEhwYjVVZzZ2ZUxWVVVJRWMwVFZhYTR2NVpKNDVoY0k4ZjNLdw?oc=5",
+      "source": "Border News Mirror",
+      "pubDate": "2026-12-26T10:53:55Z",
+      "summary": "Four Killed, Four Injured as Shooting Stones Hit Vehicle on NH-44 Border News Mirror",
+      "tags": [
+        "NH-44",
+        "Traffic"
+      ]
+    },
+    {
+      "title": "Nine Dead as Relentless Snowfall and Heavy Rains Batter Jammu Kashmir, Ladakh - Kashmir Life",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcHZFWndZS0p3MkJEVWwxMmVOZzlWVmU5V1lYTUgxLVo5QW1PaXowZkFjQnBURm1RanFvZE1waE94eUtQSmQzQUxXUkJwcHk0SjJrZjVVRmxxSlBIVUVWTktfVUhvbGV6ZWVqWlhEOTcxRXNDX2JReUpxYWVZVjl2RzI4eG1nOUYyenVkbDhjRGEwdW5iLUFpNDZ2MEdINWo5MDZiZTB6N29EU01Z?oc=5",
+      "source": "Kashmir Life",
+      "pubDate": "2026-12-26T10:50:45Z",
+      "summary": "Nine Dead as Relentless Snowfall and Heavy Rains Batter Jammu Kashmir, Ladakh Kashmir Life",
+      "tags": [
+        "Weather"
+      ]
+    },
+    {
+      "title": "Seven dead in Jammu & Kashmir, two killed in Ladakh as heavy snowfall triggers avalanches - Telegraph India",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMnhHbTQxdGVhSG92LVIxMmNQUFlPdGltcmFJcjlCOWtZU3M4NWxBTUw2UGxQRnhLanliYUZpdzQ3ek80WV8xZzJmVzZ6Q2Q2bE9pbXJyRk1MbWhwYVZkQlFES1pTcmpRMUo0bE5wZ2VPcjkyWE11X0NWZ3pLMEltczFmSDhmZ3h2U25wdElEbmVJZTJQbEhCbEZMS0M3NEY0dXc5T3F2dl8zbk9SLWNhamJLdkxyRGp0M0RsOWJ6aWpFLXlYS25hdGZzSWdhZy03UU1VTdIB2gFBVV95cUxQM2trc1RVbEFyNDF6Xy1NS2w0YjdibDBhbU9ubE10TjJjLTVXMGZpTGxyeFk2VjByYjh6MFY1UkRnVW0xT0VxMmdxM3ZiOVVWSFpoUXl0WDdvNVhOR0N6bkV3TWltT3pCa1FfeU5vaHdzcnhvcGs2b0xneUI2Y2lwM2J5MGxrWk4xWEd3NEJKN1RfMDhQb09QOWJRTWxpMnBEQ1h1b1dyRzEzaVpZNGdaZFBtRjFuRTMwUHhPTDdhcnlwTTZJcWZzZkNUdndxWUJTcUVVSTZVTERsdw?oc=5",
+      "source": "Telegraph India",
+      "pubDate": "2026-12-26T08:23:46Z",
+      "summary": "Seven dead in Jammu & Kashmir, two killed in Ladakh as heavy snowfall triggers avalanches Telegraph India",
+      "tags": [
+        "Weather"
+      ]
+    },
+    {
+      "title": "Rain, snow lash Ramban; NH-44 closed - Greater Kashmir",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYWl2YWF6VjduS3ZFanFqV1kybWxudUFFMHhDUVRKYk9jOVdRXzRkbEc0Zkg4ZHBVZXBHTHNhTmh2RXl0V2YxTHZ5eDdXSUNxZTNOYVBaQnEwYUJYVGpFVlMyYjd2d3d3YWRaYWFTenJxazlxM1VmTVZrenoyLXRJS2V5NGtWMlHSAYwBQVVfeXFMTUJvelczMUJRNUhvajRkMVFKMC1GTkNqRUJWY1hJLXZUUGE2b0tGMDRtMWxjRVR4SVdZVUNKNXF6Vl8ycVJVdkY2TmxrSW1ldk5lWTZzLUlTbTAxMERxOXoyRGZTb0pJbFROS1V1eGZiUE1tOW5pWUN6WTZhdUFYQlVUbVZubm1QYnVtVlE?oc=5",
+      "source": "Greater Kashmir",
+      "pubDate": "2026-12-26T06:49:59Z",
+      "summary": "Rain, snow lash Ramban; NH-44 closed Greater Kashmir",
+      "tags": [
+        "NH-44",
+        "Weather"
+      ]
+    },
+    {
+      "title": "Jammu-Srinagar Highway Tragedy: Four Odisha Tourists Killed… - theopenpress.in",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMEJWVDVpaDBDQ3hrUnZyQ1N3SXBiSGdGZEVyQ1hEbk9MRWY3MnlWTUk4OFRZWGRSTEkwR3FDa0dJN0xVY0Jzd0k4ZmVFZmpNVVFsTkJ6WVE3QXJDREZxYmRReWFFMWJ1WkRsMDhKYjEyQUJvOGFvdW0yeGhkODhfdzNSdEVuck1oRTF4WVJlUFo?oc=5",
+      "source": "theopenpress.in",
+      "pubDate": "2026-12-26T05:38:00Z",
+      "summary": "Jammu-Srinagar Highway Tragedy: Four Odisha Tourists Killed… theopenpress.in",
+      "tags": [
+        "NH-44"
+      ]
+    },
+    {
+      "title": "LG Manoj Sinha expresses anguish over Ramban accident, directs best medical care for injured - Greater Kashmir",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcnJMN0REWkRZejhoQ2JjMDdWbDRSOW9rYUpxMGdCRm5RSVRaNWlndm1JOFpsS2t3YklaeE5RLUNObWxrb21ZYXZ5YVd1NHhmQ2NKYXJpM1MzYlppYnlZR0o0cmt2SDVqNFZSMGVpYm1NX3A2a1ltcDdRQTA2MmJyOC1kTEozZ0hDNkh6NnYtd2Q5S2tMdzBEVVRiWHF4b0ZlbkNJUW8ySlBFRno4WTd4aFBVNmM2dVNuZWg1X2RNQWg3ZGhpYVNTQk1oaDNHdmwwOWs1SFVqb2t2cHpIX3fSAeMBQVVfeXFMT25aUWhDaUdCZlBwRS05ZXJ2MlJkaGxrWGtpcXlJRk5NY0J0V1J0clBfZU1lUGN0WU04T0NldzlGVHRtTDVhUTFLcGw3aFU1bUJqQzlWRFJEX1dMSlF4b1dKOF9ITGxEZkZJd2ZpMmNSb2FGQTkxSl9QV1JjMW5FY2J4TGNKTHBkZm5WNmZiUV93bkJVWDZsM05McEhSdzZLNzNVZmhSRUwyZTY1NEh6NUk5OVQ4clpaek1QTVFfelBSemRsNVd1SHczd2p3bEtIZk95ZlllV0EtaWdwZFlEbEUwMnc?oc=5",
+      "source": "Greater Kashmir",
+      "pubDate": "2026-12-26T05:03:31Z",
+      "summary": "LG Manoj Sinha expresses anguish over Ramban accident, directs best medical care for injured Greater Kashmir",
+      "tags": [
+        "NH-44"
+      ]
+    },
+    {
+      "title": "Heavy Snowfall Brings Kashmir to a Standstill: Flights, Trains Cancelled, Highway Shut - Dynamite News",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcm1NUDRmVkJncXY4alZQa1pkTHktZ2pFV0VOQjBmNEoyNkc4TmhPRG5sZy1JNDkySG43Y0VLdWdmV1dtbUtwTTBucmpObXV5OEpqa0l4TUlzMGJwbHdQTjJrd0NJMEIzLUxFODJTUnVjSUZCY1ZibGNmMEprbHdvOFh4ZjFrZC10c1MyZndNWkpXa3h2WGdZcm9hVHdFR1RfRWJUNEZoMHU3dGtiV0tJcWItM0NiNm41YVRYU1BR0gHDAUFVX3lxTE9pMXFaRDFJd21Yd3hHbEZWWUxSZFlLMEdkUkJzcFIxVW1ldjR3c1FsVVFyaURLSG1TdUhMMnlOUHFKMkQ1aUM1YlQ3UTNNMEV3bFlSa3dfU3I5TjlsOGtmd3pSSEpqZ05udW9xZVluTjg1VlJuM05EWmFtZ2RReS01TmlpS19YeUxvZkpoZjRYSkVyVU41Mk9heUFYTm1oQUExS3VrUXhKYWtLNG5ZS1IwWDFxRTNTWkUxYkdOZEpQN2Vydw?oc=5",
+      "source": "Dynamite News",
+      "pubDate": "2026-12-26T04:59:42Z",
+      "summary": "Heavy Snowfall Brings Kashmir to a Standstill: Flights, Trains Cancelled, Highway Shut Dynamite News",
+      "tags": [
+        "Weather"
+      ]
+    },
+    {
+      "title": "9 killed as heavy snowfall triggers avalanches, landslides across J&K, Ladakh - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaXNKNWNBVUdydHVlVmkyQUo3WUJqbkQ0bU9CUG1xSC1hYXhCUnI5bTB6cFZ1LTE0dUdTbmM4b2FfV0tjU1FqeU5RMExRam5DdjY5eTlRbklIcHR3eWYtb2xtQ2d3YWpEZXhSWU1UU1Jldkp5UnBDOWtYNm9hcG5JaVd1ZmEteDhkQ3MwZ0JVS3JkQnNsYm9pTDlEMEJaOFZjNTI0c3JiVXpjeHdnMVpoX1V2dE4xUEFqXzViZndIbXdSNnpUVHZiTE00SU5yWTFFd0Q40gHYAUFVX3lxTE42TnBfUVFJRXJwc3U4bXUweEZtMnlNTUdTMktRX2p6eFNmVVd0YVg2ZzhIcm5sb2xjY3l1MWFnR2dUOEc0SXh4MU13T1FwZGVGOW5HZHdTM09TWlpIUHR4VjA2OHpZSVRCbkItVTktbWl1TE1vTWU5cWYwbEdqN2hnYm9taXB1TXhRVEE1ZEZTbWZVWHJWeE4xalBVdUoxTVVCckU1a1NGSDhoMUQ1aTJVR0pLRGhhOHJHQndUSnhZb241Z016VXJEb3hmZ3VrRzIzN1VWZnFEMg?oc=5",
+      "source": "The Times of India",
+      "pubDate": "2026-12-26T02:28:00Z",
+      "summary": "9 killed as heavy snowfall triggers avalanches, landslides across J&K, Ladakh The Times of India",
+      "tags": [
         "Weather",
         "Traffic"
       ]
