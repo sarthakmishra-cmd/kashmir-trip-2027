@@ -1,276 +1,266 @@
 {
-  "updatedAt": "2026-12-31T14:33:22.118891Z",
-  "updatedAtIST": "31 Dec 2026, 08:03 PM IST",
+  "updatedAt": "2026-12-31T16:35:44.808711Z",
+  "updatedAtIST": "31 Dec 2026, 10:05 PM IST",
   "sources": [
     "Greater Kashmir",
     "Daily Excelsior",
     "Google News (J&K Roads)"
   ],
   "fetchErrors": [
-    "Greater Kashmir: HTTP Error 404: Not Found",
     "Daily Excelsior: HTTP Error 403: Forbidden"
   ],
   "items": [
     {
-      "title": "In Photos: J-K highway remains closed as BRO teams clear heavy snowfall - Mid-Day",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNYWtYcU5kRWFBdGpReVV6M2tpQjZUUmxYUXlXMTdpbzQ1akQxZm5ZQnh2OERDNzVPcHVZTmpJbm1PS0poajFUanhMRzdZLU8xVmQ4ZXp3VElJdW82OEJPb0JBeVFDRGZwWDdtMlNIZ0lXRWYzSm90TndrbmQzYW5JZl8zVGRuTXNKdzdaY2Vob3RaRDltUEZ4c0ZiV1pJcU9mRVBFVzNtb2k3U2JKdGN2M0sxbUNUVVRpQWp3cDNWTmQyM1Vuc2ZGMHRtWEI1OVNUOThBSVFaeWhfdjJLLUoycTYyVURRMGhq?oc=5",
-      "source": "Mid-Day",
-      "pubDate": "2026-12-29T05:38:00Z",
-      "summary": "In Photos: J-K highway remains closed as BRO teams clear heavy snowfall Mid-Day",
+      "title": "New Year rush leaves tourists stranded in 5-km traffic jam in Pahalgam",
+      "link": "https://www.greaterkashmir.com/videos/new-year-rush-leaves-tourists-stranded-in-5-km-traffic-jam-in-pahalgam-12972614",
+      "source": "Greater Kashmir",
+      "pubDate": "2026-12-31T16:29:39Z",
+      "summary": "",
+      "tags": [
+        "Traffic"
+      ]
+    },
+    {
+      "title": "Sakina Itoo says medical teams across Kashmir hospitals put on alert after Gurez avalanche",
+      "link": "https://www.greaterkashmir.com/videos/sakina-itoo-says-medical-teams-across-kashmir-hospitals-put-on-alert-after-gurez-avalanche-12972425",
+      "source": "Greater Kashmir",
+      "pubDate": "2026-12-31T15:54:47Z",
+      "summary": "",
       "tags": [
         "Weather"
       ]
     },
     {
-      "title": "Vaishno Devi Yatra: Registration Starts Again After One-Day Stop; Jammu-Srinagar Highway Still Closed - Udaipur Kiran",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPelNKMlFaN0d5eC1RMGpudFNnamZnUkFIbm9vS05WeC1XQ2hUUEpzTFVUNWE4bFl5QkxweERxOGNUMUNzRnRheGRnNWEycFVGb0tsdUtGMG9XOGFzRjNpRnAzZ1lUc2lzWXlTNkZ6WGpZQXBmM0ROallNdWotdzg0ajlCTnN1dkRUY25wNXpLdTNqekhMXy03dTl5OFB4dw?oc=5",
-      "source": "Udaipur Kiran",
-      "pubDate": "2026-12-29T05:36:00Z",
-      "summary": "Vaishno Devi Yatra: Registration Starts Again After One-Day Stop; Jammu-Srinagar Highway Still Closed Udaipur Kiran",
+      "title": "Red alert in Baramulla as avalanche danger reaches Level 4; movement restricted above 2,200 metres",
+      "link": "https://www.greaterkashmir.com/kashmir/red-alert-in-baramulla-as-avalanche-danger-reaches-level-4-movement-restricted-above-2200-metres-12972408",
+      "source": "Greater Kashmir",
+      "pubDate": "2026-12-31T15:50:04Z",
+      "summary": "Baramulla, Dec 31: The District Disaster Management Authority (DDMA), Baramulla, on Thursday imposed sweeping restrictions on movement in avalanche-prone areas after the Defence Geoinformatics Research Establishment (DGR",
       "tags": [
-        "NH-44"
+        "Weather"
       ]
     },
     {
-      "title": "11 landslide-hit spots delay NH-44 reopening: Itoo - Daily Excelsior",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ2ZJbFhPU1FlTFdPMU1YMUhvX0ltc2NPTHpyV2FtMjJ4bGl3OTlXQi1jYlpUbFg1Wkx5aDR4VHZfcW9aanN4SDJkeFRnR3NhbGktNkRqa0ZORjF0OTMwbmtvdmlmQlRqemtISzlDbjBXRjRwalV5NDdFdFo0QTNsMUR0dGF3Qlht0gGMAUFVX3lxTE42VGVsczFqZmFZdHBULWxrSXl3WTRqVm5acTlpZ2oyZWpnS0c4c3JBdXZhaVE0SGJ2b280SnpEcmRfSFF4eUpFN2xJWmNOTXFqdjF2LVZOZlZXTnBXdVluYURoMDFhZFVxLXhWWkUxS195TERRSFVlZGVkTWM4V3BDNGtsdENFbGFsV2lO?oc=5",
-      "source": "Daily Excelsior",
-      "pubDate": "2026-12-28T23:28:21Z",
-      "summary": "11 landslide-hit spots delay NH-44 reopening: Itoo Daily Excelsior",
+      "title": "Gurez avalanche: SKIMS constitutes three specialised teams to ensure prompt medical response",
+      "link": "https://www.greaterkashmir.com/kashmir/gurez-avalanche-skims-constitutes-three-specialised-teams-to-ensure-prompt-medical-response-12972335",
+      "source": "Greater Kashmir",
+      "pubDate": "2026-12-31T15:32:43Z",
+      "summary": "Srinagar, Dec 31: Expressing deep grief and dismay over the tragic avalanche in Gurez, Director SKIMS & EOSG, Prof. M. Ashraf Ganie, conveyed his heartfelt condolences over the loss of precious lives and expressed solida",
       "tags": [
-        "NH-44",
-        "Traffic"
+        "Weather"
       ]
     },
     {
-      "title": "Ramban: Landslides, Shooting Stones Keep Jammu-Srinagar NH-44 Shut For Third Day | Videos - Hindustan Times",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZEpiMk9KSDlWTmhJbUZtSWpud1ItN0tjTWUwYjlGR3NqTUFlREVfVGZ1UXQtM1FoUmR6a3NTRlhhNUVRQ1pHT0ZRbjhyTkU4WWtOaXpBRkVVQlJ6UTVtbWlTb2FQcjNLVlFYUzRNajJTMmZ0UDRPWnJDY3M1MGQ1dm5QOURiZ3k4bGpHUVo2ekJMUXo2MWh4UW5tNzJsOE5sTWlJR1p0UllYLXlBaWo3azJhSnItWkhuZTdyeUtQSWlwelNQems2TDF5WkFKZnpQbFh30gHYAUFVX3lxTFBfTTdNcWMya2Etek9pRHo4cmFTcWtiWVRTYU5WcjlmNHlRcTBjbGhYZ0ZRNFNvYm5tTjRTaEVhS29KOE8xY3VOOGVCWGxwQVFJS3NFZTdZS3JUdVgzNWdhOGtkTnN6c0RnSVEwNGZUOTZMdEFUelVYalQyclBjWldsWFpTVjR0ZERFZS1xd0s5ejZJYjNZcFMyT2V4bllwYzRucGVHWkI3Wko1YTBOcm9QSlB1WjgyUGc3RG9Ka01RUnBsWS1FeDROcU5JMjc5c1ptcmt3UWtqQg?oc=5",
-      "source": "Hindustan Times",
-      "pubDate": "2026-12-28T18:12:07Z",
-      "summary": "Ramban: Landslides, Shooting Stones Keep Jammu-Srinagar NH-44 Shut For Third Day | Videos Hindustan Times",
+      "title": "76 families evacuated past few days from avalanche-prone areas of Gurez to safer locations: Police",
+      "link": "https://www.greaterkashmir.com/kashmir/76-families-evacuated-past-few-days-from-avalanche-prone-areas-of-gurez-to-safer-locations-police-12972300",
+      "source": "Greater Kashmir",
+      "pubDate": "2026-12-31T15:20:19Z",
+      "summary": "Srinagar, Dec 31: Police on Thursday said 76 families have been evacuated from avalanche-prone areas of Gurez to safer locations during rescue and evacuation operations conducted over the last few days amid heavy snowfal",
       "tags": [
-        "NH-44",
-        "Traffic"
+        "Weather"
       ]
     },
     {
-      "title": "Traffic Advisory Issued as Jammu–Srinagar Highway Partially Reopens - Kashmir Life",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ252bDg0cFJtY1hDNlRjSk9fd0YtSkdKaEJQalY2enFJY1JFc3Q4NEtNRml0UkdwQzBXYWVDUDYzRjNRQ2M2enlXZTdxUEduN1lPZDdBbWo0QVFKdkNvU1hJbEdxajRvcllrSzdqN0hOcnQ0WjlKcDlpTnVvMWYteVpEQ2RNSkp5T2V2NmJOUDl2SzFGNUNTeERVbzZYZWNK?oc=5",
-      "source": "Kashmir Life",
-      "pubDate": "2026-12-28T18:11:20Z",
-      "summary": "Traffic Advisory Issued as Jammu–Srinagar Highway Partially Reopens Kashmir Life",
+      "title": "IAF Evacuates 67 Stranded Passengers from Gurez Amid Challenging Weather",
+      "link": "https://www.greaterkashmir.com/videos/iaf-evacuates-67-stranded-passengers-from-gurez-amid-challenging-weather-12972285",
+      "source": "Greater Kashmir",
+      "pubDate": "2026-12-31T15:13:23Z",
+      "summary": "",
       "tags": [
-        "Traffic"
-      ]
-    },
-    {
-      "title": "Jammu-Srinagar Highway Partially Restored For LMVs - Kashmir Observer",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORm50Z1prdUVPWExTeFpITjlrRVk2YkxDYzZVd2VmNkJwcUhXZG9UNW1TSk9HaFQ4XzJFUkdYMFlNRDFiNEUtQVhvMUh5MERQc1pvSnRhZllKcExjNTQ1ZGdvZDVrOG05TmJjUnN0djVVRkttWVpQNnJzY3ZUekE4bF9MUjRPZ2Jna1RMWkowN19EcjhIeGItVFI1NEFLSVlqRXo4RWlYdXY2UWx5SWpiNFp1VHJzSnVIbnVuUWdhc0wzc0VGMG9YNDVpRQ?oc=5",
-      "source": "Kashmir Observer",
-      "pubDate": "2026-12-28T17:57:27Z",
-      "summary": "Jammu-Srinagar Highway Partially Restored For LMVs Kashmir Observer",
-      "tags": [
-        "NH-44"
-      ]
-    },
-    {
-      "title": "NH-44 partially restored, two-way light vehicle traffic allowed from Tuesday - KNS – Kashmir News Service",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaVZBYkhFNGxraDNRMXExZGVtRlk0RWdnOUFRdGhkVmVEQVRac1FVZTB6WkM1UmNpR2xtRXY2aW1Yby10TGxWTGczcExrNEdKRVB1XzJFNFNTaGJlYTlBX3VINk1sWXBMbU9oTDJwemhwRnhFOXhVNzVSeG1TcHJ0VkNuWThJU2NmeXBqRWdZdU5OSExTVDdJVkJqajIwcUIxTTRpVXNlN1ZxRlEwWFlN?oc=5",
-      "source": "KNS – Kashmir News Service",
-      "pubDate": "2026-12-28T16:32:09Z",
-      "summary": "NH-44 partially restored, two-way light vehicle traffic allowed from Tuesday KNS – Kashmir News Service",
-      "tags": [
-        "NH-44"
-      ]
-    },
-    {
-      "title": "Jammu-Srinagar National Highway Closed Due to Heavy Snow and Landslides - Asianet Newsable",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOT25QZ3lEUVdBM2FGOEViV1hRSklNb3NMVkxxODlxV0dDSlZ2bmhqNVJRcGZqSjAxaVd6NGI2Z2ZwV3VGVzZ4aTFmU2lVaGh6R2VKcjZpWmJ2dnVuZmVMWjRiWHgySkxzdi1janVkWS12TlFibm1EblZ1V2VTWVl3Wm45NzMzcFVmUVJZanlrdkluZk9FT0FsbjlaMDdIemxONG1seklRUE50eXVQX00wblBkRnhUemVkeVRBemE2ajR5SDd3dFRtdHRB0gHPAUFVX3lxTFBlT19PY3JpdVRFSzU0NVY4Y3N2am9OWmRnWFZrM0pXT25CcXdzandXTlI3V0l6MG9rbVU4ejdXLVplYzRETnpPRWd4eU5hbFd5MGszUFBOTEYxUXQ4M2ZEeVhPdzVUYmY0VlpKbjZJUllheVZ2SVEwWnVUS3VpZVBoZFhQbVRBb2dSQ2xaMGFydE9RWkk0UTBkdTlvSE84OHRmNUp3NVR5bGdCYkpfUzcyVEk0U0xDMHJTdGw0QnJWTGU1bllNZzY0b0ZDTWNfMA?oc=5",
-      "source": "Asianet Newsable",
-      "pubDate": "2026-12-28T16:00:11Z",
-      "summary": "Jammu-Srinagar National Highway Closed Due to Heavy Snow and Landslides Asianet Newsable",
-      "tags": [
-        "NH-44",
         "Weather",
         "Traffic"
       ]
     },
     {
-      "title": "Heavy snowfall closes NH-44 in Jammu; special trains arranged - The News Mill",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNN1hhTzk2ZmRYbERQelZMaUxlRGZUZGx0bDY5NUN3dUo0Zk42LVc0UEVFQVRXQUh6dDJSVHhuam9ycHBVMW9Rek84eWhyZW9pc2c5eWFqQkpRQ3Y2bERRX21YQnV0RWZiN3RTTlVqVGZXbkRYR29FU1hvZG45OWtyUzBCVlcxc0JuUHphcVVQRENiM1d3clhvQQ?oc=5",
-      "source": "The News Mill",
-      "pubDate": "2026-12-28T15:27:45Z",
-      "summary": "Heavy snowfall closes NH-44 in Jammu; special trains arranged The News Mill",
-      "tags": [
-        "NH-44",
-        "Weather"
-      ]
-    },
-    {
-      "title": "Jammu-Srinagar National Highway reopened for traffic after four days’ closure - Kashmir Independent Media Service",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUkRpRUxMNHRkMVZRRmdlSmFxZGFDeWwyUGVTc2UxTkVQR0xxcFFjb3U3N2E5UVloVk13QzNsSzdieXlUeDFuYnhaZHVoYWYzZVBjdEhfa1NGMjlvMXpLTm5XUGlRSkp2ODZTTmRnc2hCZG4wemVEUnhaVTNTODZ0dWZZTEk2eGtwSFo2MDBfQlh0MkEtWjBwNVVGSklCdW5tTVp3?oc=5",
-      "source": "Kashmir Independent Media Service",
-      "pubDate": "2026-12-28T14:41:09Z",
-      "summary": "Jammu-Srinagar National Highway reopened for traffic after four days’ closure Kashmir Independent Media Service",
-      "tags": [
-        "NH-44",
-        "Traffic"
-      ]
-    },
-    {
-      "title": "Kashmir snowfall: 11 dead, seven missing as avalanches hit Gurez - Down To Earth",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTHNpYmhIYnVDVmZtMzlwcEtFdFJ2akxmX2xGN2tYM1NWVkhoX1VtZmZybmV5bjFrcDA3dmZ4V0d6TG5COTBPbFh4OWM1ay1jenZzU3ZNdXowdnVRSnUzbko2RkR2a1NxSndSODJQcm03SmNYR1FWX1Q2QjhHMUNOb2RxWTh5cG44Zzl1LVNjUUxCTi1Qd2tVMkRGaGU4bkRNdFVzQWhEanZhbm9p0gG6AUFVX3lxTE1xUEIwOFVqNjdlcmlXbm9DeW0xNjhsR2JxbWRBUkpHSXZhaUdsLUE4R0hoOWJCMWxwN19JSU9kcnBIeVE4aERIT09CbWNONjJZM2xQc2VUaFh3NHg0ejZ5akVFdzZabUZoTzdiell0SGNIUmdpd0dTRjFxQTdFZ0R5TW5teUxheklWRzJLRk1xMFhNMWRFWjZka0xUUnBPOHF5LWNoOXZpZW5TeGZTRWF5cUJNcjhkLVlqQQ?oc=5",
-      "source": "Down To Earth",
-      "pubDate": "2026-12-28T12:48:21Z",
-      "summary": "Kashmir snowfall: 11 dead, seven missing as avalanches hit Gurez Down To Earth",
+      "title": "Gurez avalanche tragedy: Naeem Akhtar expresses solidarity with affected families, urges swift rescue operations",
+      "link": "https://www.greaterkashmir.com/kashmir/gurez-avalanche-tragedy-naeem-akhtar-expresses-solidarity-with-affected-families-urges-swift-rescue-operations-12972271",
+      "source": "Greater Kashmir",
+      "pubDate": "2026-12-31T15:10:49Z",
+      "summary": "Srinagar, Dec 31: Former Minister and senior Peoples Democratic Party (PDP) leader Naeem Akhtar has termed the devastating avalanche in Gurez and Tulail a major disaster, expressing deep concern over the loss of lives an",
       "tags": [
         "Weather"
       ]
     },
     {
-      "title": "DC oversees road restoration operations in Ramban - 5 Dariya News",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSEhZcXllWEYyTlhnQ21xS2poUURTWjRjLVVsQ3p6V0w3YWxVSFJJR0NFX2xCa09wb2JGa3JlRUpxODlvS2JnWmY2N3V3ekZKTkxhU3hTN3BYOHg4MlA5ODVmcGZCNEo0Q25BZzRDVUpsYmhnZ3dGUWlLaVBkR01DMGJXZzFTcWdCelRmMmpkYkI2d0XSAZIBQVVfeXFMUHh3Ykh6Y3EzZnljWlhzUW5maE9oVExfalIxTGZFcF9EZjQ0TXdQWVVYbmRybGpnM0h0anROV3NNaVpVb1NEUk5jSnNRaVgxX2NTRjYzQmUxaDZGMnR0NUxaS0EwSC1UQVYta093VjBIalh5eHM0aVVWd1dCcGJ6NzB0WkxJdUMxN3ExNU92Nzc2Mnc?oc=5",
-      "source": "5 Dariya News",
-      "pubDate": "2026-12-28T08:52:44Z",
-      "summary": "DC oversees road restoration operations in Ramban 5 Dariya News",
+      "title": "J&K Police evacuate 76 families from avalanche-prone areas in Gurez",
+      "link": "https://www.greaterkashmir.com/videos/jk-police-evacuate-76-families-from-avalanche-prone-areas-in-gurez-12972267",
+      "source": "Greater Kashmir",
+      "pubDate": "2026-12-31T15:08:13Z",
+      "summary": "",
+      "tags": [
+        "Weather"
+      ]
+    },
+    {
+      "title": "Sakeena Itoo, Nasir Wani Reach Bandipora to Review Gurez Avalanche Rescue Operations",
+      "link": "https://www.greaterkashmir.com/videos/sakeena-itoo-nasir-wani-reach-bandipora-to-review-gurez-avalanche-rescue-operations-12972259",
+      "source": "Greater Kashmir",
+      "pubDate": "2026-12-31T15:06:47Z",
+      "summary": "",
+      "tags": [
+        "Weather"
+      ]
+    },
+    {
+      "title": "GOC Northern Command takes stock of post snowfall rescue and relief operations in Kashmir",
+      "link": "https://www.greaterkashmir.com/kashmir/goc-northern-command-takes-stock-of-post-snowfall-rescue-and-relief-operations-in-kashmir-12972107",
+      "source": "Greater Kashmir",
+      "pubDate": "2026-12-31T14:38:13Z",
+      "summary": "Srinagar, Dec 31: General Officer Commanding (GOC) Northern Command, Lt Gen Pratik Sharma today visited Chinar Corps headquarter and Kupwara sector to take stock of post snowfall rescue and relief operations in Kashmir V",
+      "tags": [
+        "Weather"
+      ]
+    },
+    {
+      "title": "Baglihar Hydroelectric Project declared prohibited zone, restrictions imposed Under Section 163 BNSS",
+      "link": "https://www.greaterkashmir.com/chenab-valley/baglihar-hydroelectric-project-declared-prohibited-zone-restrictions-imposed-under-section-163-bnss-12971915",
+      "source": "Greater Kashmir",
+      "pubDate": "2026-12-31T14:03:27Z",
+      "summary": "Ramban, Dec 31: The District Magistrate Ramban, Mohammad Alyas Khan (JKAS), has declared the entire 900 MW Baglihar Hydroelectric Project at Chanderkote a Prohibited Zone, imposing restrictions on the entry and movement ",
       "tags": [
         "NH-44"
       ]
     },
     {
-      "title": "Record Rainfall, Heavy Snowfall Disrupt Life Across Kashmir and Ladakh; Power Supply Hit, Highways Closed - Hindusthan Samachar English",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZmlpODZxNlBianZjZjBwNzg4UnJCN0ljakJhZlpGUFZKWW84MVY2V1JwSUlqQ1d0WjFLLVlhZmd0VjV6bnZxd3AxTURVQ2lOYTNZSGREdjJLV2tjSVc5Q0lHdWlIT2UwZGZvZlFZQTRvVHlxV0k0MnZlM2tmWkZEVDdyc183UFB3?oc=5",
-      "source": "Hindusthan Samachar English",
-      "pubDate": "2026-12-27T05:51:01Z",
-      "summary": "Record Rainfall, Heavy Snowfall Disrupt Life Across Kashmir and Ladakh; Power Supply Hit, Highways Closed Hindusthan Samachar English",
+      "title": "Tourist Disappointed Over No New Year Celebrations in Gulmarg, Stands in Solidarity With Kashmir",
+      "link": "https://www.greaterkashmir.com/videos/tourist-disappointed-over-no-new-year-celebrations-in-gulmarg-stands-in-solidarity-with-kashmir-12971847",
+      "source": "Greater Kashmir",
+      "pubDate": "2026-12-31T13:45:46Z",
+      "summary": "",
+      "tags": [
+        "Gulmarg"
+      ]
+    },
+    {
+      "title": "Altaf Bukhari expresses grief over loss of lives in Gurez avalanche",
+      "link": "https://www.greaterkashmir.com/kashmir/altaf-bukhari-expresses-grief-over-loss-of-lives-in-gurez-avalanche-12971781",
+      "source": "Greater Kashmir",
+      "pubDate": "2026-12-31T13:36:35Z",
+      "summary": "Srinagar, Dec 31: Apni Party President Syed Mohammad Altaf Bukhari on Thursday expressed profound grief over the loss of lives in the devastating avalanche in Gurez Valley, saying that the tragedy has turned the last day",
       "tags": [
         "Weather"
       ]
     },
     {
-      "title": "Jawahar Tunnel road closed after fresh snowfall; BRO launches snow-clearance operation, NH-44 remains shut for third day - Greater Kashmir",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPWmVRNjlja25oekhzZ3BQeDN0WEVYdE5mZUpjdG9ENU16QmZtLXplRGFUOXFUWWwwbktBMUNPWDhDbFp1akpFV1drTk5idF9XSU9rSzliMkpIY0pUY1Z1TGxPd3MtMXY5bkYydjU1Yl8yUEFTd01pRnktSGV5ZDdOSlE4T0JpM2RfNlRienZVdHllTzhLcGJpMkF5QXlzT19KakFPOEFhQjVPTXVuTGo2RFFTcV9HQ1h2VXJoMlo1UGktYmE5UGFBUXpBeHN1MTZ5Wk12WmpfRXMtQWlwUERYdVRKbXBOOG9fQTMwNC1pdnpadXdzdnhpQWxhdzBsWU1DNXfSAYcCQVVfeXFMTkRmaEVLTDlxNVF0djZUbHBhRmRRYWR1ZmpPclhyZzYxM0NGek1KdXNZbDdyWEJ5RGtqdUNsWldrUk51V0I0WnhfZld0TzRNYUJHOHc1QVdqa2dZYm1HMGY5Y1RtNmtCN28wOFJ5RkZ3R1otZ1MwVUozNVVTSlBSSFBYQVNFbUlyYko1OEZuQ1EwbEhMaEs1M1phdXEyc2w0Z3JlNGlmV0IyNUwtR2ttaHBxN0gzZXNBVHZheDRBbjBWNmFrSmFrR3ZqWDByTzFsMGMtUXY5MkVNTlFJZ2pXejk5UXI2NGM4c3hIc3ZWZC1hQ0FrUUhqN1FmUGVZWlVqbGpoMlliYkU?oc=5",
+      "title": "Child rescued alive as 31 bodies recovered from Gurez avalanche site, 25 missing",
+      "link": "https://www.greaterkashmir.com/kashmir/child-rescued-alive-as-31-bodies-recovered-from-gurez-avalanche-site-12971238",
       "source": "Greater Kashmir",
-      "pubDate": "2026-12-27T04:30:33Z",
-      "summary": "Jawahar Tunnel road closed after fresh snowfall; BRO launches snow-clearance operation, NH-44 remains shut for third day Greater Kashmir",
+      "pubDate": "2026-12-31T12:32:58Z",
+      "summary": "Srinagar, Dec 31: A child identified as Suhail has been rescued alive from avalanche-hit G G Sheikh village in Tulail, Gurez, while 31 bodies have so far been retrieved and 25 people remain missing. According to the late",
       "tags": [
-        "NH-44",
+        "Weather"
+      ]
+    },
+    {
+      "title": "Centre stands firm with J&K people, will extend every possible help: Amit Shah tells Omar Abdullah",
+      "link": "https://www.greaterkashmir.com/national/centre-stands-firm-with-jk-people-will-extend-every-possible-help-amit-shah-tells-omar-abdullah-12970960",
+      "source": "Greater Kashmir",
+      "pubDate": "2026-12-31T11:52:43Z",
+      "summary": "Srinagar, Dec 31: Union Home Minister Amit Shah on Thursday met Chief Minister Omar Abdullah and took stock of the situation arising out of heavy snowfall and avalanche in Jammu and Kashmir. “Met J&K CM Omar Abdullah Ji ",
+      "tags": [
+        "Weather"
+      ]
+    },
+    {
+      "title": "Gurez, Tulail residents protest in Srinagar, seek urgent rescue and evacuation",
+      "link": "https://www.greaterkashmir.com/kashmir/gurez-tulail-residents-protest-in-srinagar-seek-urgent-rescue-and-evacuation-12970971",
+      "source": "Greater Kashmir",
+      "pubDate": "2026-12-31T11:52:43Z",
+      "summary": "Srinagar, Dec 31: Residents of avalanche-hit Tulail and Gurez areas staged a protest in Srinagar on Thursday, demanding urgent rescue operations and evacuation of people stranded in snowbound villages. The protesters exp",
+      "tags": [
         "Weather",
         "Traffic"
       ]
     },
     {
-      "title": "Jammu to Srinagar Highway Closed After Boulder Kills Four - https://deeparrival.com/",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZGV0cGRNOWRzRlpwNVR6bUp4ZjVBQkVndnR0Qks5S0hwWFl2S0NkVXBoRUR2ZlhZVHd2UlJEcE1IODQ0bHhOdlI3eC02QXBTY1ZFOUsxenZsanRhRHgtRlYyV1paNTZsM2FzbEg3cFU4a3hXSU82TzZ2NWNnWVBJWFVicUp5N2cxQTRlelNNZWVUUV9rZ2hZ?oc=5",
-      "source": "https://deeparrival.com/",
-      "pubDate": "2026-12-26T23:07:10Z",
-      "summary": "Jammu to Srinagar Highway Closed After Boulder Kills Four https://deeparrival.com/",
-      "tags": [
-        "Traffic"
-      ]
-    },
-    {
-      "title": "Inclement weather batters Jammu region; 4 killed as boulder crushes cab on NH-44 at Banihal - Daily Excelsior",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQM3JNZDgxMXZuSGFjUktoOGNSR3VpZHZMZzdpNGdkS1FJT0U0RXVBTF9tYXFXelphbEM2WDZ1eDhkS0I5YTU4SUQ5RTJQdnVROE9MNzBGbVBmTy15SFFGUTVyWEdjcHpxMmk4RFl4UHY2bFlaNUtiVUJlZmM2MFIxelpmQW9IQTJYaUswR3E3RHlVMGZadklwTHM5ZEpZbkJQaDUwRDM5RVplX2d2ekJrRkpwMFVqekNWYUZQRDdmQdIBwwFBVV95cUxPV0F6S1lPLTdQbjFHZVhUZi0wb3Q0OHRSOUZTNFRhZkNCSGstRkQ0Ni0xMENtLXN4ZzZhdENTV2ZjbHZPX2wwNVlKM01GYjBXd0Mwd0FCTnVvTmlZbjAtX0dkZ1Q4WUVCNHVXQTRFb2g4cE9BU0x6U1g3bmE4Tk90MjhxLUh4T1gzWExsZW1BNk5HcE5RX1RCMkxUVENDWU5mMWF3MmdPYTBCa19neUFFSnFRaVRJa1R0VjUyXzJrLXJTbWs?oc=5",
-      "source": "Daily Excelsior",
-      "pubDate": "2026-12-26T23:02:36Z",
-      "summary": "Inclement weather batters Jammu region; 4 killed as boulder crushes cab on NH-44 at Banihal Daily Excelsior",
-      "tags": [
-        "NH-44",
-        "Weather"
-      ]
-    },
-    {
-      "title": "Nine Killed as Avalanches, Boulder Strike Wreak Havoc Across JK, Ladakh - Kashmir Convener",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaGxCTDZHWWFfRzE0MjZHQXloM3lhNW1oV2FXNFVwa1lrdFcyYnhnMWlTempiWldBcXNyTUJSTUJ2ZVJmTVVEVG9XT2d2bmt0eUduLU84T2tHRVBwbW1tN0dwanlmZ0dyNWhjY1BySl9lRHFDZWFwRjdPNEZZdzIzMGIwaG5EdXpPdzJXRktVSXNFNTNuYjZDNGdmYXdxaHM?oc=5",
-      "source": "Kashmir Convener",
-      "pubDate": "2026-12-26T17:53:17Z",
-      "summary": "Nine Killed as Avalanches, Boulder Strike Wreak Havoc Across JK, Ladakh Kashmir Convener",
-      "tags": [
-        "Weather"
-      ]
-    },
-    {
-      "title": "Four Killed, Four Injured as Shooting Stones Hit Vehicle on NH-44 - Border News Mirror",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT21UNDVzVnQxTllQZU9TVlUwX3FBdGlUWlc5NXNHMlBtejZqcmhhSUNJSmllV0R4NFRia3pGQ2FlR0hLN2NTcFozYmhQaDBEZUpENTU5Q1R2Vy1vR1dfSnJZQnFkeHQyNXRwOFA0UE5fR29wNXZFTFJpUEhwYjVVZzZ2ZUxWVVVJRWMwVFZhYTR2NVpKNDVoY0k4ZjNLdw?oc=5",
-      "source": "Border News Mirror",
-      "pubDate": "2026-12-26T10:53:55Z",
-      "summary": "Four Killed, Four Injured as Shooting Stones Hit Vehicle on NH-44 Border News Mirror",
-      "tags": [
-        "NH-44",
-        "Traffic"
-      ]
-    },
-    {
-      "title": "Nine Dead as Relentless Snowfall and Heavy Rains Batter Jammu Kashmir, Ladakh - Kashmir Life",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcHZFWndZS0p3MkJEVWwxMmVOZzlWVmU5V1lYTUgxLVo5QW1PaXowZkFjQnBURm1RanFvZE1waE94eUtQSmQzQUxXUkJwcHk0SjJrZjVVRmxxSlBIVUVWTktfVUhvbGV6ZWVqWlhEOTcxRXNDX2JReUpxYWVZVjl2RzI4eG1nOUYyenVkbDhjRGEwdW5iLUFpNDZ2MEdINWo5MDZiZTB6N29EU01Z?oc=5",
-      "source": "Kashmir Life",
-      "pubDate": "2026-12-26T10:50:45Z",
-      "summary": "Nine Dead as Relentless Snowfall and Heavy Rains Batter Jammu Kashmir, Ladakh Kashmir Life",
-      "tags": [
-        "Weather"
-      ]
-    },
-    {
-      "title": "Seven dead in Jammu & Kashmir, two killed in Ladakh as heavy snowfall triggers avalanches - Telegraph India",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMnhHbTQxdGVhSG92LVIxMmNQUFlPdGltcmFJcjlCOWtZU3M4NWxBTUw2UGxQRnhLanliYUZpdzQ3ek80WV8xZzJmVzZ6Q2Q2bE9pbXJyRk1MbWhwYVZkQlFES1pTcmpRMUo0bE5wZ2VPcjkyWE11X0NWZ3pLMEltczFmSDhmZ3h2U25wdElEbmVJZTJQbEhCbEZMS0M3NEY0dXc5T3F2dl8zbk9SLWNhamJLdkxyRGp0M0RsOWJ6aWpFLXlYS25hdGZzSWdhZy03UU1VTdIB2gFBVV95cUxQM2trc1RVbEFyNDF6Xy1NS2w0YjdibDBhbU9ubE10TjJjLTVXMGZpTGxyeFk2VjByYjh6MFY1UkRnVW0xT0VxMmdxM3ZiOVVWSFpoUXl0WDdvNVhOR0N6bkV3TWltT3pCa1FfeU5vaHdzcnhvcGs2b0xneUI2Y2lwM2J5MGxrWk4xWEd3NEJKN1RfMDhQb09QOWJRTWxpMnBEQ1h1b1dyRzEzaVpZNGdaZFBtRjFuRTMwUHhPTDdhcnlwTTZJcWZzZkNUdndxWUJTcUVVSTZVTERsdw?oc=5",
-      "source": "Telegraph India",
-      "pubDate": "2026-12-26T08:23:46Z",
-      "summary": "Seven dead in Jammu & Kashmir, two killed in Ladakh as heavy snowfall triggers avalanches Telegraph India",
-      "tags": [
-        "Weather"
-      ]
-    },
-    {
-      "title": "Rain, snow lash Ramban; NH-44 closed - Greater Kashmir",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYWl2YWF6VjduS3ZFanFqV1kybWxudUFFMHhDUVRKYk9jOVdRXzRkbEc0Zkg4ZHBVZXBHTHNhTmh2RXl0V2YxTHZ5eDdXSUNxZTNOYVBaQnEwYUJYVGpFVlMyYjd2d3d3YWRaYWFTenJxazlxM1VmTVZrenoyLXRJS2V5NGtWMlHSAYwBQVVfeXFMTUJvelczMUJRNUhvajRkMVFKMC1GTkNqRUJWY1hJLXZUUGE2b0tGMDRtMWxjRVR4SVdZVUNKNXF6Vl8ycVJVdkY2TmxrSW1ldk5lWTZzLUlTbTAxMERxOXoyRGZTb0pJbFROS1V1eGZiUE1tOW5pWUN6WTZhdUFYQlVUbVZubm1QYnVtVlE?oc=5",
+      "title": "Gurez tragedy: J&K Police advance party reaches avalanche-hit Gigigam on foot",
+      "link": "https://www.greaterkashmir.com/kashmir/gurez-tragedy-jk-police-advance-party-reaches-avalanche-hit-gigigam-on-foot-12970935",
       "source": "Greater Kashmir",
-      "pubDate": "2026-12-26T06:49:59Z",
-      "summary": "Rain, snow lash Ramban; NH-44 closed Greater Kashmir",
+      "pubDate": "2026-12-31T11:47:33Z",
+      "summary": "Srinagar, Dec 31: An advance party of Jammu and Kashmir Police on Thursday reached avalanche-hit Gigigam village in Tulail area of Gurez on foot, braving heavy snowfall, difficult terrain and extreme weather conditions, ",
       "tags": [
-        "NH-44",
         "Weather"
       ]
     },
     {
-      "title": "Jammu-Srinagar Highway Tragedy: Four Odisha Tourists Killed… - theopenpress.in",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMEJWVDVpaDBDQ3hrUnZyQ1N3SXBiSGdGZEVyQ1hEbk9MRWY3MnlWTUk4OFRZWGRSTEkwR3FDa0dJN0xVY0Jzd0k4ZmVFZmpNVVFsTkJ6WVE3QXJDREZxYmRReWFFMWJ1WkRsMDhKYjEyQUJvOGFvdW0yeGhkODhfdzNSdEVuck1oRTF4WVJlUFo?oc=5",
-      "source": "theopenpress.in",
-      "pubDate": "2026-12-26T05:38:00Z",
-      "summary": "Jammu-Srinagar Highway Tragedy: Four Odisha Tourists Killed… theopenpress.in",
-      "tags": [
-        "NH-44"
-      ]
-    },
-    {
-      "title": "LG Manoj Sinha expresses anguish over Ramban accident, directs best medical care for injured - Greater Kashmir",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcnJMN0REWkRZejhoQ2JjMDdWbDRSOW9rYUpxMGdCRm5RSVRaNWlndm1JOFpsS2t3YklaeE5RLUNObWxrb21ZYXZ5YVd1NHhmQ2NKYXJpM1MzYlppYnlZR0o0cmt2SDVqNFZSMGVpYm1NX3A2a1ltcDdRQTA2MmJyOC1kTEozZ0hDNkh6NnYtd2Q5S2tMdzBEVVRiWHF4b0ZlbkNJUW8ySlBFRno4WTd4aFBVNmM2dVNuZWg1X2RNQWg3ZGhpYVNTQk1oaDNHdmwwOWs1SFVqb2t2cHpIX3fSAeMBQVVfeXFMT25aUWhDaUdCZlBwRS05ZXJ2MlJkaGxrWGtpcXlJRk5NY0J0V1J0clBfZU1lUGN0WU04T0NldzlGVHRtTDVhUTFLcGw3aFU1bUJqQzlWRFJEX1dMSlF4b1dKOF9ITGxEZkZJd2ZpMmNSb2FGQTkxSl9QV1JjMW5FY2J4TGNKTHBkZm5WNmZiUV93bkJVWDZsM05McEhSdzZLNzNVZmhSRUwyZTY1NEh6NUk5OVQ4clpaek1QTVFfelBSemRsNVd1SHczd2p3bEtIZk95ZlllV0EtaWdwZFlEbEUwMnc?oc=5",
+      "title": "No New Year celebrations in Gulmarg tonight in wake of Gurez avalanche tragedy: MLA Farooq Shah",
+      "link": "https://www.greaterkashmir.com/kashmir/no-new-year-celebrations-in-gulmarg-tonight-in-wake-of-gurez-avalanche-tragedy-mla-farooq-shah-12970877",
       "source": "Greater Kashmir",
-      "pubDate": "2026-12-26T05:03:31Z",
-      "summary": "LG Manoj Sinha expresses anguish over Ramban accident, directs best medical care for injured Greater Kashmir",
+      "pubDate": "2026-12-31T11:43:13Z",
+      "summary": "Baramulla, Dec 31: No cultural programmes or New Year celebrations will be organised by the government in the world-famous ski resort of Gulmarg tonight in view of the tragic avalanche incident in Gurez that claimed seve",
       "tags": [
-        "NH-44"
+        "Gulmarg",
+        "Weather"
       ]
     },
     {
-      "title": "Heavy Snowfall Brings Kashmir to a Standstill: Flights, Trains Cancelled, Highway Shut - Dynamite News",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcm1NUDRmVkJncXY4alZQa1pkTHktZ2pFV0VOQjBmNEoyNkc4TmhPRG5sZy1JNDkySG43Y0VLdWdmV1dtbUtwTTBucmpObXV5OEpqa0l4TUlzMGJwbHdQTjJrd0NJMEIzLUxFODJTUnVjSUZCY1ZibGNmMEprbHdvOFh4ZjFrZC10c1MyZndNWkpXa3h2WGdZcm9hVHdFR1RfRWJUNEZoMHU3dGtiV0tJcWItM0NiNm41YVRYU1BR0gHDAUFVX3lxTE9pMXFaRDFJd21Yd3hHbEZWWUxSZFlLMEdkUkJzcFIxVW1ldjR3c1FsVVFyaURLSG1TdUhMMnlOUHFKMkQ1aUM1YlQ3UTNNMEV3bFlSa3dfU3I5TjlsOGtmd3pSSEpqZ05udW9xZVluTjg1VlJuM05EWmFtZ2RReS01TmlpS19YeUxvZkpoZjRYSkVyVU41Mk9heUFYTm1oQUExS3VrUXhKYWtLNG5ZS1IwWDFxRTNTWkUxYkdOZEpQN2Vydw?oc=5",
-      "source": "Dynamite News",
-      "pubDate": "2026-12-26T04:59:42Z",
-      "summary": "Heavy Snowfall Brings Kashmir to a Standstill: Flights, Trains Cancelled, Highway Shut Dynamite News",
+      "title": "J&K Police Advance Party Reaches Avalanche-Hit Gigigam on Foot",
+      "link": "https://www.greaterkashmir.com/videos/jk-police-advance-party-reaches-avalanche-hit-gigigam-on-foot-12970848",
+      "source": "Greater Kashmir",
+      "pubDate": "2026-12-31T11:34:04Z",
+      "summary": "",
       "tags": [
         "Weather"
       ]
     },
     {
-      "title": "9 killed as heavy snowfall triggers avalanches, landslides across J&K, Ladakh - The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaXNKNWNBVUdydHVlVmkyQUo3WUJqbkQ0bU9CUG1xSC1hYXhCUnI5bTB6cFZ1LTE0dUdTbmM4b2FfV0tjU1FqeU5RMExRam5DdjY5eTlRbklIcHR3eWYtb2xtQ2d3YWpEZXhSWU1UU1Jldkp5UnBDOWtYNm9hcG5JaVd1ZmEteDhkQ3MwZ0JVS3JkQnNsYm9pTDlEMEJaOFZjNTI0c3JiVXpjeHdnMVpoX1V2dE4xUEFqXzViZndIbXdSNnpUVHZiTE00SU5yWTFFd0Q40gHYAUFVX3lxTE42TnBfUVFJRXJwc3U4bXUweEZtMnlNTUdTMktRX2p6eFNmVVd0YVg2ZzhIcm5sb2xjY3l1MWFnR2dUOEc0SXh4MU13T1FwZGVGOW5HZHdTM09TWlpIUHR4VjA2OHpZSVRCbkItVTktbWl1TE1vTWU5cWYwbEdqN2hnYm9taXB1TXhRVEE1ZEZTbWZVWHJWeE4xalBVdUoxTVVCckU1a1NGSDhoMUQ1aTJVR0pLRGhhOHJHQndUSnhZb241Z016VXJEb3hmZ3VrRzIzN1VWZnFEMg?oc=5",
-      "source": "The Times of India",
-      "pubDate": "2026-12-26T02:28:00Z",
-      "summary": "9 killed as heavy snowfall triggers avalanches, landslides across J&K, Ladakh The Times of India",
+      "title": "New Year's eve: Let Jammu and Kashmir stand with Gurez, not celebrate",
+      "link": "https://www.greaterkashmir.com/opinion/new-years-eve-let-jammu-and-kashmir-stand-with-gurez-not-celebrate-12970741",
+      "source": "Greater Kashmir",
+      "pubDate": "2026-12-31T11:21:31Z",
+      "summary": "The tragedy unfolding in Gurez should give the entire Jammu and Kashmir pause as it prepares to welcome the New Year. With around 60 people feared dead after a massive avalanche struck Gund Gul Sheikh village in Tulail, ",
       "tags": [
-        "Weather",
-        "Traffic"
+        "Weather"
+      ]
+    },
+    {
+      "title": "Tulail Residents Protest in Srinagar, Accuse Government of Failure After Gurez Avalanche",
+      "link": "https://www.greaterkashmir.com/videos/tulail-residents-protest-in-srinagar-accuse-government-of-failure-after-gurez-avalanche-12970616",
+      "source": "Greater Kashmir",
+      "pubDate": "2026-12-31T11:02:17Z",
+      "summary": "",
+      "tags": [
+        "Weather"
+      ]
+    },
+    {
+      "title": "Snow Everywhere, Except Pantha Chowk? The Mystery of Srinagar's 'No Snow' Zone",
+      "link": "https://www.greaterkashmir.com/videos/snow-everywhere-except-pantha-chowk-the-mystery-of-srinagars-no-snow-zone-12970570",
+      "source": "Greater Kashmir",
+      "pubDate": "2026-12-31T10:53:03Z",
+      "summary": "While all districts in Kashmir, including Srinagar, witnessed heavy snowfall after decades, some areas in Central Kashmir's Ganderbal and Srinagar district recorded surprisingly less snow. In Ganderbal's Lar area and Sri",
+      "tags": [
+        "Weather"
+      ]
+    },
+    {
+      "title": "President Murmu expresses heartfelt condolences to avalanche-affected families in Gurez",
+      "link": "https://www.greaterkashmir.com/national/president-murmu-expresses-heartfelt-condolences-to-avalanche-affected-families-in-gurez-12970450",
+      "source": "Greater Kashmir",
+      "pubDate": "2026-12-31T10:41:20Z",
+      "summary": "New Delhi, Dec 31: President Droupadi Murmu on Thursday expressed her heartfelt condolences to the bereaved families who lost their dear ones in Gurez avalanche in north Kashmir’s Bandipora. In a post on X, Office of Ras",
+      "tags": [
+        "Weather"
+      ]
+    },
+    {
+      "title": "Sunil Sharma questions CM over Gurez avalanche, seeks accountability for delayed evacuation",
+      "link": "https://www.greaterkashmir.com/videos/sunil-sharma-questions-cm-over-gurez-avalanche-seeks-accountability-for-delayed-evacuation-12970430",
+      "source": "Greater Kashmir",
+      "pubDate": "2026-12-31T10:36:55Z",
+      "summary": "",
+      "tags": [
+        "Weather"
+      ]
+    },
+    {
+      "title": "Mehbooba Mufti seeks immediate intervention in Gurez avalanche-hit villages",
+      "link": "https://www.greaterkashmir.com/kashmir/mehbooba-mufti-seeks-immediate-intervention-in-gurez-avalanche-hit-villages-12970421",
+      "source": "Greater Kashmir",
+      "pubDate": "2026-12-31T10:34:54Z",
+      "summary": "Srinagar, Dec 31: Peoples Democratic Party (PDP) president Mehbooba Mufti on Thursday urged the Union Home Ministry, Army and Jammu and Kashmir Government to urgently intervene in the avalanche-hit villages of Gurez, all",
+      "tags": [
+        "Weather"
       ]
     }
   ]
